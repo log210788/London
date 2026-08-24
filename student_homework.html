@@ -182,21 +182,24 @@
             </div>
 
             <div style="display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0;">
-              <button class="btn-primary btn-download-trigger" style="font-weight: 700; font-size: 1rem; padding: 12px 24px;">
+              <button class="btn-primary btn-download-trigger" onclick="window.triggerHomeworkDownload(this)" style="font-weight: 700; font-size: 1rem; padding: 12px 24px;">
                 <span>📥</span> Download Homework Answers (.txt)
               </button>
-              <button class="btn-secondary btn-copy-trigger" style="font-weight: 600; font-size: 0.95rem; padding: 12px 20px;">
-                <span>📋</span> Copy Report Text
+              <button class="btn-secondary btn-view-report-trigger" onclick="window.triggerHomeworkView()" style="font-weight: 600; font-size: 0.95rem; padding: 12px 20px;">
+                <span>👁️</span> View & Copy Answers Box
+              </button>
+              <button class="btn-secondary btn-copy-trigger" onclick="window.triggerHomeworkCopy(this)" style="font-weight: 600; font-size: 0.95rem; padding: 12px 20px;">
+                <span>📋</span> Copy Text
               </button>
             </div>
 
             <div style="background: rgba(255, 255, 255, 0.9); border-left: 4px solid var(--primary); padding: 16px 20px; border-radius: 8px; font-size: 0.92rem; color: var(--text-dark); margin-top: 16px;">
               <strong style="color: var(--primary); font-size: 0.98rem; display: block; margin-bottom: 8px;">📲 How to send your answers to your teacher on Preply:</strong>
               <ol style="margin: 0 0 0 20px; padding: 0; display: flex; flex-direction: column; gap: 6px;">
-                <li>Click the pink <strong>"Download Homework Answers (.txt)"</strong> button above to save your file (<code>Preply_Week3_Homework.txt</code>) to your phone or computer.</li>
+                <li>Click the pink <strong>"Download Homework Answers (.txt)"</strong> button above (or click <strong>"View & Copy Answers Box"</strong>).</li>
                 <li>Log into the <strong>Preply app or website</strong> and open the chat window with your English teacher.</li>
                 <li>Click the paperclip or attachment icon <strong>(📎)</strong> next to the message box.</li>
-                <li>Select your downloaded <code>.txt</code> file and click <strong>Send</strong>! Your teacher will see all your score results and individual quiz answers!</li>
+                <li>Select your downloaded <code>.txt</code> file (or paste the copied text) and click <strong>Send</strong>! Your teacher will see all your score results and individual quiz answers!</li>
               </ol>
             </div>
           </div>
@@ -233,10 +236,13 @@
             </div>
 
             <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 28px;">
-              <button class="btn-primary" id="btn-download-report">
+              <button class="btn-primary btn-download-trigger" id="btn-download-report" onclick="window.triggerHomeworkDownload(this)">
                 <span>📥</span> Download Homework (.txt)
               </button>
-              <button class="btn-secondary" id="btn-copy-report">
+              <button class="btn-secondary btn-view-report-trigger" onclick="window.triggerHomeworkView()">
+                <span>👁️</span> View Answers Box
+              </button>
+              <button class="btn-secondary btn-copy-trigger" id="btn-copy-report" onclick="window.triggerHomeworkCopy(this)">
                 <span>📋</span> Copy Text Report
               </button>
               <button class="btn-secondary" id="btn-reset-progress" style="margin-left: auto;">

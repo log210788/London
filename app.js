@@ -956,7 +956,8 @@ Attach this file or copy the text to your teacher on Preply!
     return freshText;
   }
 
-  function showReportModal(reportText) {
+  window.showReportModal = (reportText) => {
+    const text = reportText || getLatestReportContent();
     let modal = document.getElementById('report-preview-modal');
     if (!modal) {
       modal = document.createElement('div');
@@ -971,8 +972,8 @@ Attach this file or copy the text to your teacher on Preply!
           <h3 class="serif-font" style="margin: 0; color: var(--primary); font-size: 1.3rem;">📋 Your Preply Homework Report</h3>
           <button onclick="document.getElementById('report-preview-modal').style.display='none'" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-dark);">✕</button>
         </div>
-        <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 12px;">You can copy the text below directly or download the file to send to your teacher on Preply!</p>
-        <textarea id="modal-report-textarea" readonly style="width: 100%; height: 260px; font-family: monospace; font-size: 0.85rem; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; background: #fafafa; resize: vertical; margin-bottom: 16px; color: var(--text-dark);">${reportText}</textarea>
+        <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 12px;">You can copy the text below directly or click Download to save the file:</p>
+        <textarea id="modal-report-textarea" readonly style="width: 100%; height: 260px; font-family: monospace; font-size: 0.85rem; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; background: #fafafa; resize: vertical; margin-bottom: 16px; color: var(--text-dark);">${text}</textarea>
         <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end;">
           <button class="btn-primary" onclick="
             const ta = document.getElementById('modal-report-textarea');
@@ -982,68 +983,125 @@ Attach this file or copy the text to your teacher on Preply!
             this.innerHTML = '<span>✓</span> Copied to Clipboard!';
             setTimeout(() => { this.innerHTML = orig; }, 2000);
           "><span>📋</span> Copy Text</button>
-          <button class="btn-secondary" onclick="
-            const blob = new Blob([document.getElementById('modal-report-textarea').value], { type: 'text/plain;charset=utf-8' });
-            const url = URL.createObjectURL(blob);
-            const link = document.createElement('a');
-            link.href = url;
-            link.download = 'Preply_Week${state.activeWeek}_Homework.txt';
-            document.body.appendChild(link);
-            link.click();
-            document.body.removeChild(link);
-            URL.revokeObjectURL(url);
-          "><span>📥</span> Download File</button>
+          <button class="btn-secondary" onclick="window.triggerHomeworkDownload()"><span>📥</span> Download File (.txt)</button>
           <button class="btn-secondary" onclick="document.getElementById('report-preview-modal').style.display='none'">Close</button>
         </div>
       </div>
     `;
-  }
+  };
+
+  window.triggerHomeworkDownload = (btnEl) => {
+    const reportText = getLatestReportContent();
+    const fileName = `Preply_Week${state.activeWeek || 3}_Homework.txt`;
+
+    let success = false;
+
+    // Method 1: Blob Object URL
+    try {
+      const blob = new Blob([reportText], { type: 'text/plain;charset=utf-8' });
+      if (window.navigator && window.navigator.msSaveOrOpenBlob) {
+        window.navigator.msSaveOrOpenBlob(blob, fileName);
+        success = true;
+      } else {
+        const blobUrl = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.style.display = 'none';
+        link.href = blobUrl;
+        link.download = fileName;
+        link.target = '_blank';
+        document.body.appendChild(link);
+        link.click();
+        
+        setTimeout(() => {
+          if (document.body.contains(link)) document.body.removeChild(link);
+          URL.revokeObjectURL(blobUrl);
+        }, 500);
+        success = true;
+      }
+    } catch (e1) {
+      console.warn('Blob download failed, trying Data URI fallback', e1);
+    }
+
+    // Method 2: Data URI Fallback if Blob failed
+    if (!success) {
+      try {
+        const dataUrl = `data:text/plain;charset=utf-8,${encodeURIComponent(reportText)}`;
+        const link = document.createElement('a');
+        link.style.display = 'none';
+        link.href = dataUrl;
+        link.download = fileName;
+        link.target = '_blank';
+        document.body.appendChild(link);
+        link.click();
+
+        setTimeout(() => {
+          if (document.body.contains(link)) document.body.removeChild(link);
+        }, 500);
+        success = true;
+      } catch (e2) {
+        console.warn('Data URI download failed', e2);
+      }
+    }
+
+    // Update button visual state if passed
+    if (btnEl) {
+      const orig = btnEl.innerHTML;
+      btnEl.innerHTML = `<span>✓</span> Downloaded (.txt)!`;
+      setTimeout(() => { btnEl.innerHTML = orig; }, 2500);
+    }
+
+    // Open modal preview as fallback if downloads blocked by browser sandbox
+    if (!success) {
+      window.showReportModal(reportText);
+    }
+
+    return reportText;
+  };
+
+  window.triggerHomeworkCopy = (btnEl) => {
+    const reportText = getLatestReportContent();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(reportText).then(() => {
+        if (btnEl) {
+          const orig = btnEl.innerHTML;
+          btnEl.innerHTML = `<span>✓</span> Copied to Clipboard!`;
+          setTimeout(() => { btnEl.innerHTML = orig; }, 2500);
+        } else {
+          alert('Homework report copied to clipboard!');
+        }
+      }).catch(() => {
+        window.showReportModal(reportText);
+      });
+    } else {
+      window.showReportModal(reportText);
+    }
+  };
+
+  window.triggerHomeworkView = () => {
+    const reportText = getLatestReportContent();
+    window.showReportModal(reportText);
+  };
 
   // Global Event Delegation for Download, Copy, and View buttons
   document.addEventListener('click', (e) => {
     const downloadBtn = e.target.closest('#btn-download-report, .btn-download-trigger');
     if (downloadBtn) {
       e.preventDefault();
-      const reportText = getLatestReportContent();
-      const blob = new Blob([reportText], { type: 'text/plain;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const link = document.createElement('a');
-      link.href = url;
-      link.download = `Preply_Week${state.activeWeek}_Homework.txt`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-      URL.revokeObjectURL(url);
-
-      const orig = downloadBtn.innerHTML;
-      downloadBtn.innerHTML = `<span>✓</span> Downloaded (.txt)!`;
-      setTimeout(() => { downloadBtn.innerHTML = orig; }, 2500);
+      window.triggerHomeworkDownload(downloadBtn);
       return;
     }
 
     const copyBtn = e.target.closest('#btn-copy-report, .btn-copy-trigger');
     if (copyBtn) {
       e.preventDefault();
-      const reportText = getLatestReportContent();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(reportText).then(() => {
-          const orig = copyBtn.innerHTML;
-          copyBtn.innerHTML = `<span>✓</span> Copied to Clipboard!`;
-          setTimeout(() => { copyBtn.innerHTML = orig; }, 2500);
-        }).catch(() => {
-          showReportModal(reportText);
-        });
-      } else {
-        showReportModal(reportText);
-      }
+      window.triggerHomeworkCopy(copyBtn);
       return;
     }
 
     const viewBtn = e.target.closest('.btn-view-report-trigger');
     if (viewBtn) {
       e.preventDefault();
-      const reportText = getLatestReportContent();
-      showReportModal(reportText);
+      window.triggerHomeworkView();
       return;
     }
   });
