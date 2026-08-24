@@ -874,6 +874,26 @@ document.addEventListener('DOMContentLoaded', () => {
       achievements = ` • Homework Quizzes: ${completedCount} of ${totalQuizzes} Passed`;
     }
 
+    let quizDetails = '';
+    if (LONDON_VOCAB_DATA.quizzes && LONDON_VOCAB_DATA.quizzes.length > 0) {
+      quizDetails = '\n========================================\n📝 DETAILED HOMEWORK RESPONSES & ANSWER KEY\n========================================\n\n';
+      LONDON_VOCAB_DATA.quizzes.forEach((q, idx) => {
+        const userResp = state.completedQuizzes[q.id];
+        if (userResp) {
+          const status = userResp.correct ? 'PASSED ✓ (+10 pts)' : 'NEEDS REVISION ✗ (0 pts)';
+          let givenAnswerText = '';
+          if (q.type === 'mcq') {
+            givenAnswerText = q.options[userResp.answer] !== undefined ? q.options[userResp.answer] : userResp.answer;
+          } else {
+            givenAnswerText = userResp.answer;
+          }
+          quizDetails += `Question ${idx + 1} [${q.category}]:\n  • Prompt: ${q.question || q.sentence}\n  • Student Answer: "${givenAnswerText}"\n  • Result: ${status}\n\n`;
+        } else {
+          quizDetails += `Question ${idx + 1} [${q.category}]:\n  • Prompt: ${q.question || q.sentence}\n  • Result: Pending (Not answered yet)\n\n`;
+        }
+      });
+    }
+
     return `========================================
 🌸 PREPLY ESL HOMEWORK REPORT (WEEK ${weekNum})
 Topic: ${currentWeekTitle}
@@ -890,32 +910,68 @@ Course: Preply ESL Conversational Speaking
 
 Active Week Skill Achievements:
 ${achievements}
-
-Note: Generated automatically from Preply ESL Speaking Hub!
+${quizDetails}========================================
+Note: Downloaded from Preply ESL Speaking Hub.
+Attach this file or copy the text to your teacher on Preply!
 ========================================`;
   }
 
-  // Copy report button
-  const copyBtn = document.getElementById('btn-copy-report');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', () => {
-      const summaryText = document.getElementById('summary-report-text').textContent;
-      navigator.clipboard.writeText(summaryText).then(() => {
-        const orig = copyBtn.innerHTML;
-        copyBtn.innerHTML = `<span>✓</span> Copied to Clipboard!`;
-        setTimeout(() => { copyBtn.innerHTML = orig; }, 2500);
-      }).catch(() => {
-        alert('Could not copy report. Please select and copy manually.');
-      });
+  function getLatestReportContent() {
+    const summaryTextEl = document.getElementById('summary-report-text');
+    if (summaryTextEl && summaryTextEl.textContent.includes('PREPLY ESL HOMEWORK REPORT')) {
+      return summaryTextEl.textContent;
+    }
+    const totalQuizzes = LONDON_VOCAB_DATA.quizzes ? LONDON_VOCAB_DATA.quizzes.length : 0;
+    let completedCount = 0;
+    let quizScore = 0;
+
+    Object.values(state.completedQuizzes).forEach(cq => {
+      if (cq.correct) {
+        completedCount++;
+        quizScore += cq.score || 10;
+      }
     });
+
+    let gridScore = 0;
+    if (LONDON_VOCAB_DATA.gridGame) {
+      const game = LONDON_VOCAB_DATA.gridGame;
+      game.arcs.forEach(arc => {
+        let rowFull = true;
+        arc.tiles.forEach(tile => {
+          if (state.gridGameState[tile.id] && state.gridGameState[tile.id].placed) {
+            gridScore += 25;
+          } else {
+            rowFull = false;
+          }
+        });
+        if (rowFull) gridScore += 100;
+      });
+    }
+
+    const totalCombinedScore = quizScore + gridScore;
+    const percent = totalQuizzes > 0 ? Math.round((completedCount / totalQuizzes) * 100) : 0;
+    return generateReportText(completedCount, totalQuizzes, quizScore, gridScore, totalCombinedScore, percent);
   }
 
-  // Download file button
-  const downloadBtn = document.getElementById('btn-download-report');
-  if (downloadBtn) {
-    downloadBtn.addEventListener('click', () => {
-      const summaryText = document.getElementById('summary-report-text').textContent;
-      const blob = new Blob([summaryText], { type: 'text/plain;charset=utf-8' });
+  // Copy report handlers
+  document.querySelectorAll('#btn-copy-report, .btn-copy-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const reportText = getLatestReportContent();
+      navigator.clipboard.writeText(reportText).then(() => {
+        const orig = btn.innerHTML;
+        btn.innerHTML = `<span>✓</span> Copied to Clipboard!`;
+        setTimeout(() => { btn.innerHTML = orig; }, 2500);
+      }).catch(() => {
+        alert('Could not copy report text. Please copy manually from the progress tab.');
+      });
+    });
+  });
+
+  // Download report handlers
+  document.querySelectorAll('#btn-download-report, .btn-download-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const reportText = getLatestReportContent();
+      const blob = new Blob([reportText], { type: 'text/plain;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
@@ -925,11 +981,11 @@ Note: Generated automatically from Preply ESL Speaking Hub!
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
 
-      const orig = downloadBtn.innerHTML;
-      downloadBtn.innerHTML = `<span>✓</span> Downloaded!`;
-      setTimeout(() => { downloadBtn.innerHTML = orig; }, 2500);
+      const orig = btn.innerHTML;
+      btn.innerHTML = `<span>✓</span> Downloaded (.txt)!`;
+      setTimeout(() => { btn.innerHTML = orig; }, 2500);
     });
-  }
+  });
 
   // Reset button
   const resetBtn = document.getElementById('btn-reset-progress');
