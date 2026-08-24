@@ -28,10 +28,11 @@ const LONDON_VOCAB_DATA = {
       week: 3,
       title: "Travel, Luxury Hotels & Airport Scenarios",
       ptTitle: "Viagens, Hotéis de Luxo e Aeroportos 🇵🇹",
-      focus: "Airport scenarios, handling delays, asking for room upgrades politely.",
-      grammar: "Indirect / Polite Questions (I was wondering if...)",
-      status: "Upcoming (Week 3)",
-      isActive: false
+      focus: "Airport scenarios, handling delays, asking for room upgrades politely, hotel complaints.",
+      grammar: "Indirect / Polite Questions (I was wondering if..., Could you tell me whether...)",
+      status: "Active Week 🌟",
+      isActive: true,
+      link: "#"
     },
     {
       week: 4,
@@ -954,13 +955,811 @@ const LONDON_VOCAB_DATA = {
           hint: "Expressão em inglês para 'resumindo a história' (starts with 's')."
         }
       ]
+    },
+
+    3: {
+      lessonTitle: "Travel, Luxury Hotels & Airport Scenarios",
+      targetLevel: "Intermediate (B1/B2)",
+      duration: "50–60 minutes",
+      nativeLanguage: "Portuguese 🇵🇹",
+      focus: "Airport scenarios, handling flight delays, rebooking flights, asking for luxury room upgrades politely, hotel complaints, indirect & polite questions.",
+
+      teacherLessonPlan: {
+        lessonTitle: "Preply 1-on-1 Lesson Plan: 'Travel, Luxury Hotels & Airport Scenarios' (Week 3)",
+        duration: "50–60 Minutes",
+        level: "Intermediate (B1/B2)",
+        studentProfile: "Intermediate ESL learner",
+        focus: "Spontaneous travel speaking, polite requests, indirect questions, room upgrades, and handling hotel/airport complaints.",
+
+        timeline: [
+          {
+            time: "00:00 - 00:10 (5–10 mins)",
+            stage: "1. Warm-Up & Travel Scenarios",
+            goal: "Break the ice with spontaneous travel experiences.",
+            activity: "Ask the student 3 quick warm-up questions:\n1. 'Have you ever had a flight delayed or canceled at an airport?'\n2. 'If you could stay at any luxury hotel in London or Portugal, where would you go?'\n3. 'How do you usually react when something goes wrong at a hotel?'",
+            teacherPrompt: "Observe if she uses direct questions ('Can you give me...') or polite indirect questions ('I was wondering if...')."
+          },
+          {
+            time: "00:10 - 00:20 (10 mins)",
+            stage: "2. Target Structure: Indirect & Polite Questions",
+            goal: "Master the grammar and word order of indirect questions.",
+            activity: "Compare direct vs. indirect question structures:\n• Direct: 'Where is the gate?' ➔ Indirect: 'Could you tell me where the gate is?'\n• Direct: 'Is breakfast included?' ➔ Indirect: 'I was wondering if breakfast is included.'",
+            teacherPrompt: "Emphasize word order: point out that indirect clauses use normal statement order (subject + verb), NOT inverted question order.",
+            phrases: [
+              { category: "Indirect & Polite Questions", list: ["I was wondering if you could help me...", "Could you tell me whether the flight is on time?", "Would it be possible to check in early?", "I would really appreciate it if..."] },
+              { category: "Hotel Upgrades & Special Requests", list: ["We're celebrating a special occasion, so...", "Is there any chance of an upgrade to a higher floor?", "Could we request a complimentary late checkout?", "Would you mind checking if a room with a view is available?"] },
+              { category: "Navigating Airport Scenarios & Flight Delays", list: ["Could you clarify what the delay is regarding?", "What alternative flight options do we have?", "Would you mind assisting me with rebooking?", "Is there a meal voucher or hotel compensation provided?"] },
+              { category: "Handling Complaints & Softening Demands", list: ["I’m afraid there seems to be a minor issue with...", "I hate to be a nuisance, but...", "I'd really appreciate it if someone could look into this.", "Could we have this resolved as soon as possible?"] }
+            ]
+          },
+          {
+            time: "00:20 - 00:50 (30 mins)",
+            stage: "3. Airport & Luxury Hotel Roleplays + Concierge Challenge Game",
+            goal: "Practice live conversational diplomacy using visual cards and the Week 3 simulator game.",
+            activity: "• Practice 4 Visual Cards (Airport Gate Rebooking, Luxury Check-In, Room Upgrade Request, Softened Hotel Complaint).\n• Play 'The Luxury Traveller's Concierge & Airport Challenge' on the homework portal.\n• Student practices placing tiles on the matrix while transforming direct questions into indirect polite questions.",
+            teacherPrompt: "Encourage soft tone of voice and natural pauses: 'I hate to be a nuisance, but... [short pause] ... the air conditioning isn't working properly.'"
+          },
+          {
+            time: "00:50 - 01:00 (5–10 mins)",
+            stage: "4. Feedback & Homework Assignment",
+            goal: "Review polite phrasing corrections and assign Week 3 homework.",
+            activity: "• Praise 2–3 great examples of natural indirect questions.\n• Correct common errors ('Could you tell me where is...' ➔ 'Could you tell me where... is').\n• Assign Week 3 Concierge Challenge & 12 Practice Quizzes.",
+            teacherPrompt: "Remind her to complete the 12 homework quizzes and export her Preply report!"
+          }
+        ],
+
+        teacherTips: [
+          {
+            title: "Softening Demands & British Diplomacy 🎩",
+            desc: "Teach her that British English prefers indirect phrasing over direct commands. Using 'I was wondering if...' makes requests sound polite rather than demanding."
+          },
+          {
+            title: "Indirect Question Word Order Warning ⚠️",
+            desc: "Remind her that after 'Could you tell me...' or 'Do you know...', the sentence returns to normal statement order (subject + verb): 'where the lounge is' NOT 'where is the lounge'."
+          },
+          {
+            title: "Portuguese Speaker Transfer Watch 🇵🇹",
+            desc: "Watch out for: 'Será que posso...' ➔ 'I was wondering if I could...', 'Queria saber se...' ➔ 'Could you tell me if...', 'Quero outro quarto' ➔ 'Would it be possible to move to another room?'."
+          }
+        ]
+      },
+
+      functionalLanguage: [
+        {
+          category: "Indirect & Polite Questions",
+          ptSubtitle: "Perguntas Indiretas e Polidas 🇵🇹",
+          phrases: [
+            { text: "I was wondering if you could help me...", pt: "Estava a perguntar-me se me poderia ajudar...", phonetic: "/aɪ wəz ˈwʌndərɪŋ ɪf juː kʊd help miː/" },
+            { text: "Could you tell me whether the flight is on time?", pt: "Poderia dizer-me se o voo está a horas?", phonetic: "/kʊd juː tel miː ˈweðər ðə flaɪt ɪz ɒn taɪm/" },
+            { text: "Would it be possible to check in early?", pt: "Seria possível fazer o check-in mais cedo?", phonetic: "/wʊd ɪt biː ˈpɒsəbl tə tʃek ɪn ˈɜːli/" },
+            { text: "I would really appreciate it if you could...", pt: "Agradeceria imenso se pudesse...", phonetic: "/aɪ wʊd ˈrɪəli əˈpriːʃieɪt ɪt ɪf juː kʊd/" }
+          ]
+        },
+        {
+          category: "Hotel Upgrades & Special Requests",
+          ptSubtitle: "Upgrades de Quarto e Pedidos Especiais 🇵🇹",
+          phrases: [
+            { text: "We're celebrating a special occasion, so...", pt: "Estamos a celebrar uma ocasião especial, por isso...", phonetic: "/wɪə selɪˈbreɪtɪŋ ə ˈspeʃl əˈkeɪʒn səʊ/" },
+            { text: "Is there any chance of an upgrade to a higher floor?", pt: "Haverá alguma possibilidade de um upgrade para um andar superior?", phonetic: "/ɪz ðeər ˈeni tʃɑːns əv ən ˈʌpɡreɪd tə ə ˈhaɪə flɔː/" },
+            { text: "Could we request a complimentary late checkout?", pt: "Poderíamos solicitar um late check-out gratuito?", phonetic: "/kʊd wiː rɪˈkwest ə kɒmplɪˈmentri leɪt ˈtʃekaʊt/" },
+            { text: "Would you mind checking if a room with a view is available?", pt: "Importa-se de verificar se há um quarto com vista disponível?", phonetic: "/wʊd juː maɪnd ˈtʃekɪŋ ɪf ə ruːm wɪð ə vjuː ɪz əˈveɪləbl/" }
+          ]
+        },
+        {
+          category: "Navigating Airport Scenarios & Flight Delays",
+          ptSubtitle: "Aeroporto e Gestão de Atrasos 🇵🇹",
+          phrases: [
+            { text: "Could you clarify what the delay is regarding?", pt: "Poderia esclarecer qual é a razão do atraso?", phonetic: "/kʊd juː ˈklærɪfaɪ wɒt ðə dɪˈleɪ ɪz rɪˈɡɑːdɪŋ/" },
+            { text: "What alternative flight options do we have?", pt: "Que opções alternativas de voo temos?", phonetic: "/wɒt ɔːlˈtɜːnətɪv flaɪt ˈɒpʃnz duː wiː hæv/" },
+            { text: "Would you mind assisting me with rebooking?", pt: "Importa-se de me ajudar a remarcar o voo?", phonetic: "/wʊd juː maɪnd əˈsɪstɪŋ miː wɪð riːˈbʊkɪŋ/" },
+            { text: "Is there a meal voucher or hotel compensation provided?", pt: "É fornecido um voucher de refeição ou compensação de hotel?", phonetic: "/ɪz ðeər ə miːl ˈvaʊtʃə ɔː həʊˈtel kɒmpenˈseɪʃn prəˈvaɪdɪd/" }
+          ]
+        },
+        {
+          category: "Handling Complaints & Softening Demands",
+          ptSubtitle: "Reclamações Diplomáticas e Soluções 🇵🇹",
+          phrases: [
+            { text: "I’m afraid there seems to be a minor issue with...", pt: "Receio que pareça haver um pequeno problema com...", phonetic: "/aɪm əˈfreɪd ðeər siːmz tə biː ə ˈmaɪnər ˈɪʃuː wɪð/" },
+            { text: "I hate to be a nuisance, but...", pt: "Detesto ser incómodo/a, mas...", phonetic: "/aɪ heɪt tə biː ə ˈnjuːsns bʌt/" },
+            { text: "I'd really appreciate it if someone could look into this.", pt: "Agradeceria imenso se alguém pudesse verificar isto.", phonetic: "/aɪd ˈrɪəli əˈpriːʃieɪt ɪt ɪf ˈsʌmwʌn kʊd lʊk ˈɪntə ðɪs/" },
+            { text: "Could we have this resolved as soon as possible?", pt: "Poderíamos ter isto resolvido o mais rápido possível?", phonetic: "/kʊd wiː hæv ðɪs rɪˈzɒlvd æz suːn æz ˈpɒsəbl/" }
+          ]
+        }
+      ],
+
+      visualCards: [
+        {
+          id: "vis_travel_airport",
+          title: "Airport Gate Rebooking & Flight Delays ✈️",
+          category: "Category A: Airport Scenarios",
+          image: "images/dilemma_travel.jpg",
+          badge: "Airport Gate Scenario",
+          ptTranslation: "Reagendamento no Aeroporto e Voo Atrasado 🇵🇹",
+          description: "Your direct flight from Heathrow to Lisbon has been delayed by 6 hours due to severe weather. Inquire politely about rebooking options and compensation at the customer service desk.",
+          targetPhrases: ["Could you tell me whether there are alternative flights?", "I was wondering if you could assist me with rebooking.", "Would it be possible to get a meal voucher?"],
+          discussionFlow: {
+            step1: "The Inquiry: Ask the gate agent politely about the status of your flight using an indirect question.",
+            step2: "The Negotiation: Ask for alternative routes or a partner airline transfer.",
+            step3: "The Resolution: Request written confirmation and amenities while you wait."
+          }
+        },
+        {
+          id: "vis_travel_hotel",
+          title: "Boutique London Hotel Check-In 🏨",
+          category: "Category B: Hotel Reception",
+          image: "images/soho_cafe.jpg",
+          badge: "Luxury Check-in",
+          ptTranslation: "Check-In num Hotel de Luxo em Londres 🇵🇹",
+          description: "You arrive at a glamorous hotel in Mayfair 3 hours before standard check-in time. Ask politely if your room is ready early or if you can store your luggage.",
+          targetPhrases: ["I was wondering if our room might be ready early...", "Would it be possible to leave our luggage at concierge?", "Could you tell me what time the spa opens?"],
+          discussionFlow: {
+            step1: "The Greeting & Check-in: Introduce yourself and mention your reservation politely.",
+            step2: "The Request: Ask about early access or luggage storage without sounding demanding.",
+            step3: "The Recommendation: Ask the receptionist for local coffee or lunch spots."
+          }
+        },
+        {
+          id: "vis_travel_upgrade",
+          title: "Requesting a Room Upgrade & Suite Amenities 🥂",
+          category: "Category C: Upgrades & VIP",
+          image: "images/afternoon_tea.jpg",
+          badge: "VIP Suite Upgrade",
+          ptTranslation: "Pedido de Upgrade e Cortesias 🇵🇹",
+          description: "You are celebrating a special birthday weekend in London. Ask the front desk manager if there are any complimentary room upgrades or champagne available.",
+          targetPhrases: ["We're celebrating a special occasion, so I was wondering...", "Is there any chance of an upgrade to a room with a park view?", "I'd really appreciate it if..."],
+          discussionFlow: {
+            step1: "The Hook: Mention the special celebration naturally.",
+            step2: "The Upgrade Pitch: Inquire politely about higher floor or executive suite availability.",
+            step3: "The Follow-Up: Ask about late checkout privileges."
+          }
+        },
+        {
+          id: "vis_travel_complaint",
+          title: "Handling a Hotel Room Issue & Softening Complaints 🛎️",
+          category: "Category D: Problem Solving",
+          image: "images/dilemma_house_city.jpg",
+          badge: "Hotel Complaint Diplomacy",
+          ptTranslation: "Gestão Diplomática de Reclamações no Hotel 🇵🇹",
+          description: "It's 11 PM and there is loud street noise outside your window, and the air conditioning is not cooling properly. Call front desk to resolve it diplomatically.",
+          targetPhrases: ["I'm afraid there seems to be an issue with...", "I hate to be a nuisance, but...", "Would it be possible to move to a quieter room?"],
+          discussionFlow: {
+            step1: "The Softened Opening: Express the issue politely without shouting.",
+            step2: "The Specific Complaint: Detail the noise and AC problem.",
+            step3: "The Solution Request: Ask for a room move or immediate technician visit."
+          }
+        }
+      ],
+
+      conversationCards: [
+        {
+          id: "card_w3_1",
+          category: "Category A: Airport & Flight Scenarios",
+          icon: "✈️",
+          title: "Unexpected Gate Change & Missed Connection",
+          ptTitle: "Mudança de Portão e Voo Perdido 🇵🇹",
+          question: "Your flight gate changed with short notice, causing you to miss your connecting flight. Ask customer service for assistance with an indirect question!",
+          options: ["Request Next Available Flight", "Ask for Overnight Hotel Voucher"],
+          prompt: "Use 'Could you tell me whether...' and 'I was wondering if...'"
+        },
+        {
+          id: "card_w3_2",
+          category: "Category A: Airport & Flight Scenarios",
+          icon: "🧳",
+          title: "Lost Baggage Desk Inquiry at Heathrow",
+          ptTitle: "Mala Perdida no Aeroporto de Heathrow 🇵🇹",
+          question: "Your suitcase didn't arrive on the baggage carousel. Politely ask the baggage claim officer how to file a trackable claim and request an emergency kit!",
+          options: ["File Luggage Tracking Claim", "Request Emergency Essentials Voucher"],
+          prompt: "Use 'I would really appreciate it if...' and 'Could you clarify...'"
+        },
+        {
+          id: "card_w3_3",
+          category: "Category A: Airport & Flight Scenarios",
+          icon: "🪑",
+          title: "In-Flight Seat Swap Request",
+          ptTitle: "Troca de Lugar no Aviação 🇵🇹",
+          question: "You want to sit next to your travel partner during a 9-hour transatlantic flight. Politely ask another passenger or flight attendant if they would mind swapping seats!",
+          options: ["Ask Flight Attendant for Help", "Politely Ask Passenger Direct"],
+          prompt: "Use 'Would you mind swapping...' and 'I was wondering if...'"
+        },
+        {
+          id: "card_w3_4",
+          category: "Category B: Hotel Check-In & Upgrades",
+          icon: "🥂",
+          title: "Anniversary / Birthday Hotel Room Upgrade",
+          ptTitle: "Upgrade de Aniversário no Hotel 🇵🇹",
+          question: "You are checking into a boutique hotel for your anniversary. Politely inquire if there are any suite upgrades or high-floor rooms available!",
+          options: ["Ask for Executive Suite Upgrade", "Request Welcome Drinks / Champagne"],
+          prompt: "Use 'We're celebrating a special occasion...' and 'Is there any chance of...'"
+        },
+        {
+          id: "card_w3_5",
+          category: "Category B: Hotel Check-In & Upgrades",
+          icon: "🕒",
+          title: "Requesting a Late Checkout for an Afternoon Flight",
+          ptTitle: "Pedido de Late Check-Out 🇵🇹",
+          question: "Your evening flight departs at 8 PM, but standard hotel checkout is 11 AM. Ask reception if you can keep the room until 3 PM!",
+          options: ["Request Complimentary Late Checkout", "Ask to Leave Baggage at Concierge"],
+          prompt: "Use 'Would it be possible to...' and 'I'd really appreciate it if...'"
+        },
+        {
+          id: "card_w3_6",
+          category: "Category B: Hotel Check-In & Upgrades",
+          icon: "🥐",
+          title: "Early Check-In & Breakfast Options",
+          ptTitle: "Check-In Cedo e Pequeno-Almoço 🇵🇹",
+          question: "You land in London at 7 AM tired from an overnight flight. Ask reception if an early room is available and where you can enjoy breakfast in the meantime!",
+          options: ["Inquire About Early Check-In", "Ask for Breakfast & Luggage Hold"],
+          prompt: "Use 'I was wondering if...' and 'Could you tell me...'"
+        },
+        {
+          id: "card_w3_7",
+          category: "Category C: Complaints & Diplomacy",
+          icon: "🌙",
+          title: "Complaining About Room Noise at Night",
+          ptTitle: "Reclamação de Barulho Noturno 🇵🇹",
+          question: "It's midnight and loud music is coming from the adjacent room. Call reception to report the issue using softened, polite language!",
+          options: ["Ask Reception to Call Room", "Request Room Transfer Immediately"],
+          prompt: "Use 'I'm afraid there seems to be an issue...' and 'I hate to be a nuisance, but...'"
+        },
+        {
+          id: "card_w3_8",
+          category: "Category C: Complaints & Diplomacy",
+          icon: "🧾",
+          title: "Incorrect Room Bill / Extra Charges Dispute",
+          ptTitle: "Erro na Fatura do Hotel 🇵🇹",
+          question: "You notice two expensive minibar items on your final checkout bill that you did not consume. Dispute the charges diplomatically at the front desk!",
+          options: ["Politely Question Extra Charges", "Request Manager Review"],
+          prompt: "Use 'Could you clarify what this charge is for?' and 'I'm afraid there has been a mistake...'"
+        },
+        {
+          id: "card_w3_9",
+          category: "Category C: Complaints & Diplomacy",
+          icon: "❄️",
+          title: "Broken Air Conditioning / Water Temperature",
+          ptTitle: "Problema no Ar Condicionado ou Água 🇵🇹",
+          question: "The hot water isn't working and the room thermostat is stuck. Ask reception to send a technician or provide an alternative room!",
+          options: ["Request Urgent Maintenance Visit", "Ask to Change Rooms Immediately"],
+          prompt: "Use 'I'd really appreciate it if someone could look into this...' and 'Could we have this resolved...'"
+        },
+        {
+          id: "card_w3_10",
+          category: "Category D: Concierge & Transport",
+          icon: "🎭",
+          title: "Asking Hotel Concierge for Local Hidden Gems",
+          ptTitle: "Dicas Exclusivas do Concierge 🇵🇹",
+          question: "You want to avoid crowded tourist traps. Ask the hotel concierge to recommend an authentic London pub and assist with West End theatre tickets!",
+          options: ["Request Secret Local Pub Tip", "Ask for West End Theatre Ticket Help"],
+          prompt: "Use 'Could you recommend...' and 'Would you mind checking if tickets are available...'"
+        }
+      ],
+
+      gridGame: {
+        title: "🧩 The Luxury Traveller's Concierge & Airport Challenge",
+        subtitle: "Master 4 Travel Scenarios across the 4x4 Grid Matrix! Select tiles from your Deck, complete polite indirect question challenges, and ADD them to the Grid!",
+        instructions: "Click any available Travel Tile in your deck below. Fill in the missing polite opener or indirect question word to ADD the tile to its matching slot on the Grid. Completing a full row unlocks a Travel Arc Combo (+100 Pts)!",
+        badge: "🧩 Week 3 Main Game Homework",
+        gridDimensions: { rows: 4, cols: 4 },
+
+        columnsHeader: [
+          { key: "opener", label: "💬 1. Polite Opener", pt: "Abertura Polida" },
+          { key: "indirect", label: "❓ 2. Indirect Clause", pt: "Pergunta Indireta" },
+          { key: "request", label: "🛎️ 3. Main Request", pt: "Pedido Principal" },
+          { key: "solution", label: "🤝 4. Resolution", pt: "Solução Diplomática" }
+        ],
+
+        arcs: [
+          {
+            id: "arc_w3_1",
+            title: "The Delayed Heathrow Connection ✈️",
+            color: "#3a6073",
+            tiles: [
+              {
+                id: "g_w3_1_1",
+                row: 0,
+                col: 0,
+                stage: "Polite Opener",
+                connector: "wondering",
+                missingWord: "wondering",
+                text: "I was ______ if you could assist me with my connecting flight.",
+                pt: "Estava a perguntar-me se me poderia ajudar com o meu voo de ligação...",
+                audioText: "I was wondering if you could assist me with my connecting flight.",
+                options: ["wondering", "wondered", "wonder", "wonders"]
+              },
+              {
+                id: "g_w3_1_2",
+                row: 0,
+                col: 1,
+                stage: "Indirect Clause",
+                connector: "whether",
+                missingWord: "whether",
+                text: "Could you tell me ______ the gate for Lisbon has changed?",
+                pt: "Poderia dizer-me se o portão para Lisboa mudou?",
+                audioText: "Could you tell me whether the gate for Lisbon has changed?",
+                options: ["whether", "weather", "where", "why"]
+              },
+              {
+                id: "g_w3_1_3",
+                row: 0,
+                col: 2,
+                stage: "Main Request",
+                connector: "possible",
+                missingWord: "possible",
+                text: "Would it be ______ to rebook us on the next available flight?",
+                pt: "Seria possível remarcar-nos no próximo voo disponível?",
+                audioText: "Would it be possible to rebook us on the next available flight?",
+                options: ["possible", "possibility", "possibly", "impossible"]
+              },
+              {
+                id: "g_w3_1_4",
+                row: 0,
+                col: 3,
+                stage: "Resolution",
+                connector: "appreciate",
+                missingWord: "appreciate",
+                text: "I would really ______ it if you could provide a meal voucher while we wait.",
+                pt: "Agradeceria imenso se nos pudesse fornecer um voucher de refeição enquanto esperamos.",
+                audioText: "I would really appreciate it if you could provide a meal voucher while we wait.",
+                options: ["appreciate", "appreciated", "appreciation", "appreciating"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w3_2",
+            title: "The Boutique Hotel Check-in Upgrade 🏨",
+            color: "#c86b7b",
+            tiles: [
+              {
+                id: "g_w3_2_1",
+                row: 1,
+                col: 0,
+                stage: "Polite Opener",
+                connector: "celebrating",
+                missingWord: "celebrating",
+                text: "We are ______ a special occasion during our stay in London!",
+                pt: "Estamos a celebrar uma ocasião especial durante a nossa estadia...",
+                audioText: "We are celebrating a special occasion during our stay in London!",
+                options: ["celebrating", "celebrate", "celebrated", "celebration"]
+              },
+              {
+                id: "g_w3_2_2",
+                row: 1,
+                col: 1,
+                stage: "Indirect Clause",
+                connector: "chance",
+                missingWord: "chance",
+                text: "Is there any ______ of a room upgrade to an executive suite?",
+                pt: "Haverá alguma hipótese de um upgrade de quarto para uma suíte executiva?",
+                audioText: "Is there any chance of a room upgrade to an executive suite?",
+                options: ["chance", "chances", "chanced", "chancing"]
+              },
+              {
+                id: "g_w3_2_3",
+                row: 1,
+                col: 2,
+                stage: "Main Request",
+                connector: "mind",
+                missingWord: "mind",
+                text: "Would you ______ checking if a room with a city view is available?",
+                pt: "Importa-se de verificar se há um quarto com vista para a cidade disponível?",
+                audioText: "Would you mind checking if a room with a city view is available?",
+                options: ["mind", "minds", "minded", "minding"]
+              },
+              {
+                id: "g_w3_2_4",
+                row: 1,
+                col: 3,
+                stage: "Resolution",
+                connector: "checkout",
+                missingWord: "checkout",
+                text: "Could we also request a complimentary late ______ tomorrow afternoon?",
+                pt: "Poderíamos também solicitar um late check-out gratuito amanhã à tarde?",
+                audioText: "Could we also request a complimentary late checkout tomorrow afternoon?",
+                options: ["checkout", "check-in", "checkup", "checking"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w3_3",
+            title: "The Noisy Night & Room Move 🛎️",
+            color: "#d4af37",
+            tiles: [
+              {
+                id: "g_w3_3_1",
+                row: 2,
+                col: 0,
+                stage: "Polite Opener",
+                connector: "afraid",
+                missingWord: "afraid",
+                text: "I am ______ there seems to be an issue with the street noise outside.",
+                pt: "Receio que pareça haver um problema com o barulho da rua...",
+                audioText: "I am afraid there seems to be an issue with the street noise outside.",
+                options: ["afraid", "fear", "fearing", "scared"]
+              },
+              {
+                id: "g_w3_3_2",
+                row: 2,
+                col: 1,
+                stage: "Indirect Clause",
+                connector: "nuisance",
+                missingWord: "nuisance",
+                text: "I hate to be a ______, but the air conditioning is also not working.",
+                pt: "Detesto ser incómodo/a, mas o ar condicionado também não está a funcionar.",
+                audioText: "I hate to be a nuisance, but the air conditioning is also not working.",
+                options: ["nuisance", "problem", "bothered", "annoyance"]
+              },
+              {
+                id: "g_w3_3_3",
+                row: 2,
+                col: 2,
+                stage: "Main Request",
+                connector: "look",
+                missingWord: "look",
+                text: "I'd really appreciate it if someone could ______ into this right away.",
+                pt: "Agradeceria imenso se alguém pudesse verificar isto imediatamente.",
+                audioText: "I'd really appreciate it if someone could look into this right away.",
+                options: ["look", "looking", "looked", "looks"]
+              },
+              {
+                id: "g_w3_3_4",
+                row: 2,
+                col: 3,
+                stage: "Resolution",
+                connector: "resolved",
+                missingWord: "resolved",
+                text: "Could we have this ______ by moving us to a quieter room?",
+                pt: "Poderíamos ter isto resolvido mudando-nos para um quarto mais silencioso?",
+                audioText: "Could we have this resolved by moving us to a quieter room?",
+                options: ["resolved", "resolving", "resolve", "resolves"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w3_4",
+            title: "The VIP Concierge & Theatre Tickets 🎭",
+            color: "#2e7d32",
+            tiles: [
+              {
+                id: "g_w3_4_1",
+                row: 3,
+                col: 0,
+                stage: "Polite Opener",
+                connector: "wondering",
+                missingWord: "wondering",
+                text: "I was ______ if you could recommend an authentic local restaurant.",
+                pt: "Estava a perguntar-me se nos poderia recomendar um restaurante local autêntico...",
+                audioText: "I was wondering if you could recommend an authentic local restaurant.",
+                options: ["wondering", "wonder", "wished", "thinking"]
+              },
+              {
+                id: "g_w3_4_2",
+                row: 3,
+                col: 1,
+                stage: "Indirect Clause",
+                connector: "where",
+                missingWord: "where",
+                text: "Could you tell me ______ we can purchase tickets for a West End show?",
+                pt: "Poderia dizer-me onde podemos comprar bilhetes para um espetáculo em West End?",
+                audioText: "Could you tell me where we can purchase tickets for a West End show?",
+                options: ["where", "where is", "where can", "which"]
+              },
+              {
+                id: "g_w3_4_3",
+                row: 3,
+                col: 2,
+                stage: "Main Request",
+                connector: "possible",
+                missingWord: "possible",
+                text: "Would it be ______ to arrange a private taxi for 7 PM tonight?",
+                pt: "Seria possível agendar um táxi privado para as 19h de hoje?",
+                audioText: "Would it be possible to arrange a private taxi for 7 PM tonight?",
+                options: ["possible", "possibility", "able", "capable"]
+              },
+              {
+                id: "g_w3_4_4",
+                row: 3,
+                col: 3,
+                stage: "Resolution",
+                connector: "kindness",
+                missingWord: "kindness",
+                text: "Thank you so much for your assistance and ______!",
+                pt: "Muito obrigado/a pela sua ajuda e amabilidade!",
+                audioText: "Thank you so much for your assistance and kindness!",
+                options: ["kindness", "kind", "kindly", "kinder"]
+              }
+            ]
+          }
+        ]
+      },
+
+      quizzes: [
+        {
+          id: "q_w3_1",
+          type: "mcq",
+          category: "Indirect Question Structure",
+          question: "Which of the following is the correct polite indirect question syntax?",
+          options: [
+            "Could you tell me where the gate is?",
+            "Could you tell me where is the gate?",
+            "Could you tell me where is gate?",
+            "Could you to tell me where gate is?"
+          ],
+          correct: 0,
+          explanation: "In indirect questions, the clause returns to normal statement order (subject + verb): 'where the gate is', NOT inverted 'where is the gate'. 🇵🇹 'Poderia dizer-me onde fica o portão?'"
+        },
+        {
+          id: "q_w3_2",
+          type: "fill_blank",
+          category: "Polite Rebooking Opener",
+          sentence: "When asking customer service for flight help, say: 'I was _____ if you could assist me with rebooking.'",
+          correctAnswer: "wondering",
+          hint: "Palavra em inglês para 'a perguntar-me / a pensar' (starts with 'w')."
+        },
+        {
+          id: "q_w3_3",
+          type: "mcq",
+          category: "Hotel Upgrade Request",
+          question: "What is the most polite, natural way to inquire about a hotel room upgrade?",
+          options: [
+            "We're celebrating a special occasion, so I was wondering if any room upgrades are available.",
+            "Give us a suite upgrade because it's my birthday.",
+            "I want a room upgrade right now on a high floor.",
+            "Are you upgrading my room or what?"
+          ],
+          correct: 0,
+          explanation: "Connecting your request to a special occasion and using 'I was wondering if...' is the gold standard for polite English diplomacy! 🇵🇹"
+        },
+        {
+          id: "q_w3_4",
+          type: "fill_blank",
+          category: "Polite Request Modal",
+          sentence: "To ask for extra time in your hotel room, say: 'Would it be _____ to request a late checkout?'",
+          correctAnswer: "possible",
+          hint: "Palavra em inglês para 'possível' (starts with 'p')."
+        },
+        {
+          id: "q_w3_5",
+          type: "mcq",
+          category: "Diplomatic Complaint Opening",
+          question: "How should you start a conversation when reporting a problem with your hotel room to front desk?",
+          options: [
+            "I'm afraid there seems to be a minor issue with the air conditioning.",
+            "Your air conditioning is terrible and I demand a refund!",
+            "Why is the air conditioning broken in this hotel?",
+            "Fix my room right this second!"
+          ],
+          correct: 0,
+          explanation: "'I'm afraid there seems to be an issue with...' softens your complaint while making your message crystal clear."
+        },
+        {
+          id: "q_w3_6",
+          type: "fill_blank",
+          category: "Softening Complaints",
+          sentence: "To report a minor inconvenience politely, say: 'I hate to be a _____, but the room next door is very noisy.'",
+          correctAnswer: "nuisance",
+          hint: "Palavra em inglês para 'incómodo/estorvo' (starts with 'n')."
+        },
+        {
+          id: "q_w3_7",
+          type: "mcq",
+          category: "Airport Scenarios",
+          question: "If your flight is delayed by 5 hours, which indirect question should you ask at the transfer desk?",
+          options: [
+            "Could you clarify whether meal vouchers or hotel compensation are provided?",
+            "Give me money for this delay immediately!",
+            "Where is my food right now?",
+            "Why did the weather cause a delay?"
+          ],
+          correct: 0,
+          explanation: "'Could you clarify whether...' is the most professional way to inquire about passenger rights and amenities!"
+        },
+        {
+          id: "q_w3_8",
+          type: "fill_blank",
+          category: "Customer Service Expressions",
+          sentence: "When thanking hotel staff for fixing an issue, say: 'I would really _____ your help with this matter.'",
+          correctAnswer: "appreciate",
+          hint: "Palavra em inglês para 'agradecer / apreciar' (starts with 'a')."
+        },
+        {
+          id: "q_w3_9",
+          type: "mcq",
+          category: "Direct to Indirect Question Conversion",
+          question: "Convert the direct question 'Is breakfast included?' into a polite indirect question:",
+          options: [
+            "Could you tell me whether breakfast is included?",
+            "Could you tell me is breakfast included?",
+            "Could you tell me breakfast is included or no?",
+            "Do you tell me if is breakfast included?"
+          ],
+          correct: 0,
+          explanation: "Use 'whether' or 'if' + statement order: 'Could you tell me whether breakfast is included?'"
+        },
+        {
+          id: "q_w3_10",
+          type: "fill_blank",
+          category: "Hotel Reservations",
+          sentence: "When booking a hotel room for a honeymoon or birthday, say: 'We are celebrating a special _____.'",
+          correctAnswer: "occasion",
+          hint: "Palavra em inglês para 'ocasião' (starts with 'o')."
+        },
+        {
+          id: "q_w3_11",
+          type: "mcq",
+          category: "Concierge Etiquette",
+          question: "Which expression is best when asking the concierge for an exclusive local restaurant recommendation?",
+          options: [
+            "Would you mind recommending a nice local restaurant away from tourist areas?",
+            "Tell me where to eat dinner tonight.",
+            "Where is the best food in London right now?",
+            "I want a table at a 5-star restaurant immediately."
+          ],
+          correct: 0,
+          explanation: "'Would you mind recommending...' shows respect for the concierge's expertise and ensures great service!"
+        },
+        {
+          id: "q_w3_12",
+          type: "fill_blank",
+          category: "Hotel Billing Disputes",
+          sentence: "To politely question an error on your hotel checkout bill, say: 'I'm afraid there has been a ____ on my receipt.'",
+          correctAnswer: "mistake",
+          hint: "Palavra em inglês para 'erro / engano' (starts with 'm')."
+        },
+        {
+          id: "q_w3_13",
+          type: "mcq",
+          category: "Afternoon Tea Etiquette",
+          question: "What is Devonshire clotted cream traditionally paired with during British afternoon tea?",
+          options: [
+            "Warm freshly baked scones and strawberry preserve",
+            "Savory fried breakfast eggs and bacon",
+            "Iced tea and dark chocolate cake",
+            "Boiled potatoes and mint sauce"
+          ],
+          correct: 0,
+          explanation: "Devonshire clotted cream is an iconic British treat paired with warm scones and sweet strawberry preserve! 🇵🇹"
+        },
+        {
+          id: "q_w3_14",
+          type: "fill_blank",
+          category: "Sophisticated Preference Expressions",
+          sentence: "To express a natural fondness for a luxury setting, say: 'I must admit, I have a _____ spot for afternoon tea at The Savoy.'",
+          correctAnswer: "soft",
+          hint: "Expressão em inglês para 'ter um fraquinho por...' ('soft spot')."
+        }
+      ],
+
+      luxuryVocab: {
+        headerTitle: "🫖 Luxury British & Afternoon Tea Vocabulary",
+        headerDesc: "Master iconic vocabulary for The Savoy London afternoon tea, Devonshire clotted cream, silver service etiquette, and sophisticated preference phrasing!",
+        categories: [
+          {
+            title: "The Savoy Afternoon Tea & Scone Etiquette 🫖",
+            ptTitle: "O Chá da Tarde no Savoy e Etiqueta de Scones 🇵🇹",
+            items: [
+              {
+                term: "The Savoy Afternoon Tea",
+                phonetic: "/ðə səˈvɔɪ ˌɑːftəˈnuːn tiː/",
+                pt: "O Chá da Tarde no Hotel Savoy 🇵🇹",
+                definition: "World-famous British afternoon tea served in the Thames Foyer of The Savoy London since 1889, accompanied by live piano music and traditional silver tea service.",
+                example: "We booked a traditional afternoon tea at The Savoy to celebrate our wedding anniversary in London.",
+                etiquetteTip: "Always use tea tongs for sugar cubes, and gently stir your tea back-and-forth without clinking the porcelain!"
+              },
+              {
+                term: "Devonshire Clotted Cream & Jam",
+                phonetic: "/ˈdevənʃə ˈklɒtɪd kriːm ænd dʒæm/",
+                pt: "Creme de Nata Coagulado e Compota 🇵🇹",
+                definition: "Ultra-rich, thick golden cream made from unpasteurized cow's milk, paired with warm, freshly baked scones and strawberry preserve.",
+                example: "Devonshire clotted cream and homemade strawberry jam are essential for an authentic British afternoon tea.",
+                etiquetteTip: "The Devonshire method spreads cream first then jam, while the Cornish method spreads jam first then cream!"
+              },
+              {
+                term: "Loose-Leaf Bespoke Blends",
+                phonetic: "/luːs liːf bɪˈspəʊk blendz/",
+                pt: "Misturas de Chá Personalizadas em Folha Solta 🇵🇹",
+                definition: "Premium loose-leaf tea varieties (such as Earl Grey with bergamot, Assam, or Darjeeling) brewed in a silver teapot with a strainer.",
+                example: "Could you recommend a light, aromatic loose-leaf tea to pair exquisitely with our pastries?",
+                etiquetteTip: "Pour the tea through a silver strainer into the cup before adding milk if desired."
+              },
+              {
+                term: "Tiered Cake Stand & Finger Sandwiches",
+                phonetic: "/tɪəd keɪk stænd ænd ˈfɪŋɡə ˈsænwɪdʒɪz/",
+                pt: "Suporte de Bolos e Sanduíches Delicadas 🇵🇹",
+                definition: "Delicate crustless savory sandwiches (cucumber & mint, smoked salmon, egg cress) served on the bottom tier of a silver stand.",
+                example: "We started with the savory finger sandwiches on the bottom tier before moving to warm scones.",
+                etiquetteTip: "Afternoon tea etiquette follows a 3-tier sequence: Savory sandwiches ➔ Warm scones ➔ Sweet pastries!"
+              }
+            ]
+          },
+
+          {
+            title: "Luxury Hotels, Fine Dining & Silver Service 🏨",
+            ptTitle: "Hotéis de Luxo, Alta Gastronomia e Serviço de Prata 🇵🇹",
+            items: [
+              {
+                term: "Silver Service & Butler Service",
+                phonetic: "/ˈsɪlvə ˈsɜːvɪs ænd ˈbʌtlə ˈsɜːvɪs/",
+                pt: "Serviço de Prata e Serviço de Mordomo 🇵🇹",
+                definition: "Formal British fine-dining service where dishes are presented on silver platters and served directly to guests at their table by private staff.",
+                example: "The Savoy suite included 24-hour private butler service and elegant silver service dining.",
+                etiquetteTip: "Silver service servers present food from the guest's left side and serve beverages from the right!"
+              },
+              {
+                term: "Complimentary Suite Upgrade",
+                phonetic: "/ˌkɒmplɪˈmentri swiːt ˈʌpɡreɪd/",
+                pt: "Upgrade Gratuito para Suíte 🇵🇹",
+                definition: "A complimentary room enhancement provided by luxury hotel management for special occasions, loyal guests, or VIP stays.",
+                example: "The front desk manager kindly offered a complimentary suite upgrade with champagne for our stay.",
+                etiquetteTip: "Politely mention your special occasion during check-in using 'I was wondering if any room upgrades might be available...'"
+              },
+              {
+                term: "Head Concierge & VIP Bookings",
+                phonetic: "/hed kɒnˈsiɛərʒ ænd ˌviː aɪ ˈpiː ˈbʊkɪŋz/",
+                pt: "Chefe de Concierge e Reservas VIP 🇵🇹",
+                definition: "Personalized expert assistance from the hotel head concierge to secure sold-out West End theatre tickets or Michelin-starred tables.",
+                example: "The head concierge at the hotel managed to reserve a prime table at the Savoy Grill for dinner.",
+                etiquetteTip: "Hotel concierges wear crossed gold keys ('Les Clefs d'Or') on their lapels as a mark of elite global expertise!"
+              },
+              {
+                term: "Smart Casual Dress Code",
+                phonetic: "/smɑːt ˈkæʒuəl dres kəʊd/",
+                pt: "Código de Vestuário Elegante (Smart Casual) 🇵🇹",
+                definition: "Elegant attire required at luxury British venues (collared shirts, jackets, elegant dresses; no sportswear or trainers allowed).",
+                example: "Please note that afternoon tea in the Thames Foyer requires smart casual dress code, so jackets are recommended.",
+                etiquetteTip: "When in doubt at luxury Mayfair or Soho venues, dress slightly more formal than casual!"
+              }
+            ]
+          },
+
+          {
+            title: "Sophisticated Expressions of Preference 🍸",
+            ptTitle: "Expressar Preferências com Elegância e Sofisticação 🇵🇹",
+            items: [
+              {
+                term: "I have a soft spot for...",
+                phonetic: "/aɪ hæv ə sɒft spɒt fɔː/",
+                pt: "Tenho um fraquinho por... 🇵🇹",
+                definition: "A natural, polite British expression used to describe a special fondness for a food, drink, or luxury tradition.",
+                example: "I must admit, I have a soft spot for warm scones topped with Devonshire clotted cream and strawberry jam.",
+                etiquetteTip: "Use this phrase to express personal taste charmingly during social dining conversations!"
+              },
+              {
+                term: "To pair exquisitely with...",
+                phonetic: "/tə peər ɪkˈskwɪzɪtli wɪð/",
+                pt: "Harmonizar perfeitamente com... 🇵🇹",
+                definition: "An elegant phrase used when combining fine teas, champagne, or wines with complementary savory or sweet courses.",
+                example: "This chilled glass of pink champagne pairs exquisitely with our smoked salmon finger sandwiches.",
+                etiquetteTip: "Great phrase for recommending food & drink pairings to friends or dining guests!"
+              },
+              {
+                term: "An absolute staple of British luxury",
+                phonetic: "/ən ˈæbsəluːt ˈsteɪpl əv ˈbrɪtɪʃ ˈlʌkʃəri/",
+                pt: "Um clássico absoluto do luxo britânico 🇵🇹",
+                definition: "Description for an iconic, timeless British tradition or legendary venue.",
+                example: "Enjoying afternoon tea at The Savoy in London is an absolute staple of British luxury hospitality.",
+                etiquetteTip: "Use 'staple of' to highlight traditional cultural highlights in travel discussions!"
+              },
+              {
+                term: "Indulge in a spot of afternoon tea",
+                phonetic: "/ɪnˈdʌldʒ ɪn ə spɒt əv ˌɑːftəˈnuːn tiː/",
+                pt: "Deliciar-se com um chá da tarde 🇵🇹",
+                definition: "A classic British phrasing meaning to treat oneself to a relaxing, delicious afternoon break.",
+                example: "After exploring London's art galleries, we decided to indulge in a spot of afternoon tea.",
+                etiquetteTip: "'A spot of tea / lunch' is a cozy, quintessential British colloquialism!"
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 };
 
 // Set top-level getters / default active week references for backwards compatibility
 function syncActiveWeekData(weekNum) {
-  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[2];
+  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
   LONDON_VOCAB_DATA.activeWeek = weekNum;
   LONDON_VOCAB_DATA.lessonTitle = w.lessonTitle;
   LONDON_VOCAB_DATA.targetLevel = w.targetLevel;
@@ -973,10 +1772,11 @@ function syncActiveWeekData(weekNum) {
   LONDON_VOCAB_DATA.conversationCards = w.conversationCards;
   LONDON_VOCAB_DATA.quizzes = w.quizzes;
   LONDON_VOCAB_DATA.gridGame = w.gridGame;
+  LONDON_VOCAB_DATA.luxuryVocab = w.luxuryVocab;
 }
 
-// Initial sync to activeWeek = 2
-syncActiveWeekData(2);
+// Initial sync to activeWeek = 3
+syncActiveWeekData(3);
 
 if (typeof module !== 'undefined') {
   module.exports = { LONDON_VOCAB_DATA, syncActiveWeekData };

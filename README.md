@@ -3,6 +3,7 @@
 An interactive Preply ESL web application featuring an **8-Week Intermediate (B1/B2) Speaking Curriculum** with active week support for:
 - **Week 1**: *"Would You Rather...?" (Hypothetical Choices & Second Conditionals)*
 - **Week 2**: *"The Art of Storytelling & Personal Anecdotes"* + **🧩 The Add-the-Grid Story Game**
+- **Week 3**: *"Travel, Luxury Hotels & Airport Scenarios"* + **✈️ The Luxury Traveller's Concierge & Airport Challenge**
 
 ---
 
@@ -10,11 +11,11 @@ An interactive Preply ESL web application featuring an **8-Week Intermediate (B1
 
 1. **🌸 Student Homework Portal (`student_homework.html`)**:
    - **100% Student-Facing** (No teacher notes or lesson plans).
-   - Features Visual Scene Cards, Storytelling Phrase Bank with British Audio TTS, 10 Interactive Anecdote Prompt Cards, **🧩 The Storyteller's Add-the-Grid Challenge Game**, Narrative Tenses Quizzes, and a 1-click Preply Report Exporter.
+   - Features Visual Scene Cards, Phrase Banks with British Audio TTS, 10 Interactive Prompt Cards per week, **🧩 Interactive Challenge Games** (Add-the-Grid & Concierge Challenge), 12 Auto-Graded Homework Quizzes, and a 1-click Preply Report Exporter.
    - **Direct Link**: [`student_homework.html`](file:///e:/Documents/Gabriela/student_homework.html)
 
 2. **🍎 Teacher & Tutor Hub (`index.html`)**:
-   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Week 1 & Week 2, warm-up prompts, 4-Stage Story Matrix guidelines, narrative tenses feedback notes, and Portuguese speaker tips 🇵🇹.
+   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Weeks 1, 2 & 3, warm-up prompts, indirect question teaching guides, hotel diplomacy notes, and Portuguese speaker tips 🇵🇹.
    - **Direct Link**: [`index.html`](file:///e:/Documents/Gabriela/index.html)
 
 ---

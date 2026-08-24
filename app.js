@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const LEGACY_STORAGE_KEY = 'would_you_rather_progress';
   
   let state = {
-    activeWeek: 2, // Default to Week 2 (Storytelling & Personal Anecdotes)
+    activeWeek: 3, // Default to Week 3 (Travel, Luxury Hotels & Airport Scenarios)
     completedQuizzes: {}, // { quizId: { correct: boolean, answer: string, score: number } }
     selectedCardOptions: {}, // { cardId: optionIndex }
     gridGameState: {}, // { tileId: { placed: true, row: X, col: Y, answeredCorrectly: true } }
@@ -113,6 +113,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderVisualCards();
     renderTeacherLessonPlan();
     renderFunctionalPhrases();
+    renderLuxuryVocab();
     renderCardFilters();
     renderConversationCards();
     renderQuizzes();
@@ -151,9 +152,9 @@ document.addEventListener('DOMContentLoaded', () => {
       switcherContainer.innerHTML = `
         <div class="week-switcher-container">
           <span style="font-weight: 700; color: var(--text-dark); font-size: 0.9rem;">📍 Select Active Lesson Week:</span>
-          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 2).map(w => `
+          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 3).map(w => `
             <button class="week-pill-btn ${state.activeWeek === w.week ? 'active' : ''}" onclick="window.switchWeek(${w.week})">
-              <span>${w.week === 1 ? '🌸' : '📖'}</span>
+              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : '✈️'}</span>
               <span>Week ${w.week}: ${w.title.split('(')[0]}</span>
               <span class="week-pill-badge">${state.activeWeek === w.week ? 'ACTIVE' : 'PRACTICE'}</span>
             </button>
@@ -327,6 +328,75 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* --------------------------------------------------------------------------
+     6.5 Luxury & Afternoon Tea Vocabulary Renderer
+     -------------------------------------------------------------------------- */
+  function renderLuxuryVocab() {
+    const container = document.getElementById('luxury-vocab-container');
+    if (!container) return;
+
+    if (!LONDON_VOCAB_DATA.luxuryVocab) {
+      container.innerHTML = `
+        <div style="background: var(--surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 30px; text-align: center; color: var(--text-muted);">
+          <span style="font-size: 2rem;">🫖</span>
+          <h3 class="serif-font" style="margin-top: 10px; color: var(--text-dark);">Luxury Vocabulary & Afternoon Tea</h3>
+          <p style="font-size: 0.9rem; margin-top: 6px;">Select <strong>Week 3</strong> above to access The Savoy afternoon tea etiquette, Devonshire clotted cream, silver service terminology, and luxury dining expressions!</p>
+        </div>
+      `;
+      return;
+    }
+
+    const data = LONDON_VOCAB_DATA.luxuryVocab;
+
+    container.innerHTML = `
+      <div style="margin-bottom: 24px; background: linear-gradient(135deg, #fffafc 0%, #fff0f3 100%); border-left: 4px solid var(--primary); padding: 18px 20px; border-radius: 8px;">
+        <h3 class="serif-font" style="font-size: 1.35rem; color: var(--primary); margin-bottom: 4px;">${data.headerTitle}</h3>
+        <p style="font-size: 0.92rem; color: var(--text-dark); margin: 0;">${data.headerDesc}</p>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 28px;">
+        ${data.categories.map(cat => `
+          <div class="luxury-cat-block" style="background: var(--surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 22px; box-shadow: var(--shadow-sm);">
+            <div style="margin-bottom: 16px;">
+              <h3 style="font-family: 'Playfair Display', serif; color: var(--text-dark); font-size: 1.25rem; margin-bottom: 2px;">${cat.title}</h3>
+              <div style="font-size: 0.85rem; color: var(--primary); font-weight: 600;">${cat.ptTitle}</div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
+              ${cat.items.map(item => `
+                <div class="luxury-vocab-card" style="background: var(--bg-gradient-start); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 8px;">
+                  <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                    <div>
+                      <h4 style="font-size: 1.05rem; font-weight: 700; color: var(--text-dark); margin: 0;">${item.term}</h4>
+                      <span style="font-size: 0.82rem; color: var(--primary); font-family: monospace;">${item.phonetic}</span>
+                    </div>
+                    <button class="audio-btn-sm" style="flex-shrink: 0;" title="Listen to British Audio" onclick="window.playAudio('${item.term.replace(/'/g, "\\'")}')">🔊</button>
+                  </div>
+
+                  <div style="font-size: 0.83rem; color: var(--text-muted); font-weight: 600;">${item.pt}</div>
+
+                  <p style="font-size: 0.88rem; color: var(--text-dark); margin: 0; line-height: 1.4;">
+                    <strong>Definition:</strong> ${item.definition}
+                  </p>
+
+                  <div style="background: rgba(255, 255, 255, 0.7); border-left: 3px solid var(--primary); padding: 8px 12px; border-radius: 4px; font-size: 0.86rem; color: var(--text-dark);">
+                    💬 <em>"${item.example}"</em>
+                  </div>
+
+                  ${item.etiquetteTip ? `
+                    <div style="font-size: 0.82rem; color: #7a5200; background: #fff8e1; border-radius: 4px; padding: 6px 10px;">
+                      💡 <strong>Etiquette Tip:</strong> ${item.etiquetteTip}
+                    </div>
+                  ` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }
+
+  /* --------------------------------------------------------------------------
      7. Conversation Cards Renderer
      -------------------------------------------------------------------------- */
   const cardFilterEl = document.getElementById('card-category-filter');
@@ -440,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="grid-game-header">
           <div class="grid-game-title-group">
             <span style="background: var(--primary-light); color: var(--primary); font-size: 0.8rem; font-weight: 700; padding: 4px 12px; border-radius: 12px;">
-              🧩 Week 2 Main Game Homework
+              ${game.badge || `🧩 Week ${state.activeWeek} Main Game Homework`}
             </span>
             <h3 class="serif-font" style="margin-top: 6px;">${game.title}</h3>
             <p class="grid-game-subtitle">${game.subtitle}</p>
@@ -786,9 +856,26 @@ document.addEventListener('DOMContentLoaded', () => {
     const selectedCardsCount = Object.keys(state.selectedCardOptions).length;
     const studentName = LONDON_VOCAB_DATA?.studentName || "Student";
     const currentWeekTitle = LONDON_VOCAB_DATA?.lessonTitle || "English Practice";
+    const weekNum = state.activeWeek;
+
+    let achievements = '';
+    if (weekNum === 1) {
+      achievements = ` • Second Conditionals: ${state.completedQuizzes['q_cond1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Functional Preference Expressions: ${state.completedQuizzes['q_phrase1']?.correct ? 'PASSED ✓' : 'Completed'}`;
+    } else if (weekNum === 2) {
+      achievements = ` • Narrative Tenses & Story Structure: ${state.completedQuizzes['q_narr1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Story Connectors & Transitions: ${state.completedQuizzes['q_phrase_story1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Add-the-Grid Story Arc Game: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
+    } else if (weekNum === 3) {
+      achievements = ` • Indirect & Polite Questions: ${state.completedQuizzes['q_w3_1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Hotel Diplomacy & Complaint Softening: ${state.completedQuizzes['q_w3_5']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Luxury Traveller's Concierge Challenge: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
+    } else {
+      achievements = ` • Homework Quizzes: ${completedCount} of ${totalQuizzes} Passed`;
+    }
 
     return `========================================
-🌸 PREPLY ESL HOMEWORK REPORT (WEEK ${state.activeWeek})
+🌸 PREPLY ESL HOMEWORK REPORT (WEEK ${weekNum})
 Topic: ${currentWeekTitle}
 Date: ${dateStr}
 ========================================
@@ -798,13 +885,11 @@ Course: Preply ESL Conversational Speaking
 
 🏆 Total Combined Score: ${totalCombinedScore} points
  ├─ Grammar & Quiz Score: ${quizScore} pts (${completedCount} of ${totalQuizzes} Passed)
- └─ Add-the-Grid Game Score: ${gridScore} pts
+ └─ Interactive Game Score: ${gridScore} pts
 🎴 Conversation Cards Prepared: ${selectedCardsCount} Selected
 
 Active Week Skill Achievements:
- • Narrative Tenses & Story Structure: ${state.completedQuizzes['q_narr1']?.correct ? 'PASSED ✓' : 'Completed'}
- • Story Connectors & Transitions: ${state.completedQuizzes['q_phrase_story1']?.correct ? 'PASSED ✓' : 'Completed'}
- • Add-the-Grid Story Arc Game: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}
+${achievements}
 
 Note: Generated automatically from Preply ESL Speaking Hub!
 ========================================`;
@@ -885,9 +970,9 @@ Note: Generated automatically from Preply ESL Speaking Hub!
           <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 6px;"><strong>🗣️ Focus:</strong> ${item.focus}</p>
           <p style="font-size: 0.85rem; color: var(--primary); margin-bottom: 14px;"><strong>📚 Grammar:</strong> ${item.grammar}</p>
 
-          ${item.week <= 2 ? `
+          ${item.week <= 3 ? `
             <button onclick="window.switchWeek(${item.week})" class="btn-primary-sm" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 700; cursor: pointer;">
-              <span>${item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
+              <span>${item.week === 3 ? '✈️' : item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
             </button>
           ` : `
             <span style="font-size: 0.82rem; color: var(--text-light); font-style: italic;">Upcoming (Unlocks Week ${item.week})</span>
@@ -905,6 +990,7 @@ Note: Generated automatically from Preply ESL Speaking Hub!
   renderVisualCards();
   renderTeacherLessonPlan();
   renderFunctionalPhrases();
+  renderLuxuryVocab();
   renderCardFilters();
   renderConversationCards();
   renderQuizzes();
