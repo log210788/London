@@ -917,10 +917,6 @@ Attach this file or copy the text to your teacher on Preply!
   }
 
   function getLatestReportContent() {
-    const summaryTextEl = document.getElementById('summary-report-text');
-    if (summaryTextEl && summaryTextEl.textContent.includes('PREPLY ESL HOMEWORK REPORT')) {
-      return summaryTextEl.textContent;
-    }
     const totalQuizzes = LONDON_VOCAB_DATA.quizzes ? LONDON_VOCAB_DATA.quizzes.length : 0;
     let completedCount = 0;
     let quizScore = 0;
@@ -950,26 +946,64 @@ Attach this file or copy the text to your teacher on Preply!
 
     const totalCombinedScore = quizScore + gridScore;
     const percent = totalQuizzes > 0 ? Math.round((completedCount / totalQuizzes) * 100) : 0;
-    return generateReportText(completedCount, totalQuizzes, quizScore, gridScore, totalCombinedScore, percent);
+    const freshText = generateReportText(completedCount, totalQuizzes, quizScore, gridScore, totalCombinedScore, percent);
+
+    const summaryTextEl = document.getElementById('summary-report-text');
+    if (summaryTextEl) {
+      summaryTextEl.textContent = freshText;
+    }
+
+    return freshText;
   }
 
-  // Copy report handlers
-  document.querySelectorAll('#btn-copy-report, .btn-copy-trigger').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const reportText = getLatestReportContent();
-      navigator.clipboard.writeText(reportText).then(() => {
-        const orig = btn.innerHTML;
-        btn.innerHTML = `<span>✓</span> Copied to Clipboard!`;
-        setTimeout(() => { btn.innerHTML = orig; }, 2500);
-      }).catch(() => {
-        alert('Could not copy report text. Please copy manually from the progress tab.');
-      });
-    });
-  });
+  function showReportModal(reportText) {
+    let modal = document.getElementById('report-preview-modal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'report-preview-modal';
+      modal.className = 'modal-backdrop active';
+      document.body.appendChild(modal);
+    }
+    modal.style.display = 'flex';
+    modal.innerHTML = `
+      <div class="modal-card" style="max-width: 650px; width: 92%; max-height: 85vh; display: flex; flex-direction: column; background: var(--surface); padding: 24px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 1px solid var(--border-color);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <h3 class="serif-font" style="margin: 0; color: var(--primary); font-size: 1.3rem;">📋 Your Preply Homework Report</h3>
+          <button onclick="document.getElementById('report-preview-modal').style.display='none'" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-dark);">✕</button>
+        </div>
+        <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 12px;">You can copy the text below directly or download the file to send to your teacher on Preply!</p>
+        <textarea id="modal-report-textarea" readonly style="width: 100%; height: 260px; font-family: monospace; font-size: 0.85rem; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; background: #fafafa; resize: vertical; margin-bottom: 16px; color: var(--text-dark);">${reportText}</textarea>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end;">
+          <button class="btn-primary" onclick="
+            const ta = document.getElementById('modal-report-textarea');
+            ta.select();
+            document.execCommand('copy');
+            const orig = this.innerHTML;
+            this.innerHTML = '<span>✓</span> Copied to Clipboard!';
+            setTimeout(() => { this.innerHTML = orig; }, 2000);
+          "><span>📋</span> Copy Text</button>
+          <button class="btn-secondary" onclick="
+            const blob = new Blob([document.getElementById('modal-report-textarea').value], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Preply_Week${state.activeWeek}_Homework.txt';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+          "><span>📥</span> Download File</button>
+          <button class="btn-secondary" onclick="document.getElementById('report-preview-modal').style.display='none'">Close</button>
+        </div>
+      </div>
+    `;
+  }
 
-  // Download report handlers
-  document.querySelectorAll('#btn-download-report, .btn-download-trigger').forEach(btn => {
-    btn.addEventListener('click', () => {
+  // Global Event Delegation for Download, Copy, and View buttons
+  document.addEventListener('click', (e) => {
+    const downloadBtn = e.target.closest('#btn-download-report, .btn-download-trigger');
+    if (downloadBtn) {
+      e.preventDefault();
       const reportText = getLatestReportContent();
       const blob = new Blob([reportText], { type: 'text/plain;charset=utf-8' });
       const url = URL.createObjectURL(blob);
@@ -981,10 +1015,37 @@ Attach this file or copy the text to your teacher on Preply!
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
 
-      const orig = btn.innerHTML;
-      btn.innerHTML = `<span>✓</span> Downloaded (.txt)!`;
-      setTimeout(() => { btn.innerHTML = orig; }, 2500);
-    });
+      const orig = downloadBtn.innerHTML;
+      downloadBtn.innerHTML = `<span>✓</span> Downloaded (.txt)!`;
+      setTimeout(() => { downloadBtn.innerHTML = orig; }, 2500);
+      return;
+    }
+
+    const copyBtn = e.target.closest('#btn-copy-report, .btn-copy-trigger');
+    if (copyBtn) {
+      e.preventDefault();
+      const reportText = getLatestReportContent();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(reportText).then(() => {
+          const orig = copyBtn.innerHTML;
+          copyBtn.innerHTML = `<span>✓</span> Copied to Clipboard!`;
+          setTimeout(() => { copyBtn.innerHTML = orig; }, 2500);
+        }).catch(() => {
+          showReportModal(reportText);
+        });
+      } else {
+        showReportModal(reportText);
+      }
+      return;
+    }
+
+    const viewBtn = e.target.closest('.btn-view-report-trigger');
+    if (viewBtn) {
+      e.preventDefault();
+      const reportText = getLatestReportContent();
+      showReportModal(reportText);
+      return;
+    }
   });
 
   // Reset button
