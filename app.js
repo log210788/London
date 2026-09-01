@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const LEGACY_STORAGE_KEY = 'would_you_rather_progress';
   
   let state = {
-    activeWeek: 3, // Default to Week 3 (Travel, Luxury Hotels & Airport Scenarios)
+    activeWeek: 4, // Default to Week 4 (Gastronomy, Traditional British Food & Social Dining)
     completedQuizzes: {}, // { quizId: { correct: boolean, answer: string, score: number } }
     selectedCardOptions: {}, // { cardId: optionIndex }
     gridGameState: {}, // { tileId: { placed: true, row: X, col: Y, answeredCorrectly: true } }
@@ -146,15 +146,31 @@ document.addEventListener('DOMContentLoaded', () => {
     if (activeSectionTitle) activeSectionTitle.textContent = `Week ${state.activeWeek}: "${weekData.lessonTitle}" Workspace`;
     if (activeSectionDesc) activeSectionDesc.textContent = `Complete these exercises, practice natural phrase pronunciation, play the Add-the-Grid Game, and export your Preply report!`;
 
+    const luxuryTabBtn = document.querySelector('[data-tab="luxury"]');
+    if (luxuryTabBtn) {
+      if (state.activeWeek === 4) {
+        luxuryTabBtn.innerHTML = `<span>🍽️</span> Gastronomy & Food Lexicon`;
+      } else if (state.activeWeek === 3) {
+        luxuryTabBtn.innerHTML = `<span>🫖</span> Luxury & Afternoon Tea`;
+      } else {
+        luxuryTabBtn.innerHTML = `<span>🍽️</span> Culture & Food Lexicon`;
+      }
+    }
+
+    const heroGameCta = document.getElementById('hero-game-cta');
+    if (heroGameCta) {
+      heroGameCta.innerHTML = `<span>🧩</span> Play Week ${state.activeWeek} Interactive Game`;
+    }
+
     // Render Week Switcher Pills if container exists
     const switcherContainer = document.getElementById('week-switcher-container');
     if (switcherContainer && LONDON_VOCAB_DATA.eightWeekSyllabus) {
       switcherContainer.innerHTML = `
         <div class="week-switcher-container">
           <span style="font-weight: 700; color: var(--text-dark); font-size: 0.9rem;">📍 Select Active Lesson Week:</span>
-          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 3).map(w => `
+          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 4).map(w => `
             <button class="week-pill-btn ${state.activeWeek === w.week ? 'active' : ''}" onclick="window.switchWeek(${w.week})">
-              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : '✈️'}</span>
+              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : w.week === 3 ? '✈️' : '🍽️'}</span>
               <span>Week ${w.week}: ${w.title.split('(')[0]}</span>
               <span class="week-pill-badge">${state.activeWeek === w.week ? 'ACTIVE' : 'PRACTICE'}</span>
             </button>
@@ -328,8 +344,168 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* --------------------------------------------------------------------------
-     6.5 Luxury & Afternoon Tea Vocabulary Renderer
+     6.5 Luxury & Gastronomy Vocabulary Renderer + Visual Reveal Slideshow
      -------------------------------------------------------------------------- */
+  let currentSlideIndex = 0;
+  let slideRevealed = false;
+
+  window.toggleSlideReveal = (forceState) => {
+    if (typeof forceState === 'boolean') {
+      slideRevealed = forceState;
+    } else {
+      slideRevealed = !slideRevealed;
+    }
+    const pane = document.querySelector('.slideshow-visual-pane');
+    if (pane) {
+      if (slideRevealed) {
+        pane.classList.add('revealed');
+      } else {
+        pane.classList.remove('revealed');
+      }
+    }
+    const actionBtn = document.querySelector('.slideshow-action-btn');
+    if (actionBtn) {
+      actionBtn.textContent = slideRevealed ? '🔁 Hide & Re-Test' : '📸 Reveal Food & Image';
+    }
+  };
+
+  window.goToSlide = (idx) => {
+    const data = LONDON_VOCAB_DATA.sensorySlideshow;
+    if (!data || data.length === 0) return;
+    currentSlideIndex = (idx + data.length) % data.length;
+    slideRevealed = false;
+    renderLuxuryVocab();
+  };
+
+  window.prevSlide = () => {
+    const data = LONDON_VOCAB_DATA.sensorySlideshow;
+    if (!data || data.length === 0) return;
+    currentSlideIndex = (currentSlideIndex - 1 + data.length) % data.length;
+    slideRevealed = false;
+    renderLuxuryVocab();
+  };
+
+  window.nextSlide = () => {
+    const data = LONDON_VOCAB_DATA.sensorySlideshow;
+    if (!data || data.length === 0) return;
+    currentSlideIndex = (currentSlideIndex + 1) % data.length;
+    slideRevealed = false;
+    renderLuxuryVocab();
+  };
+
+  window.shuffleSlide = () => {
+    const data = LONDON_VOCAB_DATA.sensorySlideshow;
+    if (!data || data.length <= 1) return;
+    let nextIdx = Math.floor(Math.random() * data.length);
+    while (nextIdx === currentSlideIndex) {
+      nextIdx = Math.floor(Math.random() * data.length);
+    }
+    currentSlideIndex = nextIdx;
+    slideRevealed = false;
+    renderLuxuryVocab();
+  };
+
+  function renderSensorySlideshowHtml(slideshowData) {
+    if (!slideshowData || slideshowData.length === 0) return '';
+    const current = slideshowData[currentSlideIndex] || slideshowData[0];
+    const total = slideshowData.length;
+
+    return `
+      <div class="sensory-slideshow-wrapper" id="sensory-slideshow-box">
+        <div class="slideshow-top-bar">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="font-size: 1.4rem;">📸</span>
+            <div>
+              <h3 class="serif-font" style="margin: 0; color: var(--text-dark); font-size: 1.25rem;">Sensory Word & English Food Visual Flashcards</h3>
+              <p style="margin: 2px 0 0 0; font-size: 0.84rem; color: var(--text-muted);">Study the describing word, then click to reveal the photo, dish name, and sensory review!</p>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="slideshow-counter-badge">Word ${currentSlideIndex + 1} of ${total}</span>
+          </div>
+        </div>
+
+        <!-- Main Slide Card -->
+        <div class="slideshow-main-card">
+          <!-- Left: Information Pane -->
+          <div class="slideshow-info-pane">
+            <div>
+              <div class="slideshow-word-title">
+                <span>${current.word}</span>
+                <button class="audio-btn-sm" title="Listen to British Audio" onclick="window.playAudio('${current.word.replace(/'/g, "\\'")}')">🔊</button>
+              </div>
+              <div class="slideshow-phonetic">${current.phonetic}</div>
+              <div class="slideshow-pt-trans">${current.pt}</div>
+
+              <div class="slideshow-definition-box">
+                <strong>Sensory Meaning:</strong> ${current.definition}
+              </div>
+
+              <div class="slideshow-example-box">
+                💬 <strong>Example:</strong> <em>"${current.example}"</em>
+                <button class="audio-btn-sm" style="margin-left: 6px; padding: 2px 6px; font-size: 0.75rem;" title="Listen to Sentence" onclick="window.playAudio('${current.audioText ? current.audioText.replace(/'/g, "\\'") : current.example.replace(/'/g, "\\'")}')">🔊 Listen</button>
+              </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div style="margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap;">
+              <button class="slideshow-action-btn" onclick="window.toggleSlideReveal()">
+                ${slideRevealed ? '🔁 Hide & Re-Test' : '📸 Reveal Food & Image'}
+              </button>
+              <button class="slideshow-action-btn" onclick="window.shuffleSlide()">
+                🎲 Shuffle Word
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Visual Image Pane with Reveal Overlay -->
+          <div class="slideshow-visual-pane ${slideRevealed ? 'revealed' : ''}">
+            <img src="${current.image}" alt="${current.dishName}" class="slideshow-img" loading="lazy">
+            
+            <div class="slideshow-mystery-overlay">
+              <span style="font-size: 2.8rem; margin-bottom: 4px;">🍽️</span>
+              <h4 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 6px;">Which British dish matches "${current.word.split('&')[0].trim()}"?</h4>
+              <p style="font-size: 0.85rem; opacity: 0.9; margin: 0 0 14px 0;">Test your memory, then click below to reveal the dish and high-definition photo!</p>
+              <button class="slideshow-reveal-btn" onclick="window.toggleSlideReveal(true)">
+                <span>📸</span> Reveal Image & English Dish
+              </button>
+            </div>
+
+            <div class="slideshow-dish-tag">
+              <div>
+                <span style="font-size: 0.75rem; text-transform: uppercase; color: var(--accent-gold); display: block;">Matching English Dish</span>
+                <span>${current.dishName}</span>
+              </div>
+              <button class="audio-btn-sm" style="background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.4);" onclick="window.playAudio('${current.dishName.replace(/'/g, "\\'")}')">🔊</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls Row -->
+        <div class="slideshow-controls-bar">
+          <button class="slideshow-nav-btn" onclick="window.prevSlide()">
+            <span>◀</span> Previous Word
+          </button>
+          <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">
+            Use buttons or click any word chip below to jump
+          </div>
+          <button class="slideshow-nav-btn" onclick="window.nextSlide()">
+            Next Word <span>▶</span>
+          </button>
+        </div>
+
+        <!-- Quick Jump Word Chips -->
+        <div class="slideshow-chips-row">
+          ${slideshowData.map((s, idx) => `
+            <button class="slideshow-word-chip ${idx === currentSlideIndex ? 'active' : ''}" onclick="window.goToSlide(${idx})">
+              ${s.word.split('&')[0].trim()}
+            </button>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
   function renderLuxuryVocab() {
     const container = document.getElementById('luxury-vocab-container');
     if (!container) return;
@@ -338,16 +514,19 @@ document.addEventListener('DOMContentLoaded', () => {
       container.innerHTML = `
         <div style="background: var(--surface); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 30px; text-align: center; color: var(--text-muted);">
           <span style="font-size: 2rem;">🫖</span>
-          <h3 class="serif-font" style="margin-top: 10px; color: var(--text-dark);">Luxury Vocabulary & Afternoon Tea</h3>
-          <p style="font-size: 0.9rem; margin-top: 6px;">Select <strong>Week 3</strong> above to access The Savoy afternoon tea etiquette, Devonshire clotted cream, silver service terminology, and luxury dining expressions!</p>
+          <h3 class="serif-font" style="margin-top: 10px; color: var(--text-dark);">Luxury Vocabulary & Gastronomy</h3>
+          <p style="font-size: 0.9rem; margin-top: 6px;">Select <strong>Week 3 or Week 4</strong> above to access The Savoy afternoon tea etiquette, sensory describing words, and traditional English food classics!</p>
         </div>
       `;
       return;
     }
 
     const data = LONDON_VOCAB_DATA.luxuryVocab;
+    const slideshowHtml = LONDON_VOCAB_DATA.sensorySlideshow ? renderSensorySlideshowHtml(LONDON_VOCAB_DATA.sensorySlideshow) : '';
 
     container.innerHTML = `
+      ${slideshowHtml}
+
       <div style="margin-bottom: 24px; background: linear-gradient(135deg, #fffafc 0%, #fff0f3 100%); border-left: 4px solid var(--primary); padding: 18px 20px; border-radius: 8px;">
         <h3 class="serif-font" style="font-size: 1.35rem; color: var(--primary); margin-bottom: 4px;">${data.headerTitle}</h3>
         <p style="font-size: 0.92rem; color: var(--text-dark); margin: 0;">${data.headerDesc}</p>
@@ -870,6 +1049,10 @@ document.addEventListener('DOMContentLoaded', () => {
       achievements = ` • Indirect & Polite Questions: ${state.completedQuizzes['q_w3_1']?.correct ? 'PASSED ✓' : 'Completed'}
  • Hotel Diplomacy & Complaint Softening: ${state.completedQuizzes['q_w3_5']?.correct ? 'PASSED ✓' : 'Completed'}
  • Luxury Traveller's Concierge Challenge: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
+    } else if (weekNum === 4) {
+      achievements = ` • Sensory Describing Words & Flavors: ${state.completedQuizzes['q_w4_1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Traditional British Cuisine & Pub Etiquette: ${state.completedQuizzes['q_w4_3']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Food Critic & Gastronomy Challenge: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
     } else {
       achievements = ` • Homework Quizzes: ${completedCount} of ${totalQuizzes} Passed`;
     }

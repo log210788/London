@@ -36,12 +36,13 @@ const LONDON_VOCAB_DATA = {
     },
     {
       week: 4,
-      title: "Gastronomy, Cafes & Social Dining",
-      ptTitle: "Gastronomia, Cafés e Jantares Sociais 🇵🇹",
-      focus: "Ordering afternoon tea, describing flavors, making food/wine recommendations.",
-      grammar: "Sensory Adjectives (crisp, subtle, rich, savory)",
-      status: "Upcoming (Week 4)",
-      isActive: false
+      title: "Gastronomy, Traditional British Food & Social Dining",
+      ptTitle: "Gastronomia, Comida Tradicional Britânica e Palavras Descritivas 🇵🇹",
+      focus: "Ordering in traditional British pubs & restaurants, sensory describing words (textures, flavors, aromas), British pub etiquette, English culinary classics.",
+      grammar: "Sensory & Expressive Describing Words (crisp, succulent, velvety, savoury, stodgy, moreish, piping hot)",
+      status: "Active Week 🌟",
+      isActive: true,
+      link: "#"
     },
     {
       week: 5,
@@ -1753,13 +1754,1004 @@ const LONDON_VOCAB_DATA = {
           }
         ]
       }
+    },
+
+    4: {
+      lessonTitle: "Gastronomy, Traditional British Food & Social Dining: Sensory Describing Words & Pub Classics",
+      targetLevel: "Intermediate (B1/B2)",
+      duration: "50–60 minutes",
+      nativeLanguage: "Portuguese 🇵🇹",
+      focus: "Mastering sensory describing words (textures, flavors, aromas), ordering food & drinks in traditional British pubs & fine dining restaurants, describing iconic English culinary classics (Sunday Roast, Fish & Chips, Full English, Sticky Toffee Pudding, Savory Meat Pies), making food & drink recommendations, and giving polite dining feedback.",
+
+      teacherLessonPlan: {
+        lessonTitle: "Preply 1-on-1 Lesson Plan: 'Gastronomy, Traditional British Food & Social Dining' (Week 4)",
+        duration: "50–60 Minutes",
+        level: "Intermediate (B1/B2)",
+        studentProfile: "Intermediate ESL learner",
+        focus: "Sensory adjectives (textures & flavors), British pub ordering etiquette, traditional English dishes, food recommendations, and descriptive dining feedback.",
+
+        timeline: [
+          {
+            time: "00:00 - 00:10 (5–10 mins)",
+            stage: "1. Warm-Up & Culinary Memories",
+            goal: "Break the ice with spontaneous food experiences and discuss perceptions of British cuisine.",
+            activity: "Ask the student 3 quick warm-up questions:\n1. 'What is your ultimate favorite comfort food when the weather is cold?'\n2. 'Have you ever tried any traditional British dishes like Fish & Chips, Sunday Roast, or English Breakfast?'\n3. 'When you go to a restaurant, what makes a meal truly memorable for you — the flavors, textures, or atmosphere?'",
+            teacherPrompt: "Note whether she uses generic words like 'good' or 'delicious', and introduce richer descriptive adjectives (*succulent*, *velvety*, *crisp*, *hearty*)."
+          },
+          {
+            time: "00:10 - 00:20 (10 mins)",
+            stage: "2. Target Structure: Sensory Describing Words & Descriptive Verbs",
+            goal: "Equip student with precise sensory adjectives for textures, taste profiles, and temperature.",
+            activity: "Explore 3 core sensory categories with comparisons:\n• Textures: *crispy* (crocante) vs *flaky* (folhado) vs *succulent/tender* (suculento) vs *velvety* (aveludado) vs *stodgy* (consistente/pesado).\n• Flavours: *savoury* (salgado/aromático) vs *tangy/zesty* (cítrico/ácido) vs *moreish* (tão bom que apetece continuar a comer) vs *rich* (intenso/cremoso).\n• Sensory Verbs: 'It tastes of...', 'It has a subtle hint of...', 'It pairs exquisitely with...', 'It's served piping hot...'",
+            teacherPrompt: "Drill the difference between 'savoury' (non-sweet dish) and 'salty' (overly salty). Teach Portuguese speakers that 'salgado' in English is 'savoury' when describing savory dishes!",
+            phrases: [
+              { category: "Describing Flavours, Aromas & Textures", list: ["It has a wonderfully crisp crust and a velvety, melt-in-the-mouth texture.", "The gravy is delightfully rich with a subtle hint of rosemary.", "It's exceptionally savoury and seasoned to absolute perfection.", "This dessert is so moreish, I couldn't stop eating it!"] },
+              { category: "Ordering in Traditional British Pubs & Restaurants", list: ["Could we get a table for two by the window, please?", "I'll have the traditional Sunday roast with all the trimmings, please.", "What would you recommend for someone who loves hearty comfort food?", "Could I have the rich onion gravy served on the side, please?"] },
+              { category: "Food & Drink Pairings and Recommendations", list: ["This golden, crispy fish and chips pairs brilliantly with a chilled pint of ale.", "The sharp mature English cheddar cuts through the rich sweetness of the onion chutney.", "If you have a sweet tooth, the warm sticky toffee pudding is an absolute must-try.", "It's slow-cooked for eight hours and washed down wonderfully with sparkling cider."] },
+              { category: "Compliments, Preferences & Dining Feedback", list: ["My compliments to the chef, the roast beef was cooked to absolute perfection!", "I must admit, British comfort food is much more flavorful and hearty than I expected.", "I'm afraid the soup is a bit lukewarm, could you please warm it up for me?", "Could we please get the bill whenever you have a moment?"] }
+            ]
+          },
+          {
+            time: "00:20 - 00:50 (30 mins)",
+            stage: "3. Pub Ordering Roleplays, Visual Cards & The Food Critic Grid Game",
+            goal: "Practice live food descriptions, pub ordering dialogue, and play the Week 4 Food Critic Game.",
+            activity: "• Practice 4 Visual Cards (Historic Pub Sunday Roast, Seaside Fish & Chips, Afternoon Sticky Toffee Pudding, Borough Market Cheese Tasting).\n• Roleplay ordering at a traditional British pub counter ('Can I open a tab for table 14?').\n• Play 'The London Food Critic & Gastronomy Challenge' on the homework portal to build 4 culinary story reviews.",
+            teacherPrompt: "Encourage vivid multisensory descriptions: 'Describe the crunch of the batter, the steam rising from the fish, and the tangy bite of the tartar sauce!'"
+          },
+          {
+            time: "00:50 - 01:00 (5–10 mins)",
+            stage: "4. Feedback & Homework Assignment",
+            goal: "Consolidate sensory vocabulary corrections and assign Week 4 homework.",
+            activity: "• Praise 2–3 expressive food adjectives used during roleplays.\n• Review common false friends ('salgado' ➔ savory vs salty, 'gorduroso' ➔ rich/buttery vs greasy).\n• Assign Week 4 Food Critic Grid Challenge & 14 Practice Quizzes.",
+            teacherPrompt: "Remind the student to listen to British audio pronunciations and export her Preply report!"
+          }
+        ],
+
+        teacherTips: [
+          {
+            title: "Elevating Food Vocabulary Beyond 'Good' & 'Delicious' 🌟",
+            desc: "Help the student replace repetitive words with nuanced sensory vocabulary: replace 'delicious' with *scrumptious*, *moreish*, *mouth-watering*, *heavenly*, or *succulent*."
+          },
+          {
+            title: "British Pub Culture & Ordering at the Bar 🍺",
+            desc: "Explain that in classic British pubs, there is no table service. Guests find a table, note the table number, walk to the bar to order drinks and food, and pay or open a tab."
+          },
+          {
+            title: "Portuguese Speaker Transfer Watch 🇵🇹",
+            desc: "Watch out for: 'salgado' ➔ *savoury* (NOT salty), 'gorduroso' (when positive) ➔ *rich/buttery* (greasy sounds unappetizing), 'pesado/consistente' ➔ *hearty/stodgy*, 'gostoso' ➔ *moreish/scrumptious*."
+          }
+        ]
+      },
+
+      functionalLanguage: [
+        {
+          category: "Describing Flavours, Aromas & Textures",
+          ptSubtitle: "Perfis de Sabor, Aromas e Texturas 🇵🇹",
+          phrases: [
+            { text: "It has a wonderfully crisp crust and a velvety, melt-in-the-mouth texture.", pt: "Tem uma crosta maravilhosamente crocante e uma textura aveludada que se derrete na boca.", phonetic: "/ɪt hæz ə ˈwʌndəfəli krɪsp krʌst ænd ə ˈvelvəti melt ɪn ðə maʊθ ˈtekstʃə/" },
+            { text: "The gravy is delightfully rich with a subtle hint of rosemary and garlic.", pt: "O molho é deliciosamente encorpado com um toque subtil de alecrim e alho.", phonetic: "/ðə ˈɡreɪvi ɪz dɪˈlaɪtfəli rɪtʃ wɪð ə ˈsʌtl hɪnt əv ˈrəʊzməri ænd ˈɡɑːlɪk/" },
+            { text: "It's exceptionally savoury and seasoned to absolute perfection.", pt: "É excecionalmente saboroso e temperado na perfeição absoluta.", phonetic: "/ɪts ɪkˈsepʃənəli ˈseɪvəri ænd ˈsiːznd tə ˈæbsəluːt pəˈfekʃn/" },
+            { text: "This dessert is so moreish, I couldn't stop eating it!", pt: "Esta sobremesa é tão viciante e deliciosa que não consegui parar de comer!", phonetic: "/ðɪs dɪˈzɜːt ɪz səʊ ˈmɔːrɪʃ aɪ ˈkʊdnt stɒp ˈiːtɪŋ ɪt/" }
+          ]
+        },
+        {
+          category: "Ordering in Traditional British Pubs & Restaurants",
+          ptSubtitle: "Pedir em Pubs Tradicionais e Restaurantes 🇵🇹",
+          phrases: [
+            { text: "Could we get a table for two by the window, please?", pt: "Poderíamos ter uma mesa para dois junto à janela, por favor?", phonetic: "/kʊd wiː ɡet ə ˈteɪbl fə tuː baɪ ðə ˈwɪndəʊ pliːz/" },
+            { text: "I'll have the traditional Sunday roast with all the trimmings, please.", pt: "Vou querer o assado de domingo tradicional com todos os acompanhamentos, por favor.", phonetic: "/aɪl hæv ðə trəˈdɪʃənl ˈsʌndeɪ rəʊst wɪð ɔːl ðə ˈtrɪmɪŋz pliːz/" },
+            { text: "What would you recommend for someone who loves hearty comfort food?", pt: "O que recomendaria para quem adora comida reconfortante e consistente?", phonetic: "/wɒt wʊd juː rekəˈmend fə ˈsʌmwʌn huː lʌvz ˈhɑːti ˈkʌmfət fuːd/" },
+            { text: "Could I have the rich onion gravy served on the side, please?", pt: "Poderia trazer o molho encorpado de cebola à parte, por favor?", phonetic: "/kʊd aɪ hæv ðə rɪtʃ ˈʌnjən ˈɡreɪvi sɜːvd ɒn ðə saɪd pliːz/" }
+          ]
+        },
+        {
+          category: "Food & Drink Pairings and Recommendations",
+          ptSubtitle: "Harmonizações e Recomendações Gastronómicas 🇵🇹",
+          phrases: [
+            { text: "This golden, crispy fish and chips pairs brilliantly with a chilled pint of ale.", pt: "Este peixe com batatas dourado e estaladiço combina brilhantemente com uma cerveja artesanal fresca.", phonetic: "/ðɪs ˈɡəʊldən ˈkrɪspi fɪʃ ænd tʃɪps peəz ˈbrɪljəntli wɪð ə tʃɪld paɪnt əv eɪl/" },
+            { text: "The sharp mature English cheddar cuts through the rich sweetness of the onion chutney.", pt: "O queijo cheddar inglês curado equilibra a doçura rica do chutney de cebola.", phonetic: "/ðə ʃɑːp məˈtʃʊə ˈɪŋɡlɪʃ ˈtʃedə kʌts θruː ðə rɪtʃ ˈswiːtnəs əv ðɪ ˈʌnjən ˈtʃʌtni/" },
+            { text: "If you have a sweet tooth, the warm sticky toffee pudding is an absolute must-try.", pt: "Se é apreciador de doces, o bolo quente com molho de caramelo toffee é de prova obrigatória.", phonetic: "/ɪf juː hæv ə swiːt tuːθ ðə wɔːm ˈstɪki ˈtɒfi ˈpʊdɪŋ ɪz ən ˈæbsəluːt mʌst traɪ/" },
+            { text: "It's slow-cooked for eight hours and washed down wonderfully with sparkling cider.", pt: "É cozinhado lentamente durante oito horas e acompanha às mil maravilhas com sidra espumante.", phonetic: "/ɪts sləʊ kʊkt fər eɪt ˈaʊəz ænd wɒʃt daʊn ˈwʌndəfəli wɪð ˈspɑːklɪŋ ˈsaɪdə/" }
+          ]
+        },
+        {
+          category: "Compliments, Preferences & Dining Feedback",
+          ptSubtitle: "Elogios, Preferências e Feedback ao Restaurante 🇵🇹",
+          phrases: [
+            { text: "My compliments to the chef, the roast beef was cooked to absolute perfection!", pt: "Os meus parabéns ao chef, o rosbife estava cozinhado na perfeição absoluta!", phonetic: "/maɪ ˈkɒmplɪmənts tə ðə ʃef ðə rəʊst biːf wəz kʊkt tə ˈæbsəluːt pəˈfekʃn/" },
+            { text: "I must admit, British comfort food is much more flavorful and hearty than I expected.", pt: "Devo confessar que a comida tradicional britânica é muito mais saborosa e aconchegante do que esperava.", phonetic: "/aɪ mʌst ədˈmɪt ˈbrɪtɪʃ ˈkʌmfət fuːd ɪz mʌtʃ mɔː ˈfleɪvəfʊl ænd ˈhɑːti ðæn aɪ ɪkˈspektɪd/" },
+            { text: "I'm afraid the soup is a bit lukewarm, could you please warm it up for me?", pt: "Receio que a sopa esteja um pouco morna, poderia aquecê-la um pouco, por favor?", phonetic: "/aɪm əˈfreɪd ðə suːp ɪz ə bɪt ˌluːkˈwɔːm kʊd juː pliːz wɔːm ɪt ʌp fə miː/" },
+            { text: "Could we please get the bill whenever you have a moment?", pt: "Poderia trazer a conta quando tiver um momento, por favor?", phonetic: "/kʊd wiː pliːz ɡet ðə bɪl wenˈevə juː hæv ə ˈməʊmənt/" }
+          ]
+        }
+      ],
+
+      visualCards: [
+        {
+          id: "vis_food_pub_roast",
+          title: "Historic British Pub Sunday Roast 🥩",
+          category: "Category A: Pub Classics",
+          image: "images/succulent_sunday_roast.jpg",
+          badge: "Sunday Lunch Tradition",
+          ptTranslation: "O Tradicional Almoço de Domingo no Pub Britânico 🇵🇹",
+          description: "You are having Sunday lunch at a cozy 18th-century pub in Hampstead. The plate arrives piled high with roast beef, crispy roasted potatoes, airy Yorkshire puddings, and rich savory onion gravy.",
+          targetPhrases: ["I'll have the traditional Sunday roast with all the trimmings.", "The beef is wonderfully succulent and the roasties are incredibly crispy!", "Could we get extra gravy for the Yorkshire puddings, please?"],
+          discussionFlow: {
+            step1: "The Order at the Bar: Give the bartender your table number and order the roast beef with all the trimmings.",
+            step2: "The Sensory Food Review: Describe the textures (crispy potatoes, tender succulent beef, fluffy pudding) and rich savory aromas.",
+            step3: "The Compliment & Drink Pairing: Recommend a pint of dark ale or smooth red wine to pair with the meal."
+          }
+        },
+        {
+          id: "vis_food_fish_chips",
+          title: "Seaside Beer-Battered Fish & Chips 🐟",
+          category: "Category B: British Classics",
+          image: "images/crispy_fish_chips.jpg",
+          badge: "Iconic Fish & Chips",
+          ptTranslation: "Peixe Frito Panado e Batatas à Beira-Mar 🇵🇹",
+          description: "You're at a famous seaside fish & chip shop in Brighton. You're served piping hot, golden beer-battered Atlantic cod, thick-cut chunky chips, tangy tartar sauce, and a side of mushy peas.",
+          targetPhrases: ["The batter is exceptionally golden, light, and crispy on the outside.", "The cod inside is flaky, moist, and steaming hot.", "A splash of malt vinegar and tangy tartar sauce cuts through the richness beautifully."],
+          discussionFlow: {
+            step1: "The Order & Condiments: Ask for fresh cod, chunky chips, tartar sauce, malt vinegar, and mushy peas.",
+            step2: "The Texture Breakdown: Contrast the crunchy outer batter with the delicate, flaky white fish inside.",
+            step3: "The Verdict: Explain why this classic comfort food is so moreish and satisfying."
+          }
+        },
+        {
+          id: "vis_food_sticky_toffee",
+          title: "Warm Sticky Toffee Pudding & Clotted Cream 🍮",
+          category: "Category C: British Desserts",
+          image: "images/sticky_toffee_pudding.jpg",
+          badge: "Ultimate Comfort Dessert",
+          ptTranslation: "Bolo Quente com Molho Toffee e Creme 🇵🇹",
+          description: "After a hearty main course, the waiter brings out Britain's most beloved dessert: a warm, dark sponge cake made with dates, drenched in velvety butterscotch toffee sauce and topped with clotted cream.",
+          targetPhrases: ["If you have a sweet tooth, this sticky toffee pudding is absolute perfection.", "The warm butterscotch sauce is decadently rich and velvety smooth.", "It creates a divine melt-in-the-mouth sensation when paired with cold vanilla ice cream."],
+          discussionFlow: {
+            step1: "The Dessert Decision: Persuade your dining partner to share or order this famous British dessert.",
+            step2: "The Tasting Experience: Describe the contrast between the warm date sponge and chilled clotted cream.",
+            step3: "The Recommendation: Give your final verdict and explain why it's the king of British comfort puddings."
+          }
+        },
+        {
+          id: "vis_food_borough_market",
+          title: "Borough Market Artisan Cheeses & Meat Pies 🧀",
+          category: "Category D: Market Tasting",
+          image: "images/soho_cafe.jpg",
+          badge: "Gourmet Street Food",
+          ptTranslation: "Queijos Artesanais e Empadas no Borough Market 🇵🇹",
+          description: "You are exploring London's bustling Borough Market. You stop at an artisan cheesemonger offering samples of sharp mature Cheddar, creamy Stilton, and freshly baked flaky steak & ale pies.",
+          targetPhrases: ["This mature farmhouse cheddar has a delightfully crumbly texture and robust, sharp flavour.", "The steak and ale pie has a buttery, flaky crust with slow-braised tender beef.", "It pairs exquisitely with sweet apple chutney and crusty sourdough bread."],
+          discussionFlow: {
+            step1: "The Artisan Inquiry: Ask the market vendor about the aging process and flavor notes of the cheeses.",
+            step2: "The Sensory Tasting: Sample the sharp cheddar and savory pie, comparing the textures and aromas.",
+            step3: "The Selection: Choose your favorite items to take home for a traditional Ploughman's lunch."
+          }
+        }
+      ],
+
+      conversationCards: [
+        {
+          id: "card_w4_1",
+          category: "Category A: British Pub Classics",
+          icon: "🍳",
+          title: "The Ultimate Full English Breakfast vs Continental Brunch",
+          ptTitle: "Pequeno-Almoço Inglês Completo vs Brunch 🇵🇹",
+          question: "Would you rather have a hearty 'Full Monty' English breakfast (crispy bacon, fried eggs, Cumberland sausages, baked beans, black pudding, buttered toast) or a light Continental brunch?",
+          options: ["Hearty Full English with All the Trimmings", "Light Continental Pastries & Fresh Fruit"],
+          prompt: "Use 'piping hot', 'savory', 'hearty', and 'seasoned to perfection'."
+        },
+        {
+          id: "card_w4_2",
+          category: "Category A: British Pub Classics",
+          icon: "🥩",
+          title: "The Sunday Roast: Beef, Lamb, or Vegetarian Wellington?",
+          ptTitle: "O Assado de Domingo Perfeito 🇵🇹",
+          question: "When ordering a traditional British Sunday Roast, which main centerpiece do you prefer, and how important are crispy roast potatoes and towering Yorkshire puddings?",
+          options: ["Succulent Roast Beef & Horseradish Cream", "Tender Roast Lamb with Mint Sauce & Gravy"],
+          prompt: "Use 'succulent', 'velvety onion gravy', 'crisp on the outside', and 'fluffy on the inside'."
+        },
+        {
+          id: "card_w4_3",
+          category: "Category A: British Pub Classics",
+          icon: "🐟",
+          title: "Fish and Chips: Seaside Chip Shop vs Gastro-pub",
+          ptTitle: "Fish & Chips: Tradicional vs Gourmet 🇵🇹",
+          question: "Do you prefer eating golden battered fish and chunky chips wrapped in paper on a seaside pier, or dining at an upscale London gastro-pub with gourmet mushy peas and craft ale?",
+          options: ["Authentic Seaside Paper-Wrapped Chippy", "Upscale London Gastro-Pub Experience"],
+          prompt: "Use 'crispy beer batter', 'flaky white cod', 'tangy tartar sauce', and 'washed down with'."
+        },
+        {
+          id: "card_w4_4",
+          category: "Category B: Pub Culture & Etiquette",
+          icon: "🍺",
+          title: "Ordering at the Pub Bar Counter & Buying Rounds",
+          ptTitle: "Pedir ao Balcão do Pub e 'Rounds' 🇵🇹",
+          question: "In Britain, you must walk to the bar to order drinks and food. You are with 4 friends at a pub: roleplay ordering a round of drinks and placing food orders for Table 7!",
+          options: ["Step up to the Bar & Open a Tab", "Order Cask Ales & Sunday Roasts for the Table"],
+          prompt: "Use 'Could I get a pint of...', 'Can we open a tab for Table 7?', and 'What would you recommend?'"
+        },
+        {
+          id: "card_w4_5",
+          category: "Category C: British Desserts & Sweets",
+          icon: "🍮",
+          title: "The King of Desserts: Sticky Toffee Pudding vs Apple Crumble",
+          ptTitle: "Pudim Toffee vs Crumble de Maçã 🇵🇹",
+          question: "If you could only choose one traditional British hot pudding for the rest of your life, would you pick warm Sticky Toffee Pudding with clotted cream or Apple & Blackberry Crumble with hot vanilla custard?",
+          options: ["Warm Sticky Toffee Pudding with Toffee Sauce", "Apple & Blackberry Crumble with Piping Hot Custard"],
+          prompt: "Use 'drenched in velvety sauce', 'melt-in-the-mouth', 'comforting', and 'moreish'."
+        },
+        {
+          id: "card_w4_6",
+          category: "Category C: British Desserts & Sweets",
+          icon: "🍓",
+          title: "Summer Classic: Eton Mess & Strawberries and Cream",
+          ptTitle: "Eton Mess e Morangos com Natas 🇵🇹",
+          question: "Eton Mess is a delightful summer dessert made with crushed crunchy meringue, fresh sweet strawberries, and whipped double cream. Describe why this texture combination is so irresistible!",
+          options: ["Describe Crunchy Meringue & Soft Whipped Cream", "Compare with Portuguese Traditional Desserts"],
+          prompt: "Use 'crunchy vs silky', 'tangy and sweet', 'indulgent', and 'an absolute delight'."
+        },
+        {
+          id: "card_w4_7",
+          category: "Category D: Cheese & Savoury Delicacies",
+          icon: "🧀",
+          title: "The British Cheese Board: Mature Cheddar vs Stilton Blue",
+          ptTitle: "Tábua de Queijos Britânicos 🇵🇹",
+          question: "British cheese making is famous for sharp cave-aged Somerset Cheddar and pungent, creamy Stilton blue cheese. How would you describe these intense flavor profiles to a foreign guest?",
+          options: ["Sharp Crumbly Mature Farmhouse Cheddar", "Creamy Pungent Blue Stilton with Port Wine"],
+          prompt: "Use 'crumbly', 'pungent and robust', 'cuts through the sweetness', and 'pairs exquisitely with'."
+        },
+        {
+          id: "card_w4_8",
+          category: "Category D: Cheese & Savoury Delicacies",
+          icon: "🥧",
+          title: "Traditional British Meat Pies: Steak & Ale vs Shepherd's Pie",
+          ptTitle: "Empadas Tradicionais e Empadão Inglês 🇵🇹",
+          question: "On a rainy autumn day in London, you visit a historic pie shop in Covent Garden. Inquire about their homemade Steak & Ale pie with golden puff pastry versus their slow-baked Shepherd's pie!",
+          options: ["Flaky Golden Steak & Ale Puff Pastry Pie", "Hearty Shepherd's Pie with Creamy Mash Potato Topping"],
+          prompt: "Use 'slow-cooked tender meat', 'flaky golden crust', 'buttery mash', and 'comfort food staple'."
+        },
+        {
+          id: "card_w4_9",
+          category: "Category B: Pub Culture & Etiquette",
+          icon: "🍽️",
+          title: "Handling a Restaurant Dining Issue Diplomatically",
+          ptTitle: "Resolver um Problema no Restaurante com Diplomacia 🇵🇹",
+          question: "Your Sunday roast arrives at the table, but the roast beef is slightly overdone and the vegetable soup is lukewarm. Call the server over and explain the issue politely without causing a scene!",
+          options: ["Politely Request Warmer Soup & Fresher Cut", "Inquire if the Chef can Reheat the Broth"],
+          prompt: "Use 'I'm afraid there seems to be a minor issue...', 'It's a bit lukewarm', and 'Would it be possible to...'"
+        },
+        {
+          id: "card_w4_10",
+          category: "Category B: Pub Culture & Etiquette",
+          icon: "🌟",
+          title: "The 3-Course British Gastronomy Recommendation Challenge",
+          ptTitle: "Recomendar um Menu de 3 Pratos a um Amigo 🇵🇹",
+          question: "A friend from Portugal is visiting London for the first time and claims 'British food is boring'. Recommend a stunning 3-course traditional dinner with drinks that will prove them completely wrong!",
+          options: ["Curate the Ultimate British Pub Tasting Menu", "Recommend Fine-Dining London Gastro-Experience"],
+          prompt: "Use 'starter / main / dessert', 'bursting with flavour', 'seasoned to perfection', and 'an unforgettable feast'."
+        }
+      ],
+
+      gridGame: {
+        title: "🧩 The London Food Critic & Gastronomy Challenge",
+        subtitle: "Step into the shoes of an acclaimed London Food Critic! Select culinary tiles, master sensory describing words, and ADD them to your 4x4 Gastronomy Review Board!",
+        instructions: "Click any available Food Tile in your deck below. Fill in the missing sensory adjective, texture descriptor, or pairing term to ADD the tile to its matching slot on the Grid. Completing a full 4-tile row unlocks a Culinary Arc Combo (+100 Pts)!",
+        badge: "🧩 Week 4 Main Game Homework",
+        gridDimensions: { rows: 4, cols: 4 },
+
+        columnsHeader: [
+          { key: "choice", label: "🍽️ 1. Course & Choice", pt: "Prato / Curso Gastronómico" },
+          { key: "sensory", label: "✨ 2. Sensory Adjective", pt: "Adjetivo Sensorial" },
+          { key: "texture", label: "👅 3. Flavor & Texture", pt: "Perfil de Sabor e Textura" },
+          { key: "verdict", label: "⭐ 4. Pairing & Verdict", pt: "Harmonização e Veredito" }
+        ],
+
+        arcs: [
+          {
+            id: "arc_w4_1",
+            title: "The Iconic Sunday Roast Feast 🥩",
+            color: "#c86b7b",
+            tiles: [
+              {
+                id: "g_w4_1_1",
+                row: 0,
+                col: 0,
+                stage: "Course & Choice",
+                connector: "traditional",
+                missingWord: "traditional",
+                text: "The Sunday roast is a ______ British culinary feast served with all the trimmings.",
+                pt: "O assado de domingo é um banquete culinário britânico tradicional servido com todos os acompanhamentos.",
+                audioText: "The Sunday roast is a traditional British culinary feast served with all the trimmings.",
+                options: ["traditional", "tradition", "traditionally", "traditioned"]
+              },
+              {
+                id: "g_w4_1_2",
+                row: 0,
+                col: 1,
+                stage: "Sensory Adjective",
+                connector: "succulent",
+                missingWord: "succulent",
+                text: "The slow-roasted prime beef was tender, juicy, and remarkably ______ in every single bite.",
+                pt: "A carne assada lentamente estava tenra, suculenta e notavelmente saborosa em cada garfada.",
+                audioText: "The slow-roasted prime beef was tender, juicy, and remarkably succulent in every single bite.",
+                options: ["succulent", "succulence", "succulently", "succor"]
+              },
+              {
+                id: "g_w4_1_3",
+                row: 0,
+                col: 2,
+                stage: "Flavor & Texture",
+                connector: "velvety",
+                missingWord: "velvety",
+                text: "The towering Yorkshire pudding was smothered in a rich, ______ caramelized onion gravy.",
+                pt: "O pudim de Yorkshire foi coberto por um molho de cebola caramelizada rico e aveludado.",
+                audioText: "The towering Yorkshire pudding was smothered in a rich, velvety caramelized onion gravy.",
+                options: ["velvety", "velvet", "velveteen", "velvets"]
+              },
+              {
+                id: "g_w4_1_4",
+                row: 0,
+                col: 3,
+                stage: "Pairing & Verdict",
+                connector: "perfection",
+                missingWord: "perfection",
+                text: "The golden roast potatoes were crisp outside, fluffy inside, and seasoned to absolute ______.",
+                pt: "As batatas assadas douradas estavam crocantes por fora, macias por dentro e temperadas na perfeição absoluta.",
+                audioText: "The golden roast potatoes were crisp outside, fluffy inside, and seasoned to absolute perfection.",
+                options: ["perfection", "perfect", "perfected", "perfecting"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w4_2",
+            title: "The Classic Seaside Fish & Chips Supper 🐟",
+            color: "#3a6073",
+            tiles: [
+              {
+                id: "g_w4_2_1",
+                row: 1,
+                col: 0,
+                stage: "Course & Choice",
+                connector: "piping",
+                missingWord: "piping",
+                text: "We were served a ______ hot basket of freshly fried Atlantic cod and chunky chips.",
+                pt: "Serviram-nos uma cesta a fumegar de tão quente de bacalhau fresco e batatas aos cubos.",
+                audioText: "We were served a piping hot basket of freshly fried Atlantic cod and chunky chips.",
+                options: ["piping", "pipe", "piped", "piper"]
+              },
+              {
+                id: "g_w4_2_2",
+                row: 1,
+                col: 1,
+                stage: "Sensory Adjective",
+                connector: "crispy",
+                missingWord: "crispy",
+                text: "The beer-batter coating was exceptionally golden, light, and ______ on the outside.",
+                pt: "O polme de cerveja estava excecionalmente dourado, leve e crocante por fora.",
+                audioText: "The beer-batter coating was exceptionally golden, light, and crispy on the outside.",
+                options: ["crispy", "crispiness", "crisped", "crispen"]
+              },
+              {
+                id: "g_w4_2_3",
+                row: 1,
+                col: 2,
+                stage: "Flavor & Texture",
+                connector: "tangy",
+                missingWord: "tangy",
+                text: "The moist, flaky cod tasted sublime dipped into ______ homemade tartar sauce.",
+                pt: "O peixe húmido e em lascas soube sublimemente mergulhado no molho tártaro caseiro cítrico e fresco.",
+                audioText: "The moist, flaky cod tasted sublime dipped into tangy homemade tartar sauce.",
+                options: ["tangy", "tang", "tangs", "tanginess"]
+              },
+              {
+                id: "g_w4_2_4",
+                row: 1,
+                col: 3,
+                stage: "Pairing & Verdict",
+                connector: "moreish",
+                missingWord: "moreish",
+                text: "These salted thick-cut chips are so ______ that we couldn't resist finishing every one!",
+                pt: "Estas batatas grossas e salgadas são tão viciantes que não resistimos a comer tudo!",
+                audioText: "These salted thick-cut chips are so moreish that we couldn't resist finishing every one!",
+                options: ["moreish", "more", "moreness", "mostly"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w4_3",
+            title: "The Indulgent Sticky Toffee Pudding 🍮",
+            color: "#d4af37",
+            tiles: [
+              {
+                id: "g_w4_3_1",
+                row: 2,
+                col: 0,
+                stage: "Course & Choice",
+                connector: "comforting",
+                missingWord: "comforting",
+                text: "For dessert, nothing beats a warm, ______ British sticky toffee pudding.",
+                pt: "Para a sobremesa, nada supera um pudim toffee britânico quente e reconfortante.",
+                audioText: "For dessert, nothing beats a warm, comforting British sticky toffee pudding.",
+                options: ["comforting", "comfort", "comfortable", "comforted"]
+              },
+              {
+                id: "g_w4_3_2",
+                row: 2,
+                col: 1,
+                stage: "Sensory Adjective",
+                connector: "drenched",
+                missingWord: "drenched",
+                text: "The dark, moist date sponge was ______ in warm, silky butterscotch toffee sauce.",
+                pt: "O bolo húmido e escuro de tâmaras estava ensopado num molho toffee de manteiga aveludado e quente.",
+                audioText: "The dark, moist date sponge was drenched in warm, silky butterscotch toffee sauce.",
+                options: ["drenched", "drench", "drenching", "drenches"]
+              },
+              {
+                id: "g_w4_3_3",
+                row: 2,
+                col: 2,
+                stage: "Flavor & Texture",
+                connector: "melt-in-the-mouth",
+                missingWord: "melt-in-the-mouth",
+                text: "The dollop of Cornish clotted cream melted slowly, creating a luxurious, ______ texture.",
+                pt: "A colherada de nata de Cornualha derreteu-se devagar, criando uma textura luxuosa que se desfaz na boca.",
+                audioText: "The dollop of Cornish clotted cream melted slowly, creating a luxurious, melt-in-the-mouth texture.",
+                options: ["melt-in-the-mouth", "melting", "melts", "melted"]
+              },
+              {
+                id: "g_w4_3_4",
+                row: 2,
+                col: 3,
+                stage: "Pairing & Verdict",
+                connector: "heavenly",
+                missingWord: "heavenly",
+                text: "It was an absolute ______ treat that rounded off our dining experience in London.",
+                pt: "Foi uma delícia absolutamente divinal que rematou na perfeição a nossa experiência gastronómica.",
+                audioText: "It was an absolute heavenly treat that rounded off our dining experience in London.",
+                options: ["heavenly", "heaven", "heavens", "heavenliness"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w4_4",
+            title: "The Borough Market Artisan Cheese & Ale Tasting 🧀",
+            color: "#2e7d32",
+            tiles: [
+              {
+                id: "g_w4_4_1",
+                row: 3,
+                col: 0,
+                stage: "Course & Choice",
+                connector: "artisan",
+                missingWord: "artisan",
+                text: "At Borough Market, we sampled an authentic ______ platter of English farmhouse cheeses.",
+                pt: "No Borough Market, provámos uma autêntica tábua artesanal de queijos de quinta ingleses.",
+                audioText: "At Borough Market, we sampled an authentic artisan platter of English farmhouse cheeses.",
+                options: ["artisan", "artist", "artistic", "artistry"]
+              },
+              {
+                id: "g_w4_4_2",
+                row: 3,
+                col: 1,
+                stage: "Sensory Adjective",
+                connector: "crumbly",
+                missingWord: "crumbly",
+                text: "The vintage mature Cheddar had a sharp, nutty bite and a delightfully ______ texture.",
+                pt: "O queijo Cheddar curado antigo tinha um sabor picante a frutos secos e uma textura maravilhosamente quebradiça.",
+                audioText: "The vintage mature Cheddar had a sharp, nutty bite and a delightfully crumbly texture.",
+                options: ["crumbly", "crumble", "crumbled", "crumbling"]
+              },
+              {
+                id: "g_w4_4_3",
+                row: 3,
+                col: 2,
+                stage: "Flavor & Texture",
+                connector: "savoury",
+                missingWord: "savoury",
+                text: "The warm steak and ale pie delivered a deep, ______ richness with buttery pastry.",
+                pt: "A empada quente de bife com cerveja preta entregou uma riqueza aromática e salgada profunda com massa folhada de manteiga.",
+                audioText: "The warm steak and ale pie delivered a deep, savoury richness with buttery pastry.",
+                options: ["savoury", "savour", "savoured", "savouring"]
+              },
+              {
+                id: "g_w4_4_4",
+                row: 3,
+                col: 3,
+                stage: "Pairing & Verdict",
+                connector: "exquisitely",
+                missingWord: "exquisitely",
+                text: "The sharp cheeses pair ______ with sweet caramelized onion chutney and chilled cider.",
+                pt: "Os queijos curados e intensos harmonizam perfeitamente com chutney doce de cebola caramelizada e sidra fresca.",
+                audioText: "The sharp cheeses pair exquisitely with sweet caramelized onion chutney and chilled cider.",
+                options: ["exquisitely", "exquisite", "exquisiteness", "exquisite-like"]
+              }
+            ]
+          }
+        ]
+      },
+
+      quizzes: [
+        {
+          id: "q_w4_1",
+          type: "mcq",
+          category: "Sensory Describing Words",
+          question: "Which sensory adjective best describes roast beef that is moist, juicy, and tender throughout?",
+          options: [
+            "Succulent",
+            "Stodgy",
+            "Lukewarm",
+            "Bitter"
+          ],
+          correct: 0,
+          explanation: "'Succulent' means delightfully juicy and tender. 🇵🇹 'Suculento/Tenro' (ideal for describing fine roast meats)."
+        },
+        {
+          id: "q_w4_2",
+          type: "fill_blank",
+          category: "British Food Descriptors",
+          sentence: "When food is so delicious and more-ish that you can't stop eating it, British people say it is: '_____'.",
+          correctAnswer: "moreish",
+          hint: "Palavra britânica muito usada para algo viciante/delicioso (starts with 'm')."
+        },
+        {
+          id: "q_w4_3",
+          type: "mcq",
+          category: "Traditional Sunday Roast",
+          question: "What is the classic baked batter dish traditionally served alongside roast beef and gravy on Sundays in Britain?",
+          options: [
+            "Yorkshire Pudding",
+            "Devonshire Scone",
+            "Cornish Pasty",
+            "Eton Mess"
+          ],
+          correct: 0,
+          explanation: "Yorkshire pudding is a baked airy batter made from eggs, flour, and milk, traditionally filled with savory onion gravy! 🇵🇹"
+        },
+        {
+          id: "q_w4_4",
+          type: "fill_blank",
+          category: "Sensory Textures",
+          sentence: "A sauce that is smooth, thick, and cream-like is described as having a '_____ texture'.",
+          correctAnswer: "velvety",
+          hint: "Adjetivo para 'aveludado' em inglês (starts with 'v')."
+        },
+        {
+          id: "q_w4_5",
+          type: "mcq",
+          category: "Portuguese Speaker Transfer (False Friends)",
+          question: "How should a Portuguese speaker translate the word 'salgado' when describing non-sweet dishes (like meat pies or cheese)?",
+          options: [
+            "Savoury (or savory)",
+            "Salty",
+            "Sweetless",
+            "Saline"
+          ],
+          correct: 0,
+          explanation: "In English, 'savoury' means pleasant, rich, non-sweet food. 'Salty' is only used when something contains too much salt! 🇵🇹 'Comida salgada / de sal' = Savoury food."
+        },
+        {
+          id: "q_w4_6",
+          type: "fill_blank",
+          category: "Food Temperature Descriptors",
+          sentence: "When soup or food is served steaming and extremely hot directly from the kitchen, describe it as '_____ hot'.",
+          correctAnswer: "piping",
+          hint: "Expressão em inglês para 'a ferver / a fumegar de quente' ('piping hot')."
+        },
+        {
+          id: "q_w4_7",
+          type: "mcq",
+          category: "British Pub Etiquette",
+          question: "What is the standard etiquette when ordering food and drinks in a traditional British pub?",
+          options: [
+            "Find a table, note the table number, walk to the bar to order and pay, and food is brought to you.",
+            "Sit at any table and wait for a waiter to bring menus and take your order.",
+            "Go into the kitchen and tell the chef what you want.",
+            "You must pay in cash before entering the door."
+          ],
+          correct: 0,
+          explanation: "In traditional British pubs, there is no table service. You order drinks and meals directly at the bar counter with your table number! 🍺"
+        },
+        {
+          id: "q_w4_8",
+          type: "fill_blank",
+          category: "British Idioms & Phrases",
+          sentence: "When ordering a complete meal with all traditional side dishes and garnishes, ask for it 'with all the _____'.",
+          correctAnswer: "trimmings",
+          hint: "Expressão britânica para 'todos os acompanhamentos tradicionais' ('all the trimmings')."
+        },
+        {
+          id: "q_w4_9",
+          type: "mcq",
+          category: "Fish & Chips Condiments",
+          question: "Which two condiments are quintessentially British accompaniments for golden fish and chunky chips?",
+          options: [
+            "Malt vinegar and tangy tartar sauce",
+            "Soy sauce and wasabi",
+            "Maple syrup and melted butter",
+            "Ranch dressing and hot salsa"
+          ],
+          correct: 0,
+          explanation: "Malt vinegar and tartar sauce are the classic British condiments that provide a tangy acidity to cut through crispy fried batter! 🐟"
+        },
+        {
+          id: "q_w4_10",
+          type: "fill_blank",
+          category: "Sensory Flavours",
+          sentence: "A flavor that is pleasantly sharp, acidic, or citrusy (like lemon or fresh tartar sauce) is called '_____'.",
+          correctAnswer: "tangy",
+          hint: "Adjetivo em inglês para um sabor cítrico/picante/ácido agradável (starts with 't')."
+        },
+        {
+          id: "q_w4_11",
+          type: "mcq",
+          category: "British Comfort Desserts",
+          question: "What are the main ingredients of Britain's iconic Sticky Toffee Pudding?",
+          options: [
+            "A moist dark sponge made with finely chopped dates, drenched in warm butterscotch toffee sauce.",
+            "Raw apples topped with chocolate syrup and whipped egg whites.",
+            "Fried dough soaked in honey and cinnamon sugar.",
+            "Gelatin jelly layered with fresh fruit and sponge fingers."
+          ],
+          correct: 0,
+          explanation: "Sticky Toffee Pudding is famous for its rich date sponge soaked in luxurious butterscotch caramel sauce, served with clotted cream or custard! 🍮"
+        },
+        {
+          id: "q_w4_12",
+          type: "fill_blank",
+          category: "Comfort Food Descriptors",
+          sentence: "Hearty, dense, filling British food that keeps you warm in winter (like suet pudding or heavy mash) is colloquially called '_____'.",
+          correctAnswer: "stodgy",
+          hint: "Palavra britânica para comida substancial, pesada e reconfortante (starts with 's')."
+        },
+        {
+          id: "q_w4_13",
+          type: "mcq",
+          category: "Dining Feedback & Compliments",
+          question: "What is the most elegant, polite phrase to express your appreciation for an exceptional meal at a restaurant?",
+          options: [
+            "Please pass my compliments to the chef, everything was cooked to absolute perfection.",
+            "Tell the cook that the food wasn't too bad.",
+            "The food was okay I guess.",
+            "I ate all of it so give me a discount."
+          ],
+          correct: 0,
+          explanation: "'Pass my compliments to the chef' is the timeless, refined way to praise great cooking in English! 🌟"
+        },
+        {
+          id: "q_w4_14",
+          type: "fill_blank",
+          category: "Sensory Texture & Pastry",
+          sentence: "Pastry that is light, delicate, and breaks easily into thin crispy layers is described as '_____ pastry'.",
+          correctAnswer: "flaky",
+          hint: "Adjetivo para 'folhado / em camadas estaladiças' em inglês (starts with 'f')."
+        }
+      ],
+
+      luxuryVocab: {
+        headerTitle: "🍽️ British Gastronomy & Sensory Describing Lexicon",
+        headerDesc: "Explore the ultimate sensory describing words (textures, flavours, aromas), iconic traditional English dishes, British pub dining etiquette, and sophisticated food critic vocabulary!",
+        categories: [
+          {
+            title: "Sensory Describing Words: Textures, Flavours & Tastes ✨",
+            ptTitle: "Palavras Descritivas: Texturas, Sabores e Aromas 🇵🇹",
+            items: [
+              {
+                term: "Succulent & Tender",
+                phonetic: "/ˈsʌkjʊlənt ænd ˈtendə/",
+                pt: "Suculento e Tenro / Macio 🇵🇹",
+                definition: "Juicy, moist, and tender food that retains its natural juices and is easy to chew (especially meats like roast beef or lamb).",
+                example: "The slow-braised beef steak was wonderfully succulent and melted effortlessly in the mouth.",
+                etiquetteTip: "Use 'succulent' instead of 'good meat' to sound like an articulate food critic!"
+              },
+              {
+                term: "Velvety & Silky",
+                phonetic: "/ˈvelvəti ænd ˈsɪlki/",
+                pt: "Aveludado e Sedoso 🇵🇹",
+                definition: "Extremely smooth, rich, and creamy in texture without any lumps or roughness (used for gravies, custard, soups, and chocolate).",
+                example: "The chef smothered the pie in a rich, velvety onion gravy made with red wine.",
+                etiquetteTip: "Great descriptor for creamy mashed potatoes, puddings, or bisques."
+              },
+              {
+                term: "Crisp & Crunchy",
+                phonetic: "/krɪsp ænd ˈkrʌntʃi/",
+                pt: "Crocante e Estaladiço 🇵🇹",
+                definition: "Firm, dry, and easily broken with a satisfying audible crackle when bitten into (such as roast potatoes, batter, or crackling).",
+                example: "The roast potatoes were perfectly crisp on the outside yet fluffy and airy on the inside.",
+                etiquetteTip: "Pair 'crisp on the outside, fluffy inside' for the ultimate potato review!"
+              },
+              {
+                term: "Savoury (Savory)",
+                phonetic: "/ˈseɪvəri/",
+                pt: "Salgado, Aromático e Encorpado 🇵🇹",
+                definition: "Belonging to the category of rich, salted, herb-infused, or umami dishes (as opposed to sweet or sugary items).",
+                example: "British cuisine is celebrated for its hearty savoury pies, including steak and ale or shepherd's pie.",
+                etiquetteTip: "Remember: 'Savoury' means non-sweet; do not use 'salty' unless the food is over-salted!"
+              },
+              {
+                term: "Moreish",
+                phonetic: "/ˈmɔːrɪʃ/",
+                pt: "Viciante, Tão Bom que Apetece Repetir 🇵🇹",
+                definition: "Quintessentially British colloquial adjective used when food is so delectable that it makes you want to eat more of it.",
+                example: "These salted artisan crisps and cheddar bites are dangerously moreish!",
+                etiquetteTip: "A very popular and friendly British slang word heard in every pub and dining room."
+              },
+              {
+                term: "Flaky & Light",
+                phonetic: "/ˈfleɪki ænd laɪt/",
+                pt: "Folhado, em Camadas Finas e Leve 🇵🇹",
+                definition: "Breaking easily into thin, delicate, buttery layers (characteristic of puff pastry, meat pies, and fresh cod fillets).",
+                example: "The Atlantic cod had a golden crust and fell into moist, flaky white flakes.",
+                etiquetteTip: "Used to describe puff pastry, croissants, scones, or cooked white fish."
+              },
+              {
+                term: "Tangy & Zesty",
+                phonetic: "/ˈtæŋi ænd ˈzesti/",
+                pt: "Cítrico, Ácido Agradável e Picante 🇵🇹",
+                definition: "Having a sharp, refreshing, acidic, or citrus-infused taste that stimulates the palate and balances rich dishes.",
+                example: "The tangy tartar sauce with capers and lemon balances the rich fried fish batter exquisitely.",
+                etiquetteTip: "Use 'tangy' to describe pickles, vinegars, chutneys, citrus dressings, and cheeses."
+              },
+              {
+                term: "Stodgy & Hearty",
+                phonetic: "/ˈstɒdʒi ænd ˈhɑːti/",
+                pt: "Consistente, Pesado e Reconfortante 🇵🇹",
+                definition: "Heavy, dense, carbohydrate-rich comfort food that fills the stomach and provides warmth during cold British winters.",
+                example: "After a long rainy hike, there is nothing better than a hearty, slightly stodgy pub meal.",
+                etiquetteTip: "'Stodgy' can be affectionate when describing cozy winter comfort food, but negative if poorly cooked."
+              },
+              {
+                term: "Melt-in-the-mouth",
+                phonetic: "/ˌmelt ɪn ðə ˈmaʊθ/",
+                pt: "Que se Desfaz / Derrete na Boca 🇵🇹",
+                definition: "So tender, soft, or delicate that it requires minimal chewing before dissolving pleasantly.",
+                example: "The slow-cooked pork belly had a crunchy crackling on top and melt-in-the-mouth meat beneath.",
+                etiquetteTip: "Hyphenate when used before a noun (a melt-in-the-mouth sensation)."
+              },
+              {
+                term: "Piping Hot",
+                phonetic: "/ˈpaɪpɪŋ hɒt/",
+                pt: "A Ferver / A Fumegar de Tão Quente 🇵🇹",
+                definition: "Extremely hot, freshly cooked food served with steam rising directly from the dish.",
+                example: "The shepherd's pie was brought straight out of the oven, piping hot and bubbling at the edges.",
+                etiquetteTip: "Always be careful when eating piping hot pies or custards!"
+              }
+            ]
+          },
+
+          {
+            title: "Iconic Traditional English Dishes & Pub Classics 🥩",
+            ptTitle: "Pratos Tradicionais Britânicos e Clássicos de Pub 🇵🇹",
+            items: [
+              {
+                term: "The Sunday Roast & Yorkshire Pudding",
+                phonetic: "/ðə ˈsʌndeɪ rəʊst ænd ˈjɔːkʃə ˈpʊdɪŋ/",
+                pt: "O Assado de Domingo com Pudim de Yorkshire 🇵🇹",
+                definition: "The crown jewel of British culinary tradition: roasted meat (beef, lamb, pork, or chicken) served with roast potatoes, Yorkshire pudding, seasonal vegetables, and rich onion gravy.",
+                example: "Having a traditional Sunday Roast at a country pub with all the trimmings is an essential British experience.",
+                etiquetteTip: "Always pour gravy inside the Yorkshire pudding cavity so it soaks up the savory flavors!"
+              },
+              {
+                term: "Traditional Fish and Chips with Mushy Peas",
+                phonetic: "/trəˈdɪʃənl fɪʃ ænd tʃɪps wɪð ˈmʌʃi piːz/",
+                pt: "Peixe Frito com Batatas e Ervilhas Esmagadas 🇵🇹",
+                definition: "Fresh white fish (cod or haddock) dipped in bubbly beer batter, deep-fried until golden crisp, and served with thick-cut chunky chips, tartar sauce, malt vinegar, and marrowfat mushy peas.",
+                example: "We ordered fish and chips from a seaside chippy and ate them overlooking the ocean.",
+                etiquetteTip: "Sprinkle salt and malt vinegar liberally over both the fish and the chips!"
+              },
+              {
+                term: "Full English Breakfast ('The Full Monty')",
+                phonetic: "/fʊl ˈɪŋɡlɪʃ ˈbrekfəst / ðə fʊl ˈmɒnti/",
+                pt: "Pequeno-Almoço Inglês Completo 🇵🇹",
+                definition: "Substantial breakfast plate featuring fried or poached eggs, back bacon, Cumberland sausages, baked beans, grilled tomatoes, sautéed mushrooms, black pudding, and buttered toast.",
+                example: "A hearty Full English breakfast is guaranteed to set you up for a full day of sightseeing in London.",
+                etiquetteTip: "Served with a steaming mug of English Breakfast tea with a dash of milk."
+              },
+              {
+                term: "Bangers and Mash with Onion Gravy",
+                phonetic: "/ˈbæŋəz ænd mæʃ wɪð ˈʌnjən ˈɡreɪvi/",
+                pt: "Salsichas Artesanais com Puré de Batata e Molho 🇵🇹",
+                definition: "Plump, herbed British pork sausages (often Cumberland or Lincolnshire) served over a generous mound of creamy mashed potatoes and drowned in caramelized onion gravy.",
+                example: "Bangers and mash is one of the most comforting and satisfying pub dinners in Britain.",
+                etiquetteTip: "The nickname 'bangers' originated during WWI when sausages with high water content popped in the pan!"
+              },
+              {
+                term: "Steak and Ale Pie & Shepherd's Pie",
+                phonetic: "/steɪk ænd eɪl paɪ / ˈʃepədz paɪ/",
+                pt: "Empada de Bife e Cerveja / Empadão de Borrego 🇵🇹",
+                definition: "Savory British meat pies: Steak & Ale is braised beef chuck in rich dark beer gravy under golden puff pastry; Shepherd's Pie is minced lamb baked beneath a golden crested mashed potato crust (Cottage Pie uses minced beef).",
+                example: "Shepherd's pie with a crispy browned potato crust is the ultimate rainy day comfort food.",
+                etiquetteTip: "Remember: Shepherd's Pie = Lamb (shepherds herd sheep); Cottage Pie = Beef!"
+              },
+              {
+                term: "Warm Sticky Toffee Pudding",
+                phonetic: "/wɔːm ˈstɪki ˈtɒfi ˈpʊdɪŋ/",
+                pt: "Bolo Quente com Molho Toffee e Caramelo 🇵🇹",
+                definition: "Britain's favorite restaurant dessert: an ultra-moist sponge cake packed with pureed Medjool dates, drenched in warm butterscotch toffee sauce, and served with clotted cream or custard.",
+                example: "The sticky toffee pudding was so decadent and luscious that everyone wanted a bite.",
+                etiquetteTip: "Order it with 'custard' (hot crème anglaise) or 'Cornish clotted cream ice cream'!"
+              },
+              {
+                term: "Apple & Blackberry Crumble with Custard",
+                phonetic: "/ˈæpl ænd ˈblækbəri ˈkrʌmbl wɪð ˈkʌstəd/",
+                pt: "Crumble de Maçã e Amora com Creme Inglês 🇵🇹",
+                definition: "Tart stewed apples and wild blackberries baked underneath a crunchy golden topping of butter, flour, oats, and brown sugar, served with piping hot vanilla custard.",
+                example: "Homemade apple crumble with custard is the definition of nostalgic British home baking.",
+                etiquetteTip: "Pour the hot custard generously all over the crunchy crumble topping."
+              },
+              {
+                term: "The Ploughman's Lunch & Mature Cheddar",
+                phonetic: "/ðə ˈplaʊmənz lʌntʃ ænd məˈtʃʊə ˈtʃedə/",
+                pt: "Almoço à Lavrador com Queijo Cheddar Curado 🇵🇹",
+                definition: "Traditional cold British pub lunch consisting of crusty artisan bread, thick wedges of sharp mature farmhouse Cheddar or Stilton, sweet Branston pickle, pickled onions, butter, and apple slices.",
+                example: "We enjoyed a sunny afternoon in a beer garden eating a classic Ploughman's lunch.",
+                etiquetteTip: "Eat it casually by cutting chunks of bread and spreading butter, cheese, and pickle together."
+              }
+            ]
+          },
+
+          {
+            title: "British Pub Dining Etiquette & Beverage Terminology 🍺",
+            ptTitle: "Etiqueta de Pubs Britânicos e Bebidas Tradicionais 🇵🇹",
+            items: [
+              {
+                term: "Ordering at the Bar & Bar Tabs",
+                phonetic: "/ˈɔːdərɪŋ æt ðə bɑː ænd bɑː tæbz/",
+                pt: "Pedir ao Balcão e Abrir Conta no Pub 🇵🇹",
+                definition: "In British pubs, patrons walk up to the bar counter to order food and drinks. You can pay immediately or leave a card with the bartender to 'open a tab' for your table.",
+                example: "Can I open a tab for Table 12, please? We'll have two pints of ale and two Sunday roasts.",
+                etiquetteTip: "Never wave money or snap your fingers at a British bartender; simply wait patiently and make polite eye contact!"
+              },
+              {
+                term: "Real Cask Ale & Draft Bitter",
+                phonetic: "/rɪəl kɑːsk eɪl ænd drɑːft ˈbɪtə/",
+                pt: "Cerveja de Barril Tradicional Britânica 🇵🇹",
+                definition: "Unpasteurized, naturally conditioned beer served at cellar temperature (around 11–13°C) directly from casks via hand-pulled beer pumps.",
+                example: "Could you recommend a smooth, malty real ale with low carbonation?",
+                etiquetteTip: "Traditional British ales are served cool (cellar temperature), not ice-cold like American lagers!"
+              },
+              {
+                term: "All the Trimmings",
+                phonetic: "/ɔːl ðə ˈtrɪmɪŋz/",
+                pt: "Com Todos os Acompanhamentos Tradicionais 🇵🇹",
+                definition: "An idiomatic phrase meaning a dish comes with all traditional accompaniments, side dishes, sauces, and garnishes included.",
+                example: "We ordered the Christmas turkey roast with all the trimmings: stuffing, pigs in blankets, and cranberry sauce.",
+                etiquetteTip: "Use this phrase when ordering roast dinners or holiday feasts."
+              },
+              {
+                term: "Sunday Lunch Culture & Gastro-pubs",
+                phonetic: "/ˈsʌndeɪ lʌntʃ ˈkʌltʃə ænd ˈɡæstrəʊ pʌbz/",
+                pt: "Cultura do Almoço de Domingo e Gastro-Pubs 🇵🇹",
+                definition: "A beloved social ritual where families and friends gather between 12 PM and 4 PM on Sundays at cozy pubs for hearty meals and lively conversation.",
+                example: "Gastro-pubs elevated British pub dining by combining rustic historic charm with Michelin-level culinary quality.",
+                etiquetteTip: "Always book your Sunday lunch table several days in advance at popular London gastro-pubs!"
+              }
+            ]
+          }
+        ]
+      },
+
+      sensorySlideshow: [
+        {
+          id: "slide_1",
+          word: "Succulent & Tender",
+          phonetic: "/ˈsʌkjʊlənt ænd ˈtendə/",
+          pt: "Suculento e Tenro / Macio 🇵🇹",
+          definition: "Juicy, moist, and tender meat that retains natural savoury juices in every single bite.",
+          dishName: "Traditional British Sunday Roast with Prime Beef & Yorkshire Pudding 🥩",
+          image: "images/succulent_sunday_roast.jpg",
+          example: "The slow-cooked roast beef was wonderfully succulent and tender, smothered in velvety gravy.",
+          audioText: "The slow-cooked roast beef was wonderfully succulent and tender, smothered in velvety gravy."
+        },
+        {
+          id: "slide_2",
+          word: "Crisp & Crunchy",
+          phonetic: "/krɪsp ænd ˈkrʌntʃi/",
+          pt: "Crocante e Estaladiço 🇵🇹",
+          definition: "Firm, dry, and making a satisfying crackling sound when bitten; light and golden.",
+          dishName: "Seaside Beer-Battered Fish & Chips with Tartar Sauce 🐟",
+          image: "images/crispy_fish_chips.jpg",
+          example: "The beer-batter crust is extraordinarily golden, light, and crispy on the outside.",
+          audioText: "The beer-batter crust is extraordinarily golden, light, and crispy on the outside."
+        },
+        {
+          id: "slide_3",
+          word: "Melt-in-the-mouth",
+          phonetic: "/ˌmelt ɪn ðə ˈmaʊθ/",
+          pt: "Que se Desfaz / Derrete na Boca 🇵🇹",
+          definition: "So tender, soft, or delicate that it requires minimal chewing before dissolving pleasantly.",
+          dishName: "Warm Sticky Toffee Pudding drenched in Butterscotch Toffee Sauce 🍮",
+          image: "images/sticky_toffee_pudding.jpg",
+          example: "The warm date sponge drenched in butterscotch creates a heavenly, melt-in-the-mouth sensation.",
+          audioText: "The warm date sponge drenched in butterscotch creates a heavenly melt-in-the-mouth sensation."
+        },
+        {
+          id: "slide_4",
+          word: "Velvety & Silky",
+          phonetic: "/ˈvelvəti ænd ˈsɪlki/",
+          pt: "Aveludado, Cremoso e Sedoso 🇵🇹",
+          definition: "Extremely smooth, rich, and creamy in texture without any lumps (gravy, soup, custard).",
+          dishName: "Bangers and Mash with Caramelized Onion Gravy 🌭",
+          image: "images/dilemma_food.jpg",
+          example: "The creamy buttered mashed potatoes and rich onion gravy have an irresistible velvety smoothness.",
+          audioText: "The creamy buttered mashed potatoes and rich onion gravy have an irresistible velvety smoothness."
+        },
+        {
+          id: "slide_5",
+          word: "Flaky & Savoury",
+          phonetic: "/ˈfleɪki ænd ˈseɪvəri/",
+          pt: "Folhado, em Camadas Finas e Salgado / Aromático 🇵🇹",
+          definition: "Breaking easily into thin, delicate, buttery layers; rich umami filling.",
+          dishName: "Traditional Steak & Ale Puff Pastry Meat Pie 🥧",
+          image: "images/dilemma_food.jpg",
+          example: "The steak and ale pie has a golden, flaky puff pastry crust packed with tender braised beef.",
+          audioText: "The steak and ale pie has a golden flaky puff pastry crust packed with tender braised beef."
+        },
+        {
+          id: "slide_6",
+          word: "Fluffy & Indulgent",
+          phonetic: "/ˈflʌfi ænd ɪnˈdʌldʒənt/",
+          pt: "Fofo, Areoso e Delicioso 🇵🇹",
+          definition: "Light, soft texture paired with ultra-rich golden cream and sweet strawberry preserve.",
+          dishName: "The Savoy Afternoon Tea with Warm Scones & Clotted Cream 🫖",
+          image: "images/afternoon_tea.jpg",
+          example: "Warm, freshly baked scones are fluffy in the middle and topped with thick Devonshire clotted cream.",
+          audioText: "Warm freshly baked scones are fluffy in the middle and topped with thick Devonshire clotted cream."
+        },
+        {
+          id: "slide_7",
+          word: "Crumbly & Sharp",
+          phonetic: "/ˈkrʌmbli ænd ʃɑːp/",
+          pt: "Quebradiço e Picante / Intenso 🇵🇹",
+          definition: "Aged cheese that breaks into distinct fragments with an intense, nutty bite.",
+          dishName: "The Ploughman's Lunch & Mature Somerset Farmhouse Cheddar 🧀",
+          image: "images/soho_cafe.jpg",
+          example: "The vintage mature cheddar has a crumbly texture and sharp flavour that cuts through sweet chutney.",
+          audioText: "The vintage mature cheddar has a crumbly texture and sharp flavour that cuts through sweet chutney."
+        },
+        {
+          id: "slide_8",
+          word: "Moreish",
+          phonetic: "/ˈmɔːrɪʃ/",
+          pt: "Viciante / Tão Bom que Apetece Continuar a Comer 🇵🇹",
+          definition: "Quintessentially British colloquial adjective for food so delectable you can't stop eating it.",
+          dishName: "Crispy Golden Roast Potatoes (Roasties) with Sea Salt & Rosemary 🥔",
+          image: "images/succulent_sunday_roast.jpg",
+          example: "These golden roast potatoes tossed in sea salt and rosemary are dangerously moreish!",
+          audioText: "These golden roast potatoes tossed in sea salt and rosemary are dangerously moreish!"
+        },
+        {
+          id: "slide_9",
+          word: "Tangy & Zesty",
+          phonetic: "/ˈtæŋi ænd ˈzesti/",
+          pt: "Cítrico e Ácido Agradável 🇵🇹",
+          definition: "Having a sharp, refreshing, acidic taste that cleanses the palate and balances rich dishes.",
+          dishName: "Homemade Capers Tartar Sauce & Fresh Lemon Wedge 🍋",
+          image: "images/crispy_fish_chips.jpg",
+          example: "A squeeze of fresh lemon and a dollop of tangy tartar sauce balances the fried fish to perfection.",
+          audioText: "A squeeze of fresh lemon and a dollop of tangy tartar sauce balances the fried fish to perfection."
+        },
+        {
+          id: "slide_10",
+          word: "Piping Hot & Hearty",
+          phonetic: "/ˈpaɪpɪŋ hɒt ænd ˈhɑːti/",
+          pt: "A Ferver de Quente e Substancial / Reconfortante 🇵🇹",
+          definition: "Steaming fresh from the kitchen; filling, comforting food that warms the body.",
+          dishName: "The Full English Breakfast ('The Full Monty') with Sizzling Sausages 🍳",
+          image: "images/dilemma_food.jpg",
+          example: "A hearty Full English breakfast served piping hot with sausages, bacon, eggs, and toast.",
+          audioText: "A hearty Full English breakfast served piping hot with sausages bacon eggs and toast."
+        }
+      ]
     }
   }
 };
 
 // Set top-level getters / default active week references for backwards compatibility
 function syncActiveWeekData(weekNum) {
-  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
+  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[4] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
   LONDON_VOCAB_DATA.activeWeek = weekNum;
   LONDON_VOCAB_DATA.lessonTitle = w.lessonTitle;
   LONDON_VOCAB_DATA.targetLevel = w.targetLevel;
@@ -1773,11 +2765,13 @@ function syncActiveWeekData(weekNum) {
   LONDON_VOCAB_DATA.quizzes = w.quizzes;
   LONDON_VOCAB_DATA.gridGame = w.gridGame;
   LONDON_VOCAB_DATA.luxuryVocab = w.luxuryVocab;
+  LONDON_VOCAB_DATA.sensorySlideshow = w.sensorySlideshow || null;
 }
 
-// Initial sync to activeWeek = 3
-syncActiveWeekData(3);
+// Initial sync to activeWeek = 4
+syncActiveWeekData(4);
 
 if (typeof module !== 'undefined') {
   module.exports = { LONDON_VOCAB_DATA, syncActiveWeekData };
 }
+

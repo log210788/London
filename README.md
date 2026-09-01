@@ -4,6 +4,7 @@ An interactive Preply ESL web application featuring an **8-Week Intermediate (B1
 - **Week 1**: *"Would You Rather...?" (Hypothetical Choices & Second Conditionals)*
 - **Week 2**: *"The Art of Storytelling & Personal Anecdotes"* + **🧩 The Add-the-Grid Story Game**
 - **Week 3**: *"Travel, Luxury Hotels & Airport Scenarios"* + **✈️ The Luxury Traveller's Concierge & Airport Challenge**
+- **Week 4**: *"Gastronomy, Traditional British Food & Social Dining"* + **🍽️ The London Food Critic & Gastronomy Challenge**
 
 ---
 
@@ -11,21 +12,21 @@ An interactive Preply ESL web application featuring an **8-Week Intermediate (B1
 
 1. **🌸 Student Homework Portal (`student_homework.html`)**:
    - **100% Student-Facing** (No teacher notes or lesson plans).
-   - Features Visual Scene Cards, Phrase Banks with British Audio TTS, 10 Interactive Prompt Cards per week, **🧩 Interactive Challenge Games** (Add-the-Grid & Concierge Challenge), 12 Auto-Graded Homework Quizzes, and a 1-click Preply Report Exporter.
+   - Features Visual Scene Cards, Phrase Banks with British Audio TTS, 10 Interactive Prompt Cards per week, **🧩 Interactive Challenge Games** (Add-the-Grid, Concierge Challenge & Food Critic Challenge), 14 Auto-Graded Homework Quizzes per active week, and a 1-click Preply Report Exporter.
    - **Direct Link**: [`student_homework.html`](file:///e:/Documents/Gabriela/student_homework.html)
 
 2. **🍎 Teacher & Tutor Hub (`index.html`)**:
-   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Weeks 1, 2 & 3, warm-up prompts, indirect question teaching guides, hotel diplomacy notes, and Portuguese speaker tips 🇵🇹.
+   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Weeks 1, 2, 3 & 4, warm-up prompts, sensory adjective guides, pub ordering etiquette notes, and Portuguese speaker tips 🇵🇹.
    - **Direct Link**: [`index.html`](file:///e:/Documents/Gabriela/index.html)
 
 ---
 
-## 🧩 Week 2 Main Game: "The Storyteller's Add-The-Grid Game"
+## 🍽️ Week 4 Main Game: "The London Food Critic & Gastronomy Challenge"
 
-- **4x4 Grid Matrix Board**: Students build 4 complete Story Anecdotes across 16 grid cells (1. Hook ➔ 2. Background Scene ➔ 3. Plot Twist ➔ 4. Resolution).
-- **Interactive Challenge Modals**: Selecting story blocks prompts students to complete narrative tense challenges (Past Simple vs Past Continuous vs Past Perfect) and time connectors (*"Out of nowhere...", "Before I knew it...", "Looking back..."*).
-- **Combo Arc Unlocks**: Completing a full 4-tile story row triggers glowing celebration animations and awards bonus points (+100 Pts).
-- **Native British TTS Audio**: Clicking completed grid tiles reads the full sentence aloud with natural intonation and dramatic pauses!
+- **4x4 Grid Matrix Review Board**: Students build 4 complete Culinary Reviews across 16 grid cells (1. Course & Choice ➔ 2. Sensory Adjective ➔ 3. Flavor & Texture Profile ➔ 4. Pairing & Verdict).
+- **Interactive Challenge Modals**: Selecting food tiles prompts students to master sensory describing words (*succulent, velvety, crisp, flaky, moreish, tangy, piping hot, stodgy, melt-in-the-mouth*) and English classics (*Sunday Roast, Fish & Chips, Sticky Toffee Pudding, Borough Market Cheddar*).
+- **Combo Arc Unlocks**: Completing a full 4-tile culinary review row triggers celebration animations and awards bonus points (+100 Pts).
+- **Native British TTS Audio**: Clicking completed grid tiles reads the full food review aloud with natural pronunciation!
 
 ---
 
