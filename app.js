@@ -363,6 +363,16 @@ document.addEventListener('DOMContentLoaded', () => {
         pane.classList.remove('revealed');
       }
     }
+    const dishBar = document.querySelector('.slideshow-dish-bar');
+    if (dishBar) {
+      if (slideRevealed) {
+        dishBar.classList.add('revealed');
+        dishBar.classList.remove('hidden');
+      } else {
+        dishBar.classList.remove('revealed');
+        dishBar.classList.add('hidden');
+      }
+    }
     const actionBtn = document.querySelector('.slideshow-action-btn');
     if (actionBtn) {
       actionBtn.textContent = slideRevealed ? '🔁 Hide & Re-Test' : '📸 Reveal Food & Image';
@@ -458,25 +468,31 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </div>
 
-          <!-- Right: Visual Image Pane with Reveal Overlay -->
-          <div class="slideshow-visual-pane ${slideRevealed ? 'revealed' : ''}">
-            <img src="${current.image}" alt="${current.dishName}" class="slideshow-img" loading="lazy">
-            
-            <div class="slideshow-mystery-overlay">
-              <span style="font-size: 2.8rem; margin-bottom: 4px;">🍽️</span>
-              <h4 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 6px;">Which British dish matches "${current.word.split('&')[0].trim()}"?</h4>
-              <p style="font-size: 0.85rem; opacity: 0.9; margin: 0 0 14px 0;">Test your memory, then click below to reveal the dish and high-definition photo!</p>
-              <button class="slideshow-reveal-btn" onclick="window.toggleSlideReveal(true)">
-                <span>📸</span> Reveal Image & English Dish
-              </button>
+          <!-- Right: Visual Image Column -->
+          <div class="slideshow-visual-column">
+            <div class="slideshow-visual-pane ${slideRevealed ? 'revealed' : ''}">
+              <img src="${current.image}" alt="${current.dishName}" class="slideshow-img" loading="lazy">
+              
+              <div class="slideshow-mystery-overlay">
+                <span style="font-size: 2.8rem; margin-bottom: 4px;">🍽️</span>
+                <h4 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 6px;">Which British dish matches "${current.word.split('&')[0].trim()}"?</h4>
+                <p style="font-size: 0.85rem; opacity: 0.9; margin: 0 0 14px 0;">Test your memory, then click below to reveal the dish and high-definition photo!</p>
+                <button class="slideshow-reveal-btn" onclick="window.toggleSlideReveal(true)">
+                  <span>📸</span> Reveal Food Image
+                </button>
+              </div>
             </div>
 
-            <div class="slideshow-dish-tag">
-              <div>
-                <span style="font-size: 0.75rem; text-transform: uppercase; color: var(--accent-gold); display: block;">Matching English Dish</span>
-                <span>${current.dishName}</span>
+            <!-- Clean Dish Bar Below the Image (Does NOT cover the photo) -->
+            <div class="slideshow-dish-bar ${slideRevealed ? 'revealed' : 'hidden'}">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span style="font-size: 1.2rem;">🇬🇧</span>
+                <div>
+                  <span style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--primary); font-weight: 700; display: block;">Matching English Dish</span>
+                  <strong style="font-size: 0.95rem; color: var(--text-dark);">${current.dishName}</strong>
+                </div>
               </div>
-              <button class="audio-btn-sm" style="background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.4);" onclick="window.playAudio('${current.dishName.replace(/'/g, "\\'")}')">🔊</button>
+              <button class="audio-btn-sm" title="Listen to Dish Name" onclick="window.playAudio('${current.dishName.replace(/'/g, "\\'")}')">🔊</button>
             </div>
           </div>
         </div>
