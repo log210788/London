@@ -40,18 +40,19 @@ const LONDON_VOCAB_DATA = {
       ptTitle: "Gastronomia, Comida Tradicional Britânica e Palavras Descritivas 🇵🇹",
       focus: "Ordering in traditional British pubs & restaurants, sensory describing words (textures, flavors, aromas), British pub etiquette, English culinary classics.",
       grammar: "Sensory & Expressive Describing Words (crisp, succulent, velvety, savoury, stodgy, moreish, piping hot)",
-      status: "Active Week 🌟",
-      isActive: true,
+      status: "Completed / Practice Available",
+      isActive: false,
       link: "#"
     },
     {
       week: 5,
       title: "Pop Culture, Movies & Binge-Worthy Series",
       ptTitle: "Cultura Pop, Filmes e Séries 🇵🇹",
-      focus: "Reviewing shows, debating character choices, recommending books/movies.",
-      grammar: "Relative Clauses & Expressive Adjectives",
-      status: "Upcoming (Week 5)",
-      isActive: false
+      focus: "Reviewing shows, debating character choices, recommending books/movies, and film festival debates.",
+      grammar: "Relative Clauses (Defining & Non-defining) & Expressive Adjectives",
+      status: "Active Week 🌟",
+      isActive: true,
+      link: "#"
     },
     {
       week: 6,
@@ -2745,13 +2746,781 @@ const LONDON_VOCAB_DATA = {
           audioText: "A hearty Full English breakfast served piping hot with sausages bacon eggs and toast."
         }
       ]
-    }
+    },
+    5: {
+      lessonTitle: "Pop Culture, Movies & Binge-Worthy Series: Reviews, Debates & Plot Twists 🎬🍿",
+      targetLevel: "Intermediate (B1/B2)",
+      duration: "50–60 minutes",
+      nativeLanguage: "Portuguese 🇵🇹",
+      focus: "Reviewing films and streaming series, debating character motivations and controversial plot twists, mastering Defining vs Non-defining Relative Clauses (who, which, that, whose, where, when), using nuanced cinema adjectives (gripping, mind-bending, far-fetched, binge-worthy, overhyped), and polite discussion etiquette.",
+
+      teacherLessonPlan: {
+        lessonTitle: "Preply 1-on-1 Lesson Plan: 'Pop Culture, Movies & Binge-Worthy Series' (Week 5)",
+        duration: "50–60 Minutes",
+        level: "Intermediate (B1/B2)",
+        studentProfile: "Intermediate ESL learner (Gabriela / Preply student)",
+        focus: "Relative clauses (defining vs non-defining), expressive cinema & TV review vocabulary, debating controversial endings, character arcs, and Portuguese false friends.",
+
+        timeline: [
+          {
+            time: "00:00 - 00:10 (5–10 mins)",
+            stage: "1. Warm-Up & Pop Culture Icebreakers",
+            goal: "Break the ice with spontaneous entertainment preferences and gauge comfort discussing films.",
+            activity: "Ask the student 3 quick engaging warm-up questions:\n1. 'What was the last series or movie you watched, and did it truly live up to all the hype?'\n2. 'Are you someone who binges an entire season in one weekend, or do you prefer savoring one episode a week?'\n3. 'Have you ever watched a film ending that made you genuinely furious or left you with endless questions?'",
+            teacherPrompt: "Note whether she defaults to 'it was very good / boring' and challenge her to describe WHY: 'What made it good? The acting, the plot twist, or the atmosphere?'"
+          },
+          {
+            time: "00:10 - 00:20 (10 mins)",
+            stage: "2. Target Structure: Defining vs. Non-Defining Relative Clauses & Cinema Adjectives",
+            goal: "Master relative pronouns (who, which, that, whose, where, when) and expressive review vocabulary.",
+            activity: "Explore two structural concepts:\n• Defining Relative Clauses (Essential info, NO commas, can use 'that'): 'The series that I binge-watched was mind-bending.' (Omission allowed: 'The series I binge-watched...')\n• Non-Defining Relative Clauses (Extra info, ALWAYS with commas, NEVER use 'that'): 'Cillian Murphy, who won an Academy Award, gave an extraordinary performance.'\n• Possessive 'Whose': 'The director whose latest film broke box-office records...'\n• Film Review Adjectives: Replace 'good/bad' with *gripping* (emocionante), *mind-bending* (surreal/intrigante), *heart-wrenching* (comovente), *far-fetched* (inverosímil), *binge-worthy* (viciante), *overhyped* (sobrevalorizado).",
+            teacherPrompt: "Drill the comma pause in speech! When saying a non-defining clause, emphasize the vocal pause: 'Christopher Nolan [pause], who directed Oppenheimer [pause], loves practical effects.'"
+          },
+          {
+            time: "00:20 - 00:50 (30 mins)",
+            stage: "3. Visual Dilemma Cards, Movie Debates & The Film Critic Grid Game",
+            goal: "Apply target structures in authentic film debates, dilemma cards, and complete the 4x4 Film Critic Matrix.",
+            activity: "• Practice 4 Visual Scene Cards (Curzon Soho Cinema, Rainy Binge Marathon, British Victorian Mystery, Film Club Fan Theories).\n• Debate 2–3 Conversation Cards (e.g., Subtitles vs Dubbing, Sympathetic Villains, Book Adaptations).\n• Play 'The London Film Critic & Binge-Watcher Challenge' on the homework portal to build 4 cinematic reviews.",
+            teacherPrompt: "Encourage active disagreement using polite conversational softening: 'I see where you're coming from, but if you look at the character's backstory...'"
+          },
+          {
+            time: "00:50 - 01:00 (5–10 mins)",
+            stage: "4. Feedback, Portuguese Transfer Watch & Homework Assignment",
+            goal: "Consolidate vocabulary corrections, eliminate false friends, and assign Week 5 homework.",
+            activity: "• Praise 2–3 advanced relative clause combinations used naturally.\n• Correct common Portuguese false friends:\n  - *Assistir* ➔ *Watch* (NOT *assist* - *assist* means to help someone!)\n  - *Legendas* ➔ *Subtitles* (NOT *legends* - *legend* is a myth!)\n  - *Crítica* ➔ *Review* (film critique) vs *criticism* (complaint).\n  - *História* ➔ *Story* (narrative) vs *History* (historical facts).\n• Assign Week 5 Film Critic Grid Challenge & 14 Practice Quizzes.",
+            teacherPrompt: "Remind the student to complete all 14 quizzes, practice the British TTS pronunciation, and download her Preply Report (.txt) to send in the chat!"
+          }
+        ],
+
+        teacherTips: [
+          {
+            title: "Defining vs. Non-Defining Relative Clauses: The Comma Rule 📝",
+            desc: "Portuguese speakers frequently confuse 'that' and 'which'. Emphasize: if the clause provides essential identifying information, use 'that' or 'which' with NO commas. If it's bonus biographical/extra trivia, commas are mandatory and 'that' is strictly forbidden in formal English."
+          },
+          {
+            title: "Relative Pronoun Omission (Contact Clauses) 💡",
+            desc: "Explain that in English, when the relative pronoun is the object of the verb (not the subject), native speakers almost always omit it: 'The film [that] I watched' ➔ 'The film I watched'. In Portuguese ('O filme que vi'), the pronoun is obligatory. Point this out as a natural fluency booster!"
+          },
+          {
+            title: "Portuguese Speaker Transfer Watch 🇵🇹",
+            desc: "Watch out for: 'I assisted a movie' ➔ *I watched a movie*; 'I like movies with legends' ➔ *I like movies with subtitles*; 'The history was good' ➔ *The story was good*; 'He is a character which' ➔ *He is a character who/whom*."
+          },
+          {
+            title: "Elevating Opinions Beyond 'Good' and 'Boring' 🌟",
+            desc: "Encourage the student to use specific cinematic critique words: replace 'bad' with *far-fetched*, *predictable*, or *underwhelming*; replace 'good' with *gripping*, *thought-provoking*, *unmissable*, or *masterfully directed*."
+          }
+        ]
+      },
+
+      functionalLanguage: [
+        {
+          category: "Recommending & Pitching Shows and Movies",
+          ptSubtitle: "Recomendar e Apresentar Séries e Filmes 🇵🇹",
+          phrases: [
+            { text: "It's an absolute must-watch; I couldn't tear myself away from the screen!", pt: "É de visualização obrigatória; não consegui tirar os olhos do ecrã!", phonetic: "/ɪts ən ˈæbsəluːt mʌst wɒtʃ aɪ ˈkʊdnt teə maɪˈself əˈweɪ frəm ðə skriːn/" },
+            { text: "If you enjoy psychological thrillers with shocking twists, this is right up your street.", pt: "Se gostas de thrillers psicológicos com reviravoltas chocantes, isto é mesmo a tua cara.", phonetic: "/ɪf juː ɪnˈdʒɔɪ ˌsaɪkəˈlɒdʒɪkl ˈθrɪləz wɪð ˈʃɒkɪŋ twɪsts ðɪs ɪz raɪt ʌp jɔː striːt/" },
+            { text: "It's a gripping miniseries that you can easily binge-watch in a single weekend.", pt: "É uma minissérie empolgante que consegues facilmente devorar num único fim de semana.", phonetic: "/ɪts ə ˈɡrɪpɪŋ ˈmɪnisɪəriːz ðæt juː kæn ˈiːzəli bɪndʒ wɒtʃ ɪn ə ˈsɪŋɡl ˌwiːkˈend/" },
+            { text: "The pilot episode starts a bit slow, but stick with it because the payoff is incredible.", pt: "O episódio piloto começa um pouco lento, mas vale a pena continuar porque a recompensa é incrível.", phonetic: "/ðə ˈpaɪlət ˈepɪsəʊd stɑːts ə bɪt sləʊ bʌt stɪk wɪð ɪt bɪˈkɒz ðə ˈpeɪɒf ɪz ɪnˈkredəbl/" }
+          ]
+        },
+        {
+          category: "Debating Character Arcs & Plot Twists",
+          ptSubtitle: "Debater Personagens e Reviravoltas no Enredo 🇵🇹",
+          phrases: [
+            { text: "The protagonist, whose moral compass is deeply flawed, makes fascinating decisions.", pt: "O protagonista, cuja bússola moral é profundamente imperfeita, toma decisões fascinantes.", phonetic: "/ðə prəˈtæɡənɪst huːz ˈmɒrəl ˈkʌmpəs ɪz ˈdiːpli flɔːd meɪks ˈfæsɪneɪtɪŋ dɪˈsɪʒnz/" },
+            { text: "What caught me completely off guard was the massive plot twist in episode four.", pt: "O que me apanhou totalmente de surpresa foi a enorme reviravolta no episódio quatro.", phonetic: "/wɒt kɔːt miː kəmˈpliːtli ɒf ɡɑːd wəz ðə ˈmæsɪv plɒt twɪst ɪn ˈepɪsəʊd fɔː/" },
+            { text: "The villain is written with such empathy that you actually catch yourself rooting for him.", pt: "O vilão foi escrito com tanta empatia que damos por nós a torcer por ele.", phonetic: "/ðə ˈvɪlən ɪz ˈrɪtn wɪð sʌtʃ ˈempəθi ðæt juː ˈæktʃuəli kætʃ jɔːˈself ˈruːtɪŋ fə hɪm/" },
+            { text: "The ending left several glaring plot holes which the writers never bothered to explain.", pt: "O final deixou vários furos gritantes no enredo que os argumentistas nunca se deram ao trabalho de explicar.", phonetic: "/ði ˈendɪŋ left ˈsevrəl ˈɡleərɪŋ plɒt həʊlz wɪtʃ ðə ˈraɪtəz ˈnevə ˈbɒðəd tuː ɪkˈspleɪn/" }
+          ]
+        },
+        {
+          category: "Nuanced Film Critique & Expressive Adjectives",
+          ptSubtitle: "Crítica de Cinema e Adjetivos Expressivos 🇵🇹",
+          phrases: [
+            { text: "While visually stunning, I found the plot rather far-fetched and predictable.", pt: "Embora visualmente deslumbrante, achei o enredo bastante forçado e previsível.", phonetic: "/waɪl ˈvɪʒuəli ˈstʌnɪŋ aɪ faʊnd ðə plɒt ˈrɑːðə fɑː fetʃt ænd prɪˈdɪktəbl/" },
+            { text: "The chemistry between the lead actors, who carry the entire film, is breathtaking.", pt: "A química entre os atores principais, que carregam o filme inteiro às costas, é de cortar a respiração.", phonetic: "/ðə ˈkemɪstri bɪˈtwiːn ðə liːd ˈæktəz huː ˈkæri ði ɪnˈtaɪə fɪlm ɪz ˈbreθteɪkɪŋ/" },
+            { text: "To be brutally honest, I felt the second season was totally overhyped by critics.", pt: "Para ser brutalmente sincero, senti que a segunda temporada foi totalmente sobrevalorizada pelos críticos.", phonetic: "/tə biː ˈbruːtəli ˈɒnɪst aɪ felt ðə ˈsekənd ˈsiːzn wəz ˈtəʊtəli ˌəʊvəˈhaɪpt baɪ ˈkrɪtɪks/" },
+            { text: "It's a poignant, heart-wrenching drama that genuinely brought tears to my eyes.", pt: "É um drama comovente e de cortar o coração que genuinamente me arrancou lágrimas.", phonetic: "/ɪts ə ˈpɔɪnjənt hɑːt ˈrentʃɪŋ ˈdrɑːmə ðæt ˈdʒenjuɪnli brɔːt tɪəz tə maɪ aɪz/" }
+          ]
+        },
+        {
+          category: "Handling Spoilers & Controversial Finales",
+          ptSubtitle: "Evitar Spoilers e Discutir Finais Polémicos 🇵🇹",
+          phrases: [
+            { text: "Don't worry, no spoilers! You have to experience that final scene for yourself.", pt: "Não te preocupes, sem spoilers! Tens de viver aquela cena final por ti mesmo.", phonetic: "/dəʊnt ˈwʌri nəʊ ˈspɔɪləz juː hæv tuː ɪkˈspɪəriəns ðæt ˈfaɪnl siːn fə jɔːˈself/" },
+            { text: "I see where you're coming from, but I think the ambiguous ending was pure genius.", pt: "Percebo o teu ponto de vista, mas acho que o final ambíguo foi pura genialidade.", phonetic: "/aɪ siː weə jɔː ˈkʌmɪŋ frɒm bʌt aɪ θɪŋk ði æmˈbɪɡjuəs ˈendɪŋ wəz pjʊə ˈdʒiːniəs/" },
+            { text: "The season finale was such a massive cliffhanger that fans were outraged on social media.", pt: "O final de temporada terminou com um suspense tão grande que os fãs ficaram indignados nas redes sociais.", phonetic: "/ðə ˈsiːzn fɪˈnɑːli wəz sʌtʃ ə ˈmæsɪv ˈklɪfhæŋə ðæt fænz wɜːr ˈaʊtreɪdʒd ɒn ˈsəʊʃl ˈmiːdiə/" },
+            { text: "They completely rushed the character arcs in the final season, which ruined the payoff.", pt: "Apressaram completamente a evolução das personagens na última temporada, o que estragou o clímax.", phonetic: "/ðeɪ kəmˈpliːtli rʌʃt ðə ˈkærəktər ɑːks ɪn ðə ˈfaɪnl ˈsiːzn wɪtʃ ˈruːɪnd ðə ˈpeɪɒf/" }
+          ]
+        }
+      ],
+
+      visualCards: [
+        {
+          id: "vis_movie_soho_curzon",
+          title: "The Soho Curzon Indie Cinema Premiere 🎟️",
+          category: "Category A: The Big Screen Experience",
+          image: "images/curzon_cinema.jpg",
+          badge: "Boutique West End Cinema",
+          ptTranslation: "A Estreia no Cinema Independente de Soho 🇵🇹",
+          description: "You are meeting friends at the historic Curzon Soho cinema on Shaftesbury Avenue for an exclusive indie festival screening. The lobby glows with warm art deco lamps, plush red velvet armchairs, and fellow film buffs passionately debating movie theories over glasses of wine.",
+          targetPhrases: ["The director, whose previous work won at Cannes, was present for a live Q&A.", "Watching an indie masterpiece on the big screen is an irreplaceable experience.", "The cinematography, which was shot on 35mm film, looked breathtaking."],
+          discussionFlow: {
+            step1: "The Cinema Choice: Explain why you chose an intimate boutique cinema over a giant multiplex or streaming at home.",
+            step2: "The Film Review: Describe the mood, the stunning visuals, and the performance of the lead actor.",
+            step3: "The Post-Movie Verdict: Debate whether the ending justified the slow-burning tension."
+          }
+        },
+        {
+          id: "vis_movie_binge_night",
+          title: "The Cozy Rainy-Day Binge-Watching Marathon 🛋️",
+          category: "Category B: Streaming Culture",
+          image: "images/streaming_binge.jpg",
+          badge: "Binge-Watching Marathon",
+          ptTranslation: "A Maratona de Séries num Dia Chuvoso em Casa 🇵🇹",
+          description: "It's a typical rainy London Sunday evening. You curl up on the sofa under a soft knitted blanket with a steaming mug of English tea and a fresh bowl of salted popcorn, completely engrossed in a gripping British crime thriller series that you simply cannot turn off.",
+          targetPhrases: ["It's so binge-worthy that I ended up watching six episodes back-to-back!", "Every episode ends on a shocking cliffhanger that compels you to click 'Next Episode'.", "The complex protagonist, who harbors a dark secret, kept me guessing until midnight."],
+          discussionFlow: {
+            step1: "The Streaming Habit: Share your weekend routine when discovering a new addictive television series.",
+            step2: "The Next-Episode Dilemma: Describe the moment you promised yourself 'just one more episode' but stayed up until 2 AM.",
+            step3: "The Finale Assessment: Discuss whether the season finale satisfied you or left too many unanswered questions."
+          }
+        },
+        {
+          id: "vis_movie_period_mystery",
+          title: "The Atmospheric Victorian Detective Mystery 🕵️‍♂️",
+          category: "Category C: British Period Drama",
+          image: "images/period_mystery.jpg",
+          badge: "Victorian London Intrigue",
+          ptTranslation: "O Mistério Policial Vitoriano em Londres 🇵🇹",
+          description: "A cinematic still from an acclaimed BBC period drama set in Victorian London. Two trench-coated detectives walk along a cobblestone street enveloped in heavy London fog, illuminated only by the warm golden glow of antique gas lamps as they track a mysterious criminal mastermind.",
+          targetPhrases: ["British period dramas, which excel in rich historical atmosphere, are world-renowned.", "The intricate plot, which twists and turns through foggy London alleys, kept me hooked.", "The detective whose brilliant deductions solve the crime is an iconic cultural figure."],
+          discussionFlow: {
+            step1: "The Genre Appeal: Explain why British period mysteries (like Sherlock Holmes or Peaky Blinders) are so globally captivating.",
+            step2: "Atmosphere vs Pacing: Contrast the slow, moody buildup with fast-paced modern action thrillers.",
+            step3: "The Detective Archetype: Discuss what makes an eccentric, brilliant detective so compelling to watch."
+          }
+        },
+        {
+          id: "vis_movie_cafe_debate",
+          title: "The Soho Film Club: Sci-Fi & Plot Twist Debates ☕",
+          category: "Category D: Pop Culture Debates",
+          image: "images/soho_cafe.jpg",
+          badge: "Film Fanatic Coffee Debate",
+          ptTranslation: "O Debate do Clube de Cinema num Café de Soho 🇵🇹",
+          description: "You're at a vibrant cafe in Soho with fellow cinema lovers dissecting a mind-bending sci-fi thriller with a controversial open ending. Napkins are covered in hand-drawn timeline diagrams, and everyone has a passionate fan theory about what really happened in the final scene.",
+          targetPhrases: ["I see where you're coming from, but that fan theory leaves major plot holes.", "What caught me off guard was the final reveal, which recontextualized the whole story.", "It's a thought-provoking film that demands a second viewing to catch all the subtle hints."],
+          discussionFlow: {
+            step1: "The Ambiguous Ending: Explain your interpretation of a movie with an open or confusing ending.",
+            step2: "Polite Disagreement: Counter a friend's theory without sounding dismissive using polite conversational softening.",
+            step3: "The Final Star Rating: Give the movie a rating out of five stars and justify your score."
+          }
+        }
+      ],
+
+      conversationCards: [
+        {
+          id: "card_w5_1",
+          category: "Category A: The Viewing Experience",
+          icon: "🎟️",
+          title: "Cinema Big Screen vs. Streaming at Home in Bed",
+          ptTitle: "Cinema no Grande Ecrã vs Streaming na Cama 🇵🇹",
+          question: "Would you rather watch a blockbuster film in a crowded cinema with surround sound and overpriced popcorn, or stream it comfortably at home in your pyjamas with the ability to pause?",
+          options: ["The Unmatched Big Screen Cinema Atmosphere", "Cozy Home Streaming with Subtitles & Pause Control"],
+          prompt: "Use 'irreplaceable', 'distracting', 'convenience', and 'which offers'."
+        },
+        {
+          id: "card_w5_2",
+          category: "Category A: The Viewing Experience",
+          icon: "🎧",
+          title: "Original Audio with Subtitles vs. Localized Voice Dubbing",
+          ptTitle: "Áudio Original com Legendas vs Dobragem 🇵🇹",
+          question: "Do you strictly insist on watching foreign films in their original language with subtitles, or do you occasionally appreciate professional voice dubbing?",
+          options: ["Original Audio with Subtitles Always (Authentic Emotion)", "Voice Dubbing (Relaxing & No Reading Required)"],
+          prompt: "Use 'subtitles' (NOT legends!), 'nuance', 'vocal performance', and 'whose voice'."
+        },
+        {
+          id: "card_w5_3",
+          category: "Category B: Storytelling & Plot Tropes",
+          icon: "📚",
+          title: "Book Adaptations: Strictly Faithful vs. Bold Creative Reinvention",
+          ptTitle: "Adaptações de Livros: Fiéis ou Reinvenção Criativa? 🇵🇹",
+          question: "When a beloved bestselling novel is adapted into a movie or television series, should the director remain 100% faithful to the book, or take bold creative liberties to surprise fans?",
+          options: ["Strict Fidelity to the Author's Original Vision", "Bold Creative Twists Tailored for the Screen"],
+          prompt: "Use 'adaptation', 'creative liberty', 'which captures', and 'who read the book'."
+        },
+        {
+          id: "card_w5_4",
+          category: "Category B: Storytelling & Plot Tropes",
+          icon: "🧠",
+          title: "The Shocking Mind-Bending Twist vs. Emotionally Satisfying Ending",
+          ptTitle: "Reviravolta Chocante vs Final Emocionalmente Satisfatório 🇵🇹",
+          question: "Would you rather watch a thriller with an unpredictable, mind-bending plot twist that blows your mind, or a narrative that resolves naturally with emotional catharsis?",
+          options: ["Mind-Bending Shock Twist (e.g., The Sixth Sense, Inception)", "Cohesive & Emotionally Earned Resolution"],
+          prompt: "Use 'mind-bending', 'plot twist', 'far-fetched', and 'which caught me off guard'."
+        },
+        {
+          id: "card_w5_5",
+          category: "Category B: Storytelling & Plot Tropes",
+          icon: "🦹",
+          title: "Complex Sympathetic Antiheroes vs. Classic Pure Evil Villains",
+          ptTitle: "Anti-heróis Complexos vs Vilões Clássicos 🇵🇹",
+          question: "Which type of antagonist makes for a more gripping story: a morally gray antihero whose traumatic past makes you sympathize with them, or a delightfully evil villain who has zero remorse?",
+          options: ["Morally Gray Antihero with Relatable Trauma", "Charismatic Pure Evil Villain (Unapologetic Chaos)"],
+          prompt: "Use 'sympathize', 'moral compass', 'whose motivations', and 'flawed'."
+        },
+        {
+          id: "card_w5_6",
+          category: "Category C: Streaming Culture & Habits",
+          icon: "🍿",
+          title: "Binge-Watching All Episodes at Once vs. Weekly Episodic Drops",
+          ptTitle: "Maratonar Tudo de Uma Vez vs Um Episódio por Semana 🇵🇹",
+          question: "Do you prefer streaming platforms releasing an entire season all at once so you can binge it in a weekend, or weekly episodic releases that build watercooler suspense and fan theories?",
+          options: ["Full Season Drop (Instant Gratification Binge)", "Weekly Releases (Anticipation, Discussions & Theories)"],
+          prompt: "Use 'binge-worthy', 'anticipation', 'watercooler effect', and 'cliffhanger'."
+        },
+        {
+          id: "card_w5_7",
+          category: "Category C: Streaming Culture & Habits",
+          icon: "🎬",
+          title: "Indie Film Festivals & Art-house vs. Big-Budget Hollywood Blockbusters",
+          ptTitle: "Cinema Independente vs Superproduções de Hollywood 🇵🇹",
+          question: "If you had a free evening pass, would you choose an award-winning independent art-house drama at the London Film Festival, or a high-octane Hollywood superhero spectacle?",
+          options: ["Thought-Provoking Indie Drama (Subtle & Deep)", "Spectacular Hollywood Blockbuster (Pure Escapism)"],
+          prompt: "Use 'thought-provoking', 'escapism', 'special effects', and 'which explores'."
+        },
+        {
+          id: "card_w5_8",
+          category: "Category C: Streaming Culture & Habits",
+          icon: "📉",
+          title: "Controversial Series Finales: The Game of Thrones Dilemma",
+          ptTitle: "Finais Polémicos de Séries: O Dilema de Game of Thrones 🇵🇹",
+          question: "Can a terrible final season or disappointing final episode completely ruin an entire series for you, or can you still appreciate the journey of the earlier seasons?",
+          options: ["A Bad Finale Ruins the Entire Series Forever", "I Can Forgive the Ending and Cherish Earlier Seasons"],
+          prompt: "Use 'letdown', 'rushed', 'character arcs', and 'which completely ruined'."
+        },
+        {
+          id: "card_w5_9",
+          category: "Category C: Streaming Culture & Habits",
+          icon: "🤐",
+          title: "Spoiler Culture: Strict Zero-Tolerance vs. Spoilers Don't Ruin Movies",
+          ptTitle: "Cultura de Spoilers: Tolerância Zero vs Não Estragam Nada 🇵🇹",
+          question: "Are you someone who gets genuinely furious if a friend accidentally reveals a minor plot detail, or do you believe that good storytelling is enjoyable even if you know what happens?",
+          options: ["Strict Zero-Tolerance (Do Not Utter a Single Word!)", "Spoilers Don't Bother Me (Journey Matters More)"],
+          prompt: "Use 'spoiler alert', 'ruin the surprise', 'unfold', and 'whose plot was revealed'."
+        },
+        {
+          id: "card_w5_10",
+          category: "Category C: Streaming Culture & Habits",
+          icon: "📺",
+          title: "Guilty Pleasure Reality TV vs. Heavy Thought-Provoking Documentaries",
+          ptTitle: "Reality Shows Fúteis vs Documentários Densos 🇵🇹",
+          question: "After an exhausting, stressful week at work, what is your ultimate entertainment remedy: turning off your brain with dramatic reality TV, or watching an educational documentary?",
+          options: ["Trashy Reality TV (Pure Brain Relaxation)", "Fascinating Investigative Documentary (Intellectual Spark)"],
+          prompt: "Use 'guilty pleasure', 'unwind', 'thought-provoking', and 'which requires no brainpower'."
+        }
+      ],
+
+      gridGame: {
+        title: "The London Film Critic & Binge-Watcher Challenge 🎬🍿",
+        subtitle: "Assemble 4 complete cinematic critiques across 16 grid cells! Select the correct relative pronoun, expressive adjective, plot connector, or verdict accolade to complete each story arc.",
+        badge: "Week 5 Film Critic Matrix 🧩",
+        instructions: "Match the missing grammar structure or vocabulary word in each cell. Complete a full 4-tile horizontal movie review to unlock celebration bonuses (+100 Pts) and listen to full British film critique audio!",
+        columnsHeader: [
+          { label: "1. Genre & Premise", pt: "Género e Premissa (Relative Clauses)" },
+          { label: "2. Critique Adjective", pt: "Adjetivo Expressivo de Crítica" },
+          { label: "3. Plot & Character", pt: "Enredo e Personagens (Non-defining)" },
+          { label: "4. Verdict & Accolade", pt: "Veredicto Final e Prémios" }
+        ],
+        arcs: [
+          {
+            id: "arc_w5_1",
+            title: "The Gripping Psychological Thriller 🧠",
+            color: "#c86b7b",
+            tiles: [
+              {
+                id: "g_w5_1_1",
+                row: 0,
+                col: 0,
+                stage: "Genre & Premise",
+                connector: "which",
+                missingWord: "which",
+                text: "A psychological thriller is a genre ______ relies heavily on mental suspense rather than cheap jump-scares.",
+                pt: "Um thriller psicológico é um género que depende fortemente de suspense psicológico em vez de sustos fáceis.",
+                audioText: "A psychological thriller is a genre which relies heavily on mental suspense rather than cheap jump-scares.",
+                options: ["which", "whose", "where", "whom"]
+              },
+              {
+                id: "g_w5_1_2",
+                row: 0,
+                col: 1,
+                stage: "Critique Adjective",
+                connector: "gripping",
+                missingWord: "gripping",
+                text: "From the opening interrogation scene, the narrative tension was intensely ______ and kept us glued to our seats.",
+                pt: "Desde a cena de interrogatório de abertura, a tensão narrativa foi intensamente empolgante e manteve-nos colados aos assentos.",
+                audioText: "From the opening interrogation scene, the narrative tension was intensely gripping and kept us glued to our seats.",
+                options: ["gripping", "grip", "gripped", "gripless"]
+              },
+              {
+                id: "g_w5_1_3",
+                row: 0,
+                col: 2,
+                stage: "Plot & Character",
+                connector: "whose",
+                missingWord: "whose",
+                text: "The main detective, ______ unreliable memory deceives both himself and the viewer, struggles to separate reality from delusion.",
+                pt: "O detetive principal, cuja memória pouco fiável engana tanto a si mesmo como ao espetador, luta para separar a realidade do delírio.",
+                audioText: "The main detective, whose unreliable memory deceives both himself and the viewer, struggles to separate reality from delusion.",
+                options: ["whose", "who", "whom", "which"]
+              },
+              {
+                id: "g_w5_1_4",
+                row: 0,
+                col: 3,
+                stage: "Verdict & Accolade",
+                connector: "masterpiece",
+                missingWord: "masterpiece",
+                text: "The shocking finale delivered a mind-blowing revelation, cementing the film as a modern cinematic ______.",
+                pt: "O final chocante entregou uma revelação de cortar a respiração, consolidando o filme como uma obra-prima cinematográfica moderna.",
+                audioText: "The shocking finale delivered a mind-blowing revelation, cementing the film as a modern cinematic masterpiece.",
+                options: ["masterpiece", "master", "mastery", "masterful"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w5_2",
+            title: "The Heart-Wrenching British Period Drama 📜",
+            color: "#3a6073",
+            tiles: [
+              {
+                id: "g_w5_2_1",
+                row: 1,
+                col: 0,
+                stage: "Genre & Premise",
+                connector: "who",
+                missingWord: "who",
+                text: "British period dramas always appeal to viewers ______ appreciate exquisite costumes and historical nuance.",
+                pt: "Os dramas de época britânicos atraem sempre espetadores que apreciam guarda-roupas requintados e nuances históricas.",
+                audioText: "British period dramas always appeal to viewers who appreciate exquisite costumes and historical nuance.",
+                options: ["who", "which", "where", "whose"]
+              },
+              {
+                id: "g_w5_2_2",
+                row: 1,
+                col: 1,
+                stage: "Critique Adjective",
+                connector: "heart-wrenching",
+                missingWord: "heart-wrenching",
+                text: "The climactic wartime separation at the London train station was profoundly ______ and brought audiences to tears.",
+                pt: "A separação climática em tempo de guerra na estação de comboios de Londres foi profundamente comovente e levou o público às lágrimas.",
+                audioText: "The climactic wartime separation at the London train station was profoundly heart-wrenching and brought audiences to tears.",
+                options: ["heart-wrenching", "heart-broken", "heartless", "hearty"]
+              },
+              {
+                id: "g_w5_2_3",
+                row: 1,
+                col: 2,
+                stage: "Plot & Character",
+                connector: "which",
+                missingWord: "which",
+                text: "The exquisite cinematography, ______ captured misty English countryside estates, garnered universal acclaim.",
+                pt: "A requintada direção de fotografia, que captou as propriedades enevoadas dos campos ingleses, colheu aclamação universal.",
+                audioText: "The exquisite cinematography, which captured misty English countryside estates, garnered universal acclaim.",
+                options: ["which", "that", "where", "who"]
+              },
+              {
+                id: "g_w5_2_4",
+                row: 1,
+                col: 3,
+                stage: "Verdict & Accolade",
+                connector: "tour-de-force",
+                missingWord: "tour-de-force",
+                text: "The leading lady delivered an emotional ______ that rightly earned her a prestigious BAFTA nomination.",
+                pt: "A atriz principal entregou um verdadeiro tour-de-force emocional que justamente lhe valeu uma nomeação prestigiada para os BAFTA.",
+                audioText: "The leading lady delivered an emotional tour-de-force that rightly earned her a prestigious BAFTA nomination.",
+                options: ["tour-de-force", "force", "tourist", "forcing"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w5_3",
+            title: "The Mind-Bending Sci-Fi Mystery 🚀",
+            color: "#d4af37",
+            tiles: [
+              {
+                id: "g_w5_3_1",
+                row: 2,
+                col: 0,
+                stage: "Genre & Premise",
+                connector: "where",
+                missingWord: "where",
+                text: "The mystery takes place in a parallel timeline ______ memories can be digitally extracted and altered.",
+                pt: "O mistério decorre numa linha temporal paralela onde as memórias podem ser digitalmente extraídas e alteradas.",
+                audioText: "The mystery takes place in a parallel timeline where memories can be digitally extracted and altered.",
+                options: ["where", "when", "which", "who"]
+              },
+              {
+                id: "g_w5_3_2",
+                row: 2,
+                col: 1,
+                stage: "Critique Adjective",
+                connector: "mind-bending",
+                missingWord: "mind-bending",
+                text: "The intricate plot presented a ______ paradox that forced fans to pause and draw timeline diagrams.",
+                pt: "O enredo intrincado apresentou um paradoxo de dar voltas à cabeça que forçou os fãs a pausar e desenhar diagramas temporais.",
+                audioText: "The intricate plot presented a mind-bending paradox that forced fans to pause and draw timeline diagrams.",
+                options: ["mind-bending", "mindless", "minded", "mind-set"]
+              },
+              {
+                id: "g_w5_3_3",
+                row: 2,
+                col: 2,
+                stage: "Plot & Character",
+                connector: "that",
+                missingWord: "that",
+                text: "It was the ingenious hidden foreshadowing ______ made watching the series a second time so deeply rewarding.",
+                pt: "Foram as pistas subtis engenhosamente escondidas que tornaram ver a série pela segunda vez tão recompensador.",
+                audioText: "It was the ingenious hidden foreshadowing that made watching the series a second time so deeply rewarding.",
+                options: ["that", "whose", "where", "whom"]
+              },
+              {
+                id: "g_w5_3_4",
+                row: 2,
+                col: 3,
+                stage: "Verdict & Accolade",
+                connector: "binge-worthy",
+                missingWord: "binge-worthy",
+                text: "With heart-stopping cliffhangers ending every episode, the entire season proved irresistibly ______.",
+                pt: "Com finais de suspense de cortar a respiração em cada episódio, a temporada inteira revelou-se irresistivelmente viciante.",
+                audioText: "With heart-stopping cliffhangers ending every episode, the entire season proved irresistibly binge-worthy.",
+                options: ["binge-worthy", "binge", "binged", "binging"]
+              }
+            ]
+          },
+
+          {
+            id: "arc_w5_4",
+            title: "The Witty London Dark Comedy & Satire 🎭",
+            color: "#2e7d32",
+            tiles: [
+              {
+                id: "g_w5_4_1",
+                row: 3,
+                col: 0,
+                stage: "Genre & Premise",
+                connector: "when",
+                missingWord: "when",
+                text: "British dark comedy reaches its peak ______ characters attempt to maintain polite etiquette amidst total disaster.",
+                pt: "A comédia negra britânica atinge o seu auge quando as personagens tentam manter a etiqueta educada no meio de um desastre total.",
+                audioText: "British dark comedy reaches its peak when characters attempt to maintain polite etiquette amidst total disaster.",
+                options: ["when", "where", "which", "whose"]
+              },
+              {
+                id: "g_w5_4_2",
+                row: 3,
+                col: 1,
+                stage: "Critique Adjective",
+                connector: "hysterical",
+                missingWord: "hysterical",
+                text: "The chaotic dinner party misunderstanding in episode three was nothing short of ______.",
+                pt: "O mal-entendido caótico no jantar de cerimónia no episódio três foi nada menos do que hilariante.",
+                audioText: "The chaotic dinner party misunderstanding in episode three was nothing short of hysterical.",
+                options: ["hysterical", "hysteria", "hysterics", "hysterically"]
+              },
+              {
+                id: "g_w5_4_3",
+                row: 3,
+                col: 2,
+                stage: "Plot & Character",
+                connector: "who",
+                missingWord: "who",
+                text: "The ensemble cast of eccentric Londoners, ______ constantly trade biting sarcastic banter, are brilliantly cast.",
+                pt: "O elenco de londrinos excêntricos, que trocam constantemente tiradas sarcásticas mordazes, foram brilhantemente escolhidos.",
+                audioText: "The ensemble cast of eccentric Londoners, who constantly trade biting sarcastic banter, are brilliantly cast.",
+                options: ["who", "which", "that", "whose"]
+              },
+              {
+                id: "g_w5_4_4",
+                row: 3,
+                col: 3,
+                stage: "Verdict & Accolade",
+                connector: "acclaimed",
+                missingWord: "acclaimed",
+                text: "The razor-sharp writing produced a universally ______ cult classic that will be quoted for years.",
+                pt: "A escrita afiada produziu um clássico de culto universalmente aclamado que será citado durante anos.",
+                audioText: "The razor-sharp writing produced a universally acclaimed cult classic that will be quoted for years.",
+                options: ["acclaimed", "acclaim", "acclaiming", "acclaims"]
+              }
+            ]
+          }
+        ]
+      },
+
+      quizzes: [
+        {
+          id: "q_w5_1",
+          type: "mcq",
+          category: "Relative Pronouns (Possession)",
+          question: "Which relative pronoun correctly completes this sentence?\n'Christopher Nolan is a director _____ mind-bending movies explore complex concepts of time.'",
+          options: [
+            "whose",
+            "which",
+            "who",
+            "whom"
+          ],
+          correct: 0,
+          explanation: "'Whose' indicates possession (the mind-bending movies belonging to/directed by him). 🇵🇹 'Cujo/Cuja' (o realizador cujos filmes...)."
+        },
+        {
+          id: "q_w5_2",
+          type: "fill_blank",
+          category: "Expressive Cinema Vocabulary",
+          sentence: "A streaming series that is so addictive you watch episode after episode in one weekend is: '_____-worthy'.",
+          correctAnswer: "binge",
+          hint: "Expressão moderna para séries viciantes que se devoram de seguida ('binge-worthy')."
+        },
+        {
+          id: "q_w5_3",
+          type: "mcq",
+          category: "Defining vs. Non-Defining Relative Clauses",
+          question: "Which of the following sentences correctly demonstrates a NON-DEFINING relative clause (extra information with mandatory commas)?",
+          options: [
+            "The Crown, which portrays the British royal family, was filmed across historic UK estates.",
+            "The Crown that portrays the British royal family was filmed across historic UK estates.",
+            "The Crown, that portrays the British royal family, was filmed across historic UK estates.",
+            "The Crown which portrays the British royal family was filmed across historic UK estates."
+          ],
+          correct: 0,
+          explanation: "In non-defining relative clauses, commas are mandatory and you MUST use 'which' (never 'that') for things! 🇵🇹"
+        },
+        {
+          id: "q_w5_4",
+          type: "fill_blank",
+          category: "Television Narrative Terms",
+          sentence: "A sudden dramatic ending to an episode that leaves viewers in intense suspense is called a 'cliff_____'.",
+          correctAnswer: "hanger",
+          hint: "Termo para final de episódio em suspense agoniante ('cliffhanger')."
+        },
+        {
+          id: "q_w5_5",
+          type: "mcq",
+          category: "Portuguese Speaker Transfer (False Friends)",
+          question: "How should a Portuguese speaker naturally say in English: 'Eu assisti a uma série britânica incrível ontem à noite'?",
+          options: [
+            "I watched an incredible British series last night.",
+            "I assisted an incredible British series last night.",
+            "I saw to an incredible British series last night.",
+            "I attended an incredible British series last night."
+          ],
+          correct: 0,
+          explanation: "In English, 'to assist' means to HELP someone! To view a show, always use 'to watch'. 🇵🇹 'Assistir a um filme' = 'To watch a film'."
+        },
+        {
+          id: "q_w5_6",
+          type: "fill_blank",
+          category: "Nuanced Film Critique",
+          sentence: "A plot twist that is completely unrealistic, implausible, and difficult to believe is described as 'far-_____'.",
+          correctAnswer: "fetched",
+          hint: "Adjetivo para enredo implausível/forçado ('far-fetched')."
+        },
+        {
+          id: "q_w5_7",
+          type: "mcq",
+          category: "Portuguese Speaker Transfer (False Friends)",
+          question: "What is the correct English word for the translated dialogue displayed at the bottom of the screen (Portuguese: 'legendas')?",
+          options: [
+            "Subtitles",
+            "Legends",
+            "Captions only",
+            "Footnotes"
+          ],
+          correct: 0,
+          explanation: "In English, 'legends' are mythical tales or famous icons! Screen translations are called 'subtitles'. 🇵🇹 'Legendas' = 'Subtitles'."
+        },
+        {
+          id: "q_w5_8",
+          type: "fill_blank",
+          category: "Relative Pronouns (Places)",
+          sentence: "The historic cinema in Soho _____ the premiere took place was packed with fans.",
+          correctAnswer: "where",
+          hint: "Pronome relativo para lugares (starts with 'w')."
+        },
+        {
+          id: "q_w5_9",
+          type: "mcq",
+          category: "Relative Pronoun Omission (Contact Clauses)",
+          question: "In which of the following sentences can the relative pronoun be naturally OMITTED in conversational English?",
+          options: [
+            "The movie (that) we watched last Friday was fantastic.",
+            "The director who won the award gave a moving speech.",
+            "Cillian Murphy, who played Oppenheimer, won the Oscar.",
+            "The film which won Best Picture was shot in black and white."
+          ],
+          correct: 0,
+          explanation: "When the relative pronoun is the object of the verb ('we watched [it]'), it can be omitted: 'The movie we watched last Friday'. In subject positions, it cannot be dropped! 🇵🇹"
+        },
+        {
+          id: "q_w5_10",
+          type: "fill_blank",
+          category: "Expressive Film Adjectives",
+          sentence: "A deeply touching, sad movie that moves you to tears is described as a 'heart-_____ drama'.",
+          correctAnswer: "wrenching",
+          hint: "Adjetivo para algo comovente e de cortar o coração ('heart-wrenching')."
+        },
+        {
+          id: "q_w5_11",
+          type: "mcq",
+          category: "Cinema Terminology",
+          question: "What does the industry term 'ensemble cast' mean?",
+          options: [
+            "A production where multiple principal actors share roughly equal importance without one single star dominating.",
+            "A film that features an orchestra playing the soundtrack live.",
+            "The background extra actors who stand in street scenes.",
+            "A cast composed entirely of first-time amateur actors."
+          ],
+          correct: 0,
+          explanation: "An 'ensemble cast' (like in Friends, Succession, or Knives Out) features a group of prominent actors sharing narrative focus! 🇵🇹"
+        },
+        {
+          id: "q_w5_12",
+          type: "fill_blank",
+          category: "Film Critique Adjectives",
+          sentence: "When a blockbuster is promoted with massive publicity but leaves audiences underwhelmed, it was 'over-_____'.",
+          correctAnswer: "hyped",
+          hint: "Palavra para algo sobrevalorizado/com publicidade exagerada ('overhyped')."
+        },
+        {
+          id: "q_w5_13",
+          type: "mcq",
+          category: "Portuguese Speaker Transfer (Story vs. History)",
+          question: "How should you refer to the narrative of a fiction film in English?",
+          options: [
+            "The story (e.g., 'The story kept me guessing until the end.')",
+            "The history (e.g., 'The history kept me guessing until the end.')",
+            "The recount",
+            "The tale-book"
+          ],
+          correct: 0,
+          explanation: "'Story' refers to a fictional or narrative plot. 'History' refers strictly to real historical events and human past! 🇵🇹 'A história do filme' = 'The story of the film'."
+        },
+        {
+          id: "q_w5_14",
+          type: "fill_blank",
+          category: "Relative Pronouns (Time)",
+          sentence: "Autumn is the time of year _____ the London Film Festival screens global independent cinema.",
+          correctAnswer: "when",
+          hint: "Pronome relativo para tempo/época (starts with 'w')."
+        }
+      ],
+
+      luxuryVocab: {
+        headerTitle: "🎬 British & Global Pop Culture, Cinema & Series Lexicon",
+        headerDesc: "Master essential film critic terminology, industry slang, narrative storytelling devices, and sophisticated discussion vocabulary for reviewing cinema and binge-worthy television!",
+        categories: [
+          {
+            title: "Narrative Devices & Film Review Adjectives ✨",
+            ptTitle: "Recursos Narrativos e Adjetivos de Crítica 🇵🇹",
+            items: [
+              {
+                term: "Binge-worthy",
+                phonetic: "/ˈbɪndʒ wɜːði/",
+                pt: "Viciante / Digno de Maratonar 🇵🇹",
+                definition: "A television show or miniseries with episodes so gripping and addictive that viewers watch multiple episodes in rapid succession.",
+                example: "The British detective miniseries on Netflix was so binge-worthy that I finished all six episodes in one sitting.",
+                etiquetteTip: "Use 'binge-worthy' to praise television pacing instead of just saying 'it was really good'."
+              },
+              {
+                term: "Cliffhanger",
+                phonetic: "/ˈklɪfhæŋə/",
+                pt: "Final em Aberto com Suspense Agoniante 🇵🇹",
+                definition: "A dramatic, unresolved ending at the conclusion of an episode or season that leaves characters in peril and audiences desperately awaiting the next installment.",
+                example: "The season two finale concluded on a staggering cliffhanger that sparked hundreds of fan theories online.",
+                etiquetteTip: "A classic device used by British showrunners to keep audiences hooked week after week."
+              },
+              {
+                term: "Mind-bending & Gripping",
+                phonetic: "/ˈmaɪnd ˌbendɪŋ ænd ˈɡrɪpɪŋ/",
+                pt: "Intrigante / Surreal e Empolgante 🇵🇹",
+                definition: "Complex, intellectually challenging, and suspenseful storytelling that questions reality, time, or truth, keeping the audience on edge.",
+                example: "Christopher Nolan's sci-fi movies offer mind-bending narrative puzzles that reward multiple viewings.",
+                etiquetteTip: "Ideal descriptor for psychological thrillers, time-travel stories, and twisty mysteries."
+              },
+              {
+                term: "Far-fetched & Implausible",
+                phonetic: "/ˌfɑː ˈfetʃt ænd ɪmˈplɔːzəbl/",
+                pt: "Inverosímil, Forçado e Pouco Credível 🇵🇹",
+                definition: "A plot development, character choice, or resolution that strains credibility and feels unrealistic within the story's world.",
+                example: "While the action sequences were thrilling, the villain's miraculous escape felt completely far-fetched.",
+                etiquetteTip: "Polite, articulate way to criticize a weak script without saying 'the movie was stupid'."
+              },
+              {
+                term: "Heart-wrenching & Poignant",
+                phonetic: "/ˈhɑːt ˌrentʃɪŋ ænd ˈpɔɪnjənt/",
+                pt: "Comovente, Dilacerante e Doloroso 🇵🇹",
+                definition: "Deeply emotional and moving storytelling that evokes profound empathy, grief, or tears from the audience.",
+                example: "The period drama features a heart-wrenching parting scene at Waterloo station that left no dry eye in the theatre.",
+                etiquetteTip: "Use for touching romance, historical drama, or tragic character endings."
+              }
+            ]
+          },
+          {
+            title: "Industry Slang, Production Terms & Accolades 🏆",
+            ptTitle: "Termos da Indústria, Produção e Prémios 🇵🇹",
+            items: [
+              {
+                term: "Ensemble Cast",
+                phonetic: "/ɒnˈsɒmbl kɑːst/",
+                pt: "Elenco Coral / de Conjunto 🇵🇹",
+                definition: "A production featuring multiple prominent actors who share roughly equal narrative importance and screen time, rather than a single lead star.",
+                example: "The critically acclaimed drama boasts a stellar ensemble cast including Olivia Colman and Helena Bonham Carter.",
+                etiquetteTip: "Highlight this when reviewing shows like Succession, The Crown, or White Lotus."
+              },
+              {
+                term: "Showrunner",
+                phonetic: "/ˈʃəʊˌrʌnə/",
+                pt: "Criador e Produtor Executivo Principal 🇵🇹",
+                definition: "The leading creative mind, executive producer, and head writer who oversees the entire vision, writing room, and production of a TV series.",
+                example: "Phoebe Waller-Bridge gained international acclaim as the showrunner and writer of Fleabag.",
+                etiquetteTip: "In modern television prestige drama, showrunners are discussed with the same reverence as film directors."
+              },
+              {
+                term: "Plot Hole",
+                phonetic: "/ˈplɒt həʊl/",
+                pt: "Furo no Enredo / Incoerência Narrativa 🇵🇹",
+                definition: "A logical inconsistency, contradiction, or unexplained gap in the storyline that breaks the internal logic established by the writers.",
+                example: "Fans quickly spotted a glaring plot hole when a character miraculously survived an explosion with zero explanation.",
+                etiquetteTip: "Great for critical discussions: 'The ending had too many glaring plot holes to be truly satisfying.'"
+              },
+              {
+                term: "Cult Classic",
+                phonetic: "/kʌlt ˈklæsɪk/",
+                pt: "Clássico de Culto 🇵🇹",
+                definition: "A film or show that initially experienced modest box-office success upon release, but developed an intensely loyal, passionate fan following over time.",
+                example: "The low-budget British indie comedy flopped in cinemas but became an enduring cult classic on streaming.",
+                etiquetteTip: "Distinguish between a blockbuster (immediate hit) and a cult classic (long-term underground adoration)."
+              },
+              {
+                term: "BAFTA & Academy Accolades",
+                phonetic: "/ˈbæftə ænd əˈkædəmi ˈækəleɪdz/",
+                pt: "Prémios BAFTA e Reconhecimento da Academia 🇵🇹",
+                definition: "Prestigious British Academy of Film and Television Arts (BAFTA) awards honoring the finest achievements in UK and world cinema.",
+                example: "The film swept six BAFTA awards at the Royal Albert Hall ceremony, including Best Director.",
+                etiquetteTip: "Reference BAFTAs when discussing British actors, directors, and London film industry milestones."
+              }
+            ]
+          }
+        ]
+      }
+    },
   }
 };
 
 // Set top-level getters / default active week references for backwards compatibility
 function syncActiveWeekData(weekNum) {
-  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[4] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
+  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[5] || LONDON_VOCAB_DATA.weeks[4] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
   LONDON_VOCAB_DATA.activeWeek = weekNum;
   LONDON_VOCAB_DATA.lessonTitle = w.lessonTitle;
   LONDON_VOCAB_DATA.targetLevel = w.targetLevel;
@@ -2768,8 +3537,8 @@ function syncActiveWeekData(weekNum) {
   LONDON_VOCAB_DATA.sensorySlideshow = w.sensorySlideshow || null;
 }
 
-// Initial sync to activeWeek = 4
-syncActiveWeekData(4);
+// Initial sync to activeWeek = 5
+syncActiveWeekData(5);
 
 if (typeof module !== 'undefined') {
   module.exports = { LONDON_VOCAB_DATA, syncActiveWeekData };

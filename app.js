@@ -3,11 +3,11 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  const STORAGE_KEY = 'gabriela_esl_progress_v2';
-  const LEGACY_STORAGE_KEY = 'would_you_rather_progress';
+  const STORAGE_KEY = 'gabriela_esl_progress_v3';
+  const LEGACY_STORAGE_KEY = 'gabriela_esl_progress_v2';
   
   let state = {
-    activeWeek: 4, // Default to Week 4 (Gastronomy, Traditional British Food & Social Dining)
+    activeWeek: 5, // Default to Week 5 (Pop Culture, Movies & Binge-Worthy Series)
     completedQuizzes: {}, // { quizId: { correct: boolean, answer: string, score: number } }
     selectedCardOptions: {}, // { cardId: optionIndex }
     gridGameState: {}, // { tileId: { placed: true, row: X, col: Y, answeredCorrectly: true } }
@@ -22,7 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
       state.completedQuizzes = parsed.completedQuizzes || {};
       state.selectedCardOptions = parsed.selectedCardOptions || {};
       state.gridGameState = parsed.gridGameState || {};
-      if (parsed.activeWeek) state.activeWeek = parsed.activeWeek;
+      if (parsed.activeWeek && parsed.activeWeek >= 5) {
+        state.activeWeek = parsed.activeWeek;
+      } else {
+        state.activeWeek = 5;
+      }
     }
   } catch (e) {
     console.error('Could not load local progress', e);
@@ -148,12 +152,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const luxuryTabBtn = document.querySelector('[data-tab="luxury"]');
     if (luxuryTabBtn) {
-      if (state.activeWeek === 4) {
+      if (state.activeWeek === 5) {
+        luxuryTabBtn.innerHTML = `<span>🎬</span> Cinema & Series Lexicon`;
+      } else if (state.activeWeek === 4) {
         luxuryTabBtn.innerHTML = `<span>🍽️</span> Gastronomy & Food Lexicon`;
       } else if (state.activeWeek === 3) {
         luxuryTabBtn.innerHTML = `<span>🫖</span> Luxury & Afternoon Tea`;
       } else {
-        luxuryTabBtn.innerHTML = `<span>🍽️</span> Culture & Food Lexicon`;
+        luxuryTabBtn.innerHTML = `<span>🎬</span> Cinema & Series Lexicon`;
       }
     }
 
@@ -168,9 +174,9 @@ document.addEventListener('DOMContentLoaded', () => {
       switcherContainer.innerHTML = `
         <div class="week-switcher-container">
           <span style="font-weight: 700; color: var(--text-dark); font-size: 0.9rem;">📍 Select Active Lesson Week:</span>
-          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 4).map(w => `
+          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 5).map(w => `
             <button class="week-pill-btn ${state.activeWeek === w.week ? 'active' : ''}" onclick="window.switchWeek(${w.week})">
-              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : w.week === 3 ? '✈️' : '🍽️'}</span>
+              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : w.week === 3 ? '✈️' : w.week === 4 ? '🍽️' : '🎬'}</span>
               <span>Week ${w.week}: ${w.title.split('(')[0]}</span>
               <span class="week-pill-badge">${state.activeWeek === w.week ? 'ACTIVE' : 'PRACTICE'}</span>
             </button>
@@ -1069,6 +1075,11 @@ document.addEventListener('DOMContentLoaded', () => {
       achievements = ` • Sensory Describing Words & Flavors: ${state.completedQuizzes['q_w4_1']?.correct ? 'PASSED ✓' : 'Completed'}
  • Traditional British Cuisine & Pub Etiquette: ${state.completedQuizzes['q_w4_3']?.correct ? 'PASSED ✓' : 'Completed'}
  • Food Critic & Gastronomy Challenge: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
+    } else if (weekNum === 5) {
+      achievements = ` • Relative Clauses (Defining & Non-Defining): ${state.completedQuizzes['q_w5_1']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Expressive Cinema & Review Vocabulary: ${state.completedQuizzes['q_w5_2']?.correct ? 'PASSED ✓' : 'Completed'}
+ • Portuguese False Friends (Watch vs Assist, Subtitles): ${state.completedQuizzes['q_w5_5']?.correct ? 'PASSED ✓' : 'Completed'}
+ • London Film Critic & Binge-Watcher Challenge: ${gridScore > 0 ? `ACTIVE (${gridScore} Pts Earned)` : 'Pending'}`;
     } else {
       achievements = ` • Homework Quizzes: ${completedCount} of ${totalQuizzes} Passed`;
     }
@@ -1344,9 +1355,9 @@ Attach this file or copy the text to your teacher on Preply!
           <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 6px;"><strong>🗣️ Focus:</strong> ${item.focus}</p>
           <p style="font-size: 0.85rem; color: var(--primary); margin-bottom: 14px;"><strong>📚 Grammar:</strong> ${item.grammar}</p>
 
-          ${item.week <= 3 ? `
+          ${item.week <= 5 ? `
             <button onclick="window.switchWeek(${item.week})" class="btn-primary-sm" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 700; cursor: pointer;">
-              <span>${item.week === 3 ? '✈️' : item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
+              <span>${item.week === 5 ? '🎬' : item.week === 4 ? '🍽️' : item.week === 3 ? '✈️' : item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
             </button>
           ` : `
             <span style="font-size: 0.82rem; color: var(--text-light); font-style: italic;">Upcoming (Unlocks Week ${item.week})</span>
