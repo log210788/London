@@ -32,6 +32,7 @@ An interactive Preply ESL web application featuring an **8-Week Intermediate (B1
   4. *The Witty London Dark Comedy & Satire* 🎭
 - **Combo Arc Unlocks**: Completing a full 4-tile review row triggers celebration animations and awards bonus points (+100 Pts).
 - **Native British TTS Audio**: Clicking completed grid tiles reads the full film review aloud with natural pronunciation!
+- **British Cinema Heritage**: Integrates discussions of **Pinewood Studios** (the home of James Bond 007 and Star Wars), practical sets vs CGI, and BAFTA accolades.
 
 ---
 

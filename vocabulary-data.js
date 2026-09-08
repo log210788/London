@@ -2766,7 +2766,7 @@ const LONDON_VOCAB_DATA = {
             time: "00:00 - 00:10 (5–10 mins)",
             stage: "1. Warm-Up & Pop Culture Icebreakers",
             goal: "Break the ice with spontaneous entertainment preferences and gauge comfort discussing films.",
-            activity: "Ask the student 3 quick engaging warm-up questions:\n1. 'What was the last series or movie you watched, and did it truly live up to all the hype?'\n2. 'Are you someone who binges an entire season in one weekend, or do you prefer savoring one episode a week?'\n3. 'Have you ever watched a film ending that made you genuinely furious or left you with endless questions?'",
+            activity: "Ask the student 3 quick engaging warm-up questions:\n1. 'What was the last series or movie you watched, and did it truly live up to all the hype?'\n2. 'Did you know that British cinema legends like James Bond 007 and Star Wars were filmed at Pinewood Studios just west of London?'\n3. 'Have you ever watched a film ending that made you genuinely furious or left you with endless questions?'",
             teacherPrompt: "Note whether she defaults to 'it was very good / boring' and challenge her to describe WHY: 'What made it good? The acting, the plot twist, or the atmosphere?'"
           },
           {
@@ -2780,7 +2780,7 @@ const LONDON_VOCAB_DATA = {
             time: "00:20 - 00:50 (30 mins)",
             stage: "3. Visual Dilemma Cards, Movie Debates & The Film Critic Grid Game",
             goal: "Apply target structures in authentic film debates, dilemma cards, and complete the 4x4 Film Critic Matrix.",
-            activity: "• Practice 4 Visual Scene Cards (Curzon Soho Cinema, Rainy Binge Marathon, British Victorian Mystery, Film Club Fan Theories).\n• Debate 2–3 Conversation Cards (e.g., Subtitles vs Dubbing, Sympathetic Villains, Book Adaptations).\n• Play 'The London Film Critic & Binge-Watcher Challenge' on the homework portal to build 4 cinematic reviews.",
+            activity: "• Practice 4 Visual Scene Cards (Curzon Soho Cinema, Rainy Binge Marathon, British Victorian Mystery, Film Club Fan Theories).\n• Debate 2–3 Conversation Cards (e.g., Subtitles vs Dubbing, Sympathetic Villains, Book Adaptations, Pinewood Studios Practical Sets vs CGI).\n• Play 'The London Film Critic & Binge-Watcher Challenge' on the homework portal to build 4 cinematic reviews.",
             teacherPrompt: "Encourage active disagreement using polite conversational softening: 'I see where you're coming from, but if you look at the character's backstory...'"
           },
           {
@@ -2800,6 +2800,10 @@ const LONDON_VOCAB_DATA = {
           {
             title: "Relative Pronoun Omission (Contact Clauses) 💡",
             desc: "Explain that in English, when the relative pronoun is the object of the verb (not the subject), native speakers almost always omit it: 'The film [that] I watched' ➔ 'The film I watched'. In Portuguese ('O filme que vi'), the pronoun is obligatory. Point this out as a natural fluency booster!"
+          },
+          {
+            title: "Pinewood Studios & British Cinema Heritage 🎬",
+            desc: "Pinewood Studios (founded in 1936 in Buckinghamshire) is the crown jewel of British cinema infrastructure, home to the legendary Albert R. Broccoli 007 Stage. Use Pinewood Studios to model non-defining relative clauses: 'Pinewood Studios, which was founded in 1936, is where James Bond and Star Wars were filmed.'"
           },
           {
             title: "Portuguese Speaker Transfer Watch 🇵🇹",
@@ -2981,13 +2985,13 @@ const LONDON_VOCAB_DATA = {
         },
         {
           id: "card_w5_7",
-          category: "Category C: Streaming Culture & Habits",
+          category: "Category C: British Cinema & Production",
           icon: "🎬",
-          title: "Indie Film Festivals & Art-house vs. Big-Budget Hollywood Blockbusters",
-          ptTitle: "Cinema Independente vs Superproduções de Hollywood 🇵🇹",
-          question: "If you had a free evening pass, would you choose an award-winning independent art-house drama at the London Film Festival, or a high-octane Hollywood superhero spectacle?",
-          options: ["Thought-Provoking Indie Drama (Subtle & Deep)", "Spectacular Hollywood Blockbuster (Pure Escapism)"],
-          prompt: "Use 'thought-provoking', 'escapism', 'special effects', and 'which explores'."
+          title: "Pinewood Studios Practical Sets vs. Digital CGI & Green Screen",
+          ptTitle: "Cenários Reais nos Estúdios Pinewood vs CGI Digital 🇵🇹",
+          question: "Pinewood Studios, which has housed the 007 Stage and Star Wars sets, is famous for colossal practical movie sets. Would you rather watch a film made with massive physical sets and practical stunts at Pinewood Studios, or digital CGI and virtual stages?",
+          options: ["Colossal Practical Sets & Real Stunts at Pinewood (Authentic Magic)", "Cutting-Edge Digital CGI & Virtual Volumes (Limitless Imagination)"],
+          prompt: "Use 'Pinewood Studios, which...', 'practical sets', 'tangible', and 'where actors can interact'."
         },
         {
           id: "card_w5_8",
@@ -3343,10 +3347,10 @@ const LONDON_VOCAB_DATA = {
         {
           id: "q_w5_8",
           type: "fill_blank",
-          category: "Relative Pronouns (Places)",
-          sentence: "The historic cinema in Soho _____ the premiere took place was packed with fans.",
+          category: "Relative Pronouns (Places) & British Film Studios",
+          sentence: "Pinewood Studios is the legendary British film studio complex near London _____ the James Bond 007 movies and Star Wars are filmed.",
           correctAnswer: "where",
-          hint: "Pronome relativo para lugares (starts with 'w')."
+          hint: "Pronome relativo para lugares (onde = 'where')."
         },
         {
           id: "q_w5_9",
@@ -3509,6 +3513,14 @@ const LONDON_VOCAB_DATA = {
                 definition: "Prestigious British Academy of Film and Television Arts (BAFTA) awards honoring the finest achievements in UK and world cinema.",
                 example: "The film swept six BAFTA awards at the Royal Albert Hall ceremony, including Best Director.",
                 etiquetteTip: "Reference BAFTAs when discussing British actors, directors, and London film industry milestones."
+              },
+              {
+                term: "Pinewood Studios & The 007 Stage",
+                phonetic: "/ˈpaɪnwʊd ˈstjuːdiəʊz ænd ðə dʌbl əʊ sevn steɪdʒ/",
+                pt: "Os Estúdios Pinewood e o Palco 007 🇵🇹",
+                definition: "The world-renowned British film studio complex in Buckinghamshire near London, celebrated as the historic production home of James Bond, Star Wars, and massive practical soundstages.",
+                example: "Pinewood Studios, which opened in 1936, houses the legendary Albert R. Broccoli 007 Stage where iconic blockbuster action sequences are constructed.",
+                etiquetteTip: "Great example for non-defining relative clauses with 'which'! Pinewood represents the pinnacle of British film production heritage."
               }
             ]
           }
