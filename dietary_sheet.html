@@ -1,0 +1,1994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🇬🇧 UK Kitchen Food Safety Allergen Matrix (Party of 15) | Preply ESL Hub</title>
+  <meta name="description" content="Official UK commercial kitchen style food allergen and dietary matrix for Gabriela's party of 15 with 14 allergen checkboxes, chef briefing card, and speaking lesson.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Base Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Dedicated Styling for UK Kitchen Food Safety Matrix */
+    body {
+      background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+      color: #0f172a;
+    }
+
+    .dietary-hero {
+      background: linear-gradient(135deg, #0b192c 0%, #172554 45%, #004225 100%);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      box-shadow: 0 20px 48px rgba(11, 25, 44, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      color: #ffffff;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dietary-hero::before {
+      content: "";
+      position: absolute;
+      top: -40%;
+      right: -15%;
+      width: 360px;
+      height: 360px;
+      background: radial-gradient(circle, rgba(197, 160, 89, 0.2) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+    }
+
+    .top-actions-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 16px 0;
+    }
+
+    /* Metric Counters Row */
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 18px 0 10px 0;
+    }
+
+    .metric-card {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(197, 160, 89, 0.3);
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .metric-card span.label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #cbd5e1;
+    }
+
+    .metric-card strong.value {
+      font-size: 1.4rem;
+      color: #fef08a;
+      font-weight: 800;
+    }
+
+    
+    /* UK Food Type & Allergen Logo Badges (FSA & Natasha's Law) */
+    .fsa-header-logo-img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 3px auto;
+      object-fit: cover;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+      background: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .fsa-table th.col-allergen:hover .fsa-header-logo-img {
+      transform: scale(1.45);
+    }
+
+    .diet-select-container {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      justify-content: flex-start;
+    }
+
+    .diet-inline-logo {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .diet-inline-logo:hover {
+      transform: scale(1.35);
+    }
+
+    .chef-diet-logo-mini {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      object-fit: cover;
+      vertical-align: middle;
+      margin-right: 6px;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      display: inline-block;
+    }
+
+    .allergen-card-badge-img {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      border: 2px solid #ffffff;
+      flex-shrink: 0;
+      background: #ffffff;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .allergen-card:hover .allergen-card-badge-img {
+      transform: scale(1.15) rotate(4deg);
+    }
+
+    /* UK Food Type Logos Showcase Grid */
+    .food-logos-section {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .food-logos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .food-logo-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 12px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .food-logo-card:hover {
+      background: #ffffff;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+      border-color: #c5a059;
+    }
+
+    .food-logo-card img {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+      background: #ffffff;
+    }
+
+    .food-logo-card .code {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: #1b3a57;
+      color: #fef08a;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .food-logo-card .name {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.2;
+    }
+
+    .food-logo-card .audio-hint {
+      font-size: 0.72rem;
+      color: #004225;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    /* Navigation Tabs */
+    .diet-nav-tabs {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: #ffffff;
+      padding: 8px;
+      border-radius: var(--radius-md);
+      border: 1px solid #cbd5e1;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+
+    .diet-tab-btn {
+      flex: 1;
+      min-width: 190px;
+      padding: 12px 16px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #334155;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.25s ease;
+    }
+
+    .diet-tab-btn:hover:not(.active) {
+      background: #f1f5f9;
+      color: #1b3a57;
+    }
+
+    .diet-tab-btn.active {
+      background: #1b3a57;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(27, 58, 87, 0.25);
+    }
+
+    /* Tab Panes */
+    .diet-tab-pane {
+      display: none;
+    }
+
+    .diet-tab-pane.active {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* UK Food Safety Matrix Table Layout */
+    .matrix-wrapper {
+      background: #ffffff;
+      border: 2px solid #0f172a;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      margin-bottom: 24px;
+      overflow-x: auto;
+    }
+
+    .matrix-header-strip {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .matrix-header-strip h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: #fef08a;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fsa-badge {
+      background: #004225;
+      border: 1px solid #c5a059;
+      color: #fef08a;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .fsa-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      text-align: center;
+    }
+
+    .fsa-table th {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 10px 4px;
+      font-weight: 700;
+      border: 1px solid #475569;
+      white-space: nowrap;
+      vertical-align: bottom;
+    }
+
+    .fsa-table th.col-guest {
+      text-align: left;
+      padding-left: 10px;
+      min-width: 150px;
+      background: #0f172a;
+    }
+
+    .fsa-table th.col-diet {
+      min-width: 130px;
+      background: #0f172a;
+    }
+
+    .fsa-table th.col-allergen {
+      width: 44px;
+      min-width: 42px;
+      font-size: 0.72rem;
+      line-height: 1.1;
+      padding: 8px 2px;
+    }
+
+    .fsa-table th.col-allergen span.allergen-icon {
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .fsa-table th.col-epipen {
+      width: 55px;
+      background: #7f1d1d;
+      color: #fecaca;
+    }
+
+    .fsa-table th.col-notes {
+      min-width: 170px;
+      text-align: left;
+      padding-left: 8px;
+      background: #0f172a;
+    }
+
+    .fsa-table td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 4px;
+      vertical-align: middle;
+      background: #ffffff;
+    }
+
+    .fsa-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .fsa-table tr:hover td {
+      background: #f1f5f9;
+    }
+
+    .fsa-table tr.has-severe-risk td {
+      background: #fff1f2 !important;
+    }
+
+    .fsa-table tr.has-severe-risk:hover td {
+      background: #ffe4e6 !important;
+    }
+
+    /* Checkbox Styling */
+    .fsa-checkbox {
+      width: 18px;
+      height: 18px;
+      cursor: pointer;
+      accent-color: #dc2626;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .fsa-td-checked {
+      background: #fee2e2 !important;
+      box-shadow: inset 0 0 0 1px #f87171;
+    }
+
+    .table-input-name {
+      width: 100%;
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .table-input-notes {
+      width: 100%;
+      padding: 5px 8px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      color: #334155;
+    }
+
+    .table-select-diet {
+      width: 100%;
+      padding: 5px 6px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: #ffffff;
+      color: #0f172a;
+    }
+
+    /* Chef Briefing Card Styling */
+    .chef-card-wrapper {
+      background: #ffffff;
+      border: 2px solid #c5a059;
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: 0 12px 36px rgba(197, 160, 89, 0.15);
+      position: relative;
+      margin-bottom: 24px;
+    }
+
+    .chef-card-header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .chef-card-title-group h2 {
+      color: #0b192c;
+      font-size: 1.5rem;
+      margin: 4px 0;
+    }
+
+    .chef-seal-badge {
+      background: linear-gradient(135deg, #1b3a57 0%, #004225 100%);
+      color: #fef08a;
+      border: 1px solid #c5a059;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.5px;
+    }
+
+    .alert-box-severe {
+      background: #fff1f2;
+      border-left: 5px solid #e11d48;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    .alert-box-warning {
+      background: #fffbeb;
+      border-left: 5px solid #d97706;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    .alert-box-info {
+      background: #f0fdf4;
+      border-left: 5px solid #16a34a;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+    }
+
+    /* UK 14 Allergens Grid */
+    .allergens-14-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .allergen-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 14px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .allergen-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+      border-color: #1b3a57;
+    }
+
+    .allergen-icon-name {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .allergen-icon {
+      font-size: 1.4rem;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e8eef5;
+      border-radius: 8px;
+    }
+
+    /* Phrase Cards */
+    .phrase-speech-card {
+      background: #ffffff;
+      border-left: 4px solid #1b3a57;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      border-top: 1px solid #cbd5e1;
+      border-right: 1px solid #cbd5e1;
+      border-bottom: 1px solid #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .phrase-en {
+      font-size: 1rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .phrase-phonetic {
+      font-size: 0.8rem;
+      color: #64748b;
+      font-style: italic;
+      margin-bottom: 3px;
+    }
+
+    .phrase-pt {
+      font-size: 0.88rem;
+      color: #004225;
+      font-weight: 600;
+    }
+
+    .phrase-usage {
+      font-size: 0.78rem;
+      color: #475569;
+      margin-top: 5px;
+      background: #f1f5f9;
+      padding: 3px 8px;
+      border-radius: 6px;
+      display: inline-block;
+    }
+
+    /* Roleplay Scenarios */
+    .roleplay-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .roleplay-card {
+      background: #ffffff;
+      border-top: 4px solid #004225;
+      border-radius: 10px;
+      border-left: 1px solid #cbd5e1;
+      border-right: 1px solid #cbd5e1;
+      border-bottom: 1px solid #cbd5e1;
+      padding: 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+
+    .roleplay-card h4 {
+      font-size: 1.05rem;
+      color: #0b192c;
+      margin-bottom: 6px;
+    }
+
+    .dialogue-bubble {
+      background: #f8fafc;
+      border-left: 3px solid #1b3a57;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin: 6px 0;
+      font-size: 0.86rem;
+    }
+
+    /* Print Stylesheet (Official UK Commercial Food Safety Form) */
+    @media print {
+      @page {
+        size: landscape;
+        margin: 8mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        padding: 0 !important;
+      }
+
+      .no-print,
+      .diet-nav-tabs,
+      .top-actions-bar,
+      .audio-btn,
+      .btn-primary,
+      .btn-secondary {
+        display: none !important;
+      }
+
+      .dietary-hero {
+        background: #ffffff !important;
+        color: #000000 !important;
+        border: 2px solid #000000 !important;
+        padding: 12px !important;
+        margin-bottom: 10px !important;
+        box-shadow: none !important;
+      }
+
+      .dietary-hero h1 {
+        font-size: 1.35rem !important;
+        color: #000000 !important;
+      }
+
+      .dietary-hero p {
+        font-size: 0.85rem !important;
+        color: #333333 !important;
+      }
+
+      .metric-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        margin: 8px 0 !important;
+      }
+
+      .metric-card {
+        background: #ffffff !important;
+        border: 1px solid #000000 !important;
+        color: #000000 !important;
+        padding: 6px !important;
+      }
+
+      .metric-card strong.value {
+        color: #000000 !important;
+        font-size: 1.1rem !important;
+      }
+
+      .matrix-wrapper {
+        border: 2px solid #000000 !important;
+        box-shadow: none !important;
+      }
+
+      .matrix-header-strip {
+        background: #f0f0f0 !important;
+        color: #000000 !important;
+        border-bottom: 2px solid #000000 !important;
+      }
+
+      .matrix-header-strip h3 {
+        color: #000000 !important;
+      }
+
+      .fsa-table th {
+        background: #f0f0f0 !important;
+        color: #000000 !important;
+        border: 1px solid #000000 !important;
+      }
+
+      .fsa-table td {
+        border: 1px solid #000000 !important;
+      }
+
+      .fsa-td-checked {
+        background: #e5e5e5 !important;
+      }
+
+      .fsa-checkbox {
+        accent-color: #000000 !important;
+      }
+
+      .chef-card-wrapper {
+        page-break-before: always;
+        border: 2px solid #000000 !important;
+        box-shadow: none !important;
+      }
+
+      #pane-lesson,
+      #pane-tutor {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="theme-tour-leader">
+
+  <div class="app-container" style="max-width: 1280px;">
+    
+    <!-- Top Navigation Links -->
+    <header style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 10px;" class="no-print">
+      <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+        <a href="index.html" class="btn-secondary" style="text-decoration: none; font-weight: 700; font-size: 0.85rem; padding: 7px 14px;">
+          <span>🍎</span> Tutor Hub
+        </a>
+        <a href="student_homework.html" class="btn-secondary" style="text-decoration: none; font-weight: 700; font-size: 0.85rem; padding: 7px 14px;">
+          <span>🚀</span> Student Homework Portal
+        </a>
+        <a href="uk_culture_board.html" class="btn-secondary" style="text-decoration: none; font-weight: 700; font-size: 0.85rem; padding: 7px 14px; background: rgba(212, 175, 55, 0.15); border-color: rgba(212, 175, 55, 0.4);">
+          <span>🇬🇧</span> British Culture Board
+        </a>
+      </div>
+      <div style="background: rgba(197, 160, 89, 0.2); border: 1px solid rgba(197, 160, 89, 0.5); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; color: #1b3a57;">
+        <span>🇬🇧 UK Commercial Food Safety Standard (FSA)</span>
+      </div>
+    </header>
+
+    <!-- Hero Header -->
+    <section class="dietary-hero">
+      <div class="hero-badge">
+        <span>📋 UK Kitchen Allergen Matrix</span>
+        <span>•</span>
+        <span>Party of 15 Travelers</span>
+        <span>•</span>
+        <span>The 14 Statutory Allergens (Natasha's Law)</span>
+      </div>
+
+      <h1 class="serif-font" style="font-size: 1.95rem; margin-top: 8px; line-height: 1.25;">
+        UK Restaurant Food Safety & Allergen Matrix Sheet 🇬🇧📋
+      </h1>
+      <p style="font-size: 0.95rem; color: #e2e8f0; max-width: 960px; margin-top: 6px; line-height: 1.45;">
+        Designed exactly like the standard <strong>Food Standards Agency (FSA)</strong> allergen matrix used in commercial UK restaurants and pub kitchens: <strong>Name on the left</strong>, <strong>Diet Type column</strong>, and <strong>14 individual checkboxes for each statutory allergen</strong>. Tick any allergen box to update metrics and auto-generate the <strong>Head Chef Briefing Card</strong>!
+      </p>
+
+      <!-- Live Metric Counters -->
+      <div class="metric-grid">
+        <div class="metric-card">
+          <span class="label">Total Travelers</span>
+          <strong class="value" id="metric-total-travelers">15</strong>
+        </div>
+        <div class="metric-card">
+          <span class="label">Allergen Flags (Ticked)</span>
+          <strong class="value" id="metric-ticked-allergens" style="color: #f87171;">7</strong>
+        </div>
+        <div class="metric-card">
+          <span class="label">EpiPen Auto-Injectors</span>
+          <strong class="value" id="metric-epipen-count" style="color: #f87171;">1</strong>
+        </div>
+        <div class="metric-card">
+          <span class="label">Special Diets (V / VG / Halal)</span>
+          <strong class="value" id="metric-diet-count">5</strong>
+        </div>
+      </div>
+
+      <!-- Quick Action Buttons -->
+      <div class="top-actions-bar no-print">
+        <button class="btn-primary" onclick="window.printMatrixSheet()">
+          <span>🖨️</span> Print UK Food Safety Matrix (Landscape)
+        </button>
+        <button class="btn-secondary" onclick="window.copyChefCardText()">
+          <span>📋</span> Copy Chef Briefing Text
+        </button>
+        <button class="btn-secondary" onclick="window.resetToSampleMatrix()">
+          <span>🔄</span> Reset to Sample 15 Matrix
+        </button>
+        <button class="btn-secondary" onclick="window.clearAllCheckboxes()" style="color: #991b1b; border-color: #fca5a5;">
+          <span>🧹</span> Clear All Checkboxes
+        </button>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="diet-nav-tabs no-print" role="tablist">
+      <button class="diet-tab-btn active" data-diet-tab="matrix" role="tab">
+        <span>📋</span> 1. UK Food Safety Allergen Matrix (14 Checkboxes)
+      </button>
+      <button class="diet-tab-btn" data-diet-tab="chefcard" role="tab">
+        <span>👨‍🍳</span> 2. Head Chef Briefing Card
+      </button>
+      <button class="diet-tab-btn" data-diet-tab="lesson" role="tab">
+        <span>🗣️</span> 3. Speaking Lesson: Describing Dietary Needs
+      </button>
+      <button class="diet-tab-btn" data-diet-tab="tutor" role="tab" style="background: rgba(27, 58, 87, 0.08);">
+        <span>🍎</span> 4. Tutor Notes & Roleplay Guide
+      </button>
+    </nav>
+
+    <!-- TAB 1: UK KITCHEN FOOD SAFETY ALLERGEN MATRIX -->
+    <section id="pane-matrix" class="diet-tab-pane active">
+      <div class="card-section" style="padding: 0; border: none; background: transparent; box-shadow: none;">
+        
+        <div class="matrix-wrapper">
+          <div class="matrix-header-strip">
+            <div>
+              <h3>
+                <span>🇬🇧</span> UK FOOD STANDARDS AGENCY ALLERGEN COMPLIANCE MATRIX
+              </h3>
+              <div style="font-size: 0.78rem; color: #cbd5e1; margin-top: 2px;">
+                Party of 15 under <strong>Gabriela</strong> &bull; Table & Kitchen Notice &bull; Mandatory UK 14 Statutory Allergens
+              </div>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center;" class="no-print">
+              <span class="fsa-badge">FSA STANDARD</span>
+              <span style="font-size: 0.75rem; color: #94a3b8;">Tick any box to flag</span>
+            </div>
+          </div>
+
+          <table class="fsa-table" id="fsaMatrixTable">
+            <thead>
+              <tr>
+                <th style="width: 30px; text-align: center;">#</th>
+                <th class="col-guest">Guest Name (Left)</th>
+                <th class="col-diet">Diet Type (UK)</th>
+                
+                <!-- The UK 14 Statutory Allergens as Column Headers -->
+                <th class="col-allergen" title="Cereals containing Gluten (Wheat, Barley, Rye, Oats)">
+                  <img src="images/allergens/gluten.png" class="fsa-header-logo-img" alt="Gluten" />
+                  Gluten
+                </th>
+                <th class="col-allergen" title="Milk / Dairy / Lactose">
+                  <img src="images/allergens/milk.png" class="fsa-header-logo-img" alt="Milk" />
+                  Milk
+                </th>
+                <th class="col-allergen" title="Eggs">
+                  <img src="images/allergens/eggs.png" class="fsa-header-logo-img" alt="Eggs" />
+                  Eggs
+                </th>
+                <th class="col-allergen" title="Peanuts">
+                  <img src="images/allergens/peanuts.png" class="fsa-header-logo-img" alt="Peanut" />
+                  Peanut
+                </th>
+                <th class="col-allergen" title="Tree Nuts (Walnuts, Almonds, Hazelnuts, Cashews, etc.)">
+                  <img src="images/allergens/tree_nuts.png" class="fsa-header-logo-img" alt="Nuts" />
+                  Nuts
+                </th>
+                <th class="col-allergen" title="Crustaceans (Prawns, Crab, Lobster)">
+                  <img src="images/allergens/crustaceans.png" class="fsa-header-logo-img" alt="Crust" />
+                  Crust
+                </th>
+                <th class="col-allergen" title="Molluscs (Mussels, Squid, Oysters)">
+                  <img src="images/allergens/molluscs.png" class="fsa-header-logo-img" alt="Moll" />
+                  Moll
+                </th>
+                <th class="col-allergen" title="Fish">
+                  <img src="images/allergens/fish.png" class="fsa-header-logo-img" alt="Fish" />
+                  Fish
+                </th>
+                <th class="col-allergen" title="Soya">
+                  <img src="images/allergens/soya.png" class="fsa-header-logo-img" alt="Soya" />
+                  Soya
+                </th>
+                <th class="col-allergen" title="Sesame Seeds">
+                  <img src="images/allergens/sesame.png" class="fsa-header-logo-img" alt="Sesam" />
+                  Sesam
+                </th>
+                <th class="col-allergen" title="Celery">
+                  <img src="images/allergens/celery.png" class="fsa-header-logo-img" alt="Celery" />
+                  Celery
+                </th>
+                <th class="col-allergen" title="Mustard">
+                  <img src="images/allergens/mustard.png" class="fsa-header-logo-img" alt="Must" />
+                  Must
+                </th>
+                <th class="col-allergen" title="Sulphur Dioxide / Sulphites">
+                  <img src="images/allergens/sulphites.png" class="fsa-header-logo-img" alt="Sulph" />
+                  Sulph
+                </th>
+                <th class="col-allergen" title="Lupin">
+                  <img src="images/allergens/lupin.png" class="fsa-header-logo-img" alt="Lupin" />
+                  Lupin
+                </th>
+
+                <th class="col-epipen" title="Carries Adrenaline Auto-Injector">💉 EpiPen</th>
+                <th class="col-notes">Kitchen Notes / Instructions</th>
+              </tr>
+            </thead>
+            <tbody id="fsaMatrixBody">
+              <!-- Rendered dynamically by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 10px;" class="no-print">
+          <div style="font-size: 0.85rem; color: #475569;">
+            💡 <strong>Kitchen Safety Rule:</strong> Ticking a checkbox highlights the cell in red/amber. Red row = high anaphylaxis risk or EpiPen carrier.
+          </div>
+          <button class="btn-secondary" onclick="window.addNewTravelerRow()" style="font-weight: 700; font-size: 0.85rem;">
+            <span>➕</span> Add Additional Row
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TAB 2: CHEF & RESTAURANT BRIEFING CARD -->
+    <section id="pane-chefcard" class="diet-tab-pane">
+      <div class="card-section">
+        <div class="section-header">
+          <div>
+            <span style="background: #fef08a; color: #854d0e; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 800;">
+              🇬🇧 Front-of-House & Kitchen Handout
+            </span>
+            <h2 class="section-title" style="margin-top: 6px;"><span>👨‍🍳</span> Head Chef & Floor Manager Briefing Card</h2>
+            <p class="section-desc">
+              Automatically generated from the 14-allergen checkboxes above. Present this on your smartphone or print it out to hand to the restaurant manager.
+            </p>
+          </div>
+          <div class="no-print" style="display: flex; gap: 10px;">
+            <button class="btn-primary" onclick="window.copyChefCardText()">
+              <span>📋</span> Copy Card Text
+            </button>
+            <button class="btn-secondary" onclick="window.printChefCardOnly()">
+              <span>🖨️</span> Print Card Only
+            </button>
+          </div>
+        </div>
+
+        <!-- Rendered Chef Alert Card -->
+        <div class="chef-card-wrapper" id="chefCardElement">
+          <div class="chef-card-header">
+            <div class="chef-card-title-group">
+              <span class="chef-seal-badge">UK HOSPITALITY ALLERGEN ALERT • PARTY OF 15</span>
+              <h2 class="serif-font">Notice to Head Chef & Front of House Management</h2>
+              <p style="font-size: 0.95rem; color: #334155; margin: 4px 0 0 0;">
+                <strong>Booking Name:</strong> Gabriela (Party of 15) &bull; <strong>Total Guests:</strong> <span id="card-guest-count">15</span>
+              </p>
+            </div>
+            <div style="text-align: right;">
+              <span style="font-size: 0.8rem; color: #64748b;">Under UK Food Information Regs (Natasha's Law)</span>
+              <div style="font-weight: 700; color: #004225; margin-top: 2px;">Strict Compliance Requested</div>
+            </div>
+          </div>
+
+          <!-- Section A: Critical Severe Allergies & EpiPen Warnings -->
+          <div class="alert-box-severe">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+              <span style="font-size: 1.25rem;">🚨</span>
+              <strong style="font-size: 1.05rem; color: #991b1b; text-transform: uppercase;">1. Severe Anaphylaxis & EpiPen Alerts (High Risk):</strong>
+            </div>
+            <div id="chef-severe-list" style="font-size: 0.92rem; color: #881337; line-height: 1.5;">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Section B: Coeliac & Gluten Cross-Contamination -->
+          <div class="alert-box-warning">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+              <span style="font-size: 1.25rem;">⚠️</span>
+              <strong style="font-size: 1.05rem; color: #92400e; text-transform: uppercase;">2. Coeliac Disease & Cross-Contamination Precautions:</strong>
+            </div>
+            <div id="chef-coeliac-list" style="font-size: 0.92rem; color: #78350f; line-height: 1.5;">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Section C: Lifestyle & Religious Diets -->
+          <div class="alert-box-info">
+            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+              <span style="font-size: 1.25rem;">🌱</span>
+              <strong style="font-size: 1.05rem; color: #166534; text-transform: uppercase;">3. Special Diets & Lifestyle Preferences:</strong>
+            </div>
+            <div id="chef-diet-list" style="font-size: 0.92rem; color: #14532d; line-height: 1.5;">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <!-- Section D: Unrestricted Guests -->
+          <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px 18px; margin-bottom: 18px;">
+            <strong style="font-size: 0.92rem; color: #334155;">4. Standard Diners (Zero Declared Allergens):</strong>
+            <p id="chef-standard-list" style="font-size: 0.88rem; color: #475569; margin: 4px 0 0 0;">
+              <!-- Rendered by JS -->
+            </p>
+          </div>
+
+          <!-- Kitchen Directives Footer -->
+          <div style="border-top: 1px dashed #cbd5e1; padding-top: 14px; font-size: 0.85rem; color: #475569; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+            <span>✅ <em>Please alert floor servers to flag ticket modifications before dishes leave the pass.</em></span>
+            <span style="font-weight: 700; color: #1b3a57;">Tour Leader: Gabriela &bull; Party of 15</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SPEAKING LESSON: DESCRIBING DIETARY NEEDS IN THE UK -->
+    <section id="pane-lesson" class="diet-tab-pane">
+      <div class="card-section">
+        
+        <div class="section-header">
+          <div>
+            <span style="background: #e8eef5; color: #1b3a57; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 700;">
+              🗣️ Conversational Speaking Lesson
+            </span>
+            <h2 class="section-title" style="margin-top: 6px;"><span>🇬🇧</span> Describing Dietary Requirements to UK Waitstaff & Chefs</h2>
+            <p class="section-desc">
+              Master clear, polite, and authoritative English phrases to communicate food allergies, coeliac cross-contamination, and dietary preferences in British venues. Click the speaker icon to listen to native British audio pronunciation!
+            </p>
+          </div>
+        </div>
+
+        <!-- SUBSECTION 1: THE UK 14 OFFICIAL ALLERGENS -->
+        <div style="margin: 24px 0 16px 0;">
+          <h3 class="serif-font" style="font-size: 1.35rem; color: #1b3a57; display: flex; align-items: center; gap: 8px;">
+            <span>📜</span> The Official UK 14 Allergens (Natasha's Law)
+          </h3>
+          <p style="font-size: 0.92rem; color: #475569; margin-top: 4px;">
+            Under UK Food Standards Agency legislation, all British restaurants, pubs, and cafes are legally required to provide accurate ingredient information for these 14 recognized allergens upon request:
+          </p>
+        </div>
+
+        <div class="allergens-14-grid" id="ukAllergensContainer">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+        <!-- SUBSECTION 2: FUNCTIONAL PHRASE BANK WITH BRITISH TTS AUDIO -->
+        <div style="margin: 36px 0 16px 0;">
+          <h3 class="serif-font" style="font-size: 1.35rem; color: #1b3a57; display: flex; align-items: center; gap: 8px;">
+            <span>🔊</span> Core Spoken Phrases for UK Restaurants & Pubs
+          </h3>
+          <p style="font-size: 0.92rem; color: #475569; margin-top: 4px;">
+            Practice these authentic sentences with British audio pronunciation so you can advocate for your 15 travelers with confidence:
+          </p>
+        </div>
+
+        <div id="dietaryPhrasesContainer">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+        <!-- SUBSECTION 3: 4 INTERACTIVE ROLEPLAY SCENARIOS -->
+        <div style="margin: 36px 0 16px 0;">
+          <h3 class="serif-font" style="font-size: 1.35rem; color: #1b3a57; display: flex; align-items: center; gap: 8px;">
+            <span>🎭</span> 4 Classroom Roleplay Scenarios for Preply Lesson
+          </h3>
+          <p style="font-size: 0.92rem; color: #475569; margin-top: 4px;">
+            Practice these authentic dining dialogues between the Tour Leader (Gabriela) and UK hospitality staff:
+          </p>
+        </div>
+
+        <div class="roleplay-grid" id="roleplaysContainer">
+          <!-- Rendered dynamically by JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TAB 4: TUTOR NOTES & LESSON GUIDE -->
+    <section id="pane-tutor" class="diet-tab-pane">
+      <div class="card-section">
+        <div class="section-header">
+          <div>
+            <span style="background: rgba(27, 58, 87, 0.1); color: #1b3a57; padding: 4px 12px; border-radius: 12px; font-size: 0.8rem; font-weight: 700;">
+              🍎 Preply 50–60 Min Tutor Guide
+            </span>
+            <h2 class="section-title" style="margin-top: 6px;"><span>📝</span> Tutor Lesson Plan: Leading the Dietary & Allergy Class</h2>
+            <p class="section-desc">
+              Structured lesson plan for teaching Gabriela how to advocate for 15 travelers, correct Portuguese transfer habits, and drill restaurant dialogues.
+            </p>
+          </div>
+        </div>
+
+        <div style="display: grid; gap: 18px; margin-top: 14px;">
+          
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 4px solid #1b3a57; border-radius: 10px; padding: 18px;">
+            <h4 style="color: #1b3a57; font-size: 1.1rem; margin-bottom: 6px;">Stage 1: Warm-Up & Situational Framing (10 mins)</h4>
+            <p style="font-size: 0.9rem; color: #334155; line-height: 1.5;">
+              Ask Gabriela:
+              <br>&bull; <em>"Gabriela, if one of your travelers has a severe allergy in a crowded London pub, who do you speak to first: the floor server, the bartender, or the manager?"</em>
+              <br>&bull; <em>"What is the difference in English between saying 'I am intolerant to dairy' vs 'I am severely allergic to nuts'?"</em>
+              <br>&bull; <em>"Did you know that under UK law (Natasha's Law), restaurants must have an official allergy matrix binder available for guests?"</em>
+            </p>
+          </div>
+
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 4px solid #004225; border-radius: 10px; padding: 18px;">
+            <h4 style="color: #004225; font-size: 1.1rem; margin-bottom: 6px;">Stage 2: Target Structures & Phonetic Drills (15 mins)</h4>
+            <p style="font-size: 0.9rem; color: #334155; line-height: 1.5;">
+              <strong>1. Phonetic Traps for Portuguese Speakers:</strong>
+              <br>&bull; <em>Coeliac</em> &rarr; pronounced <strong>/ˈsiːliæk/</strong> (SEE-lee-ak). Portuguese speakers often say "seliak".
+              <br>&bull; <em>Allergic</em> (adjective) &rarr; <strong>/əˈlɜːdʒɪk/</strong> vs <em>Allergy</em> (noun) &rarr; <strong>/ˈælədʒi/</strong>. Note the stress shift!
+              <br>&bull; <em>Dairy</em> (lacticínios) &rarr; <strong>/ˈdeəri/</strong> vs <em>Diary</em> (agenda/diário) &rarr; <strong>/ˈdaɪəri/</strong>. Common spelling and pronunciation error!
+              <br>&bull; <em>Peanuts</em> (amendoins) vs <em>Tree Nuts</em> (nozes, avelãs, amêndoas).
+              <br><br>
+              <strong>2. Modal Courtesy Softening:</strong>
+              <br>&bull; Direct: <em>"We have someone with allergy, don't put nuts."</em> (Too blunt in the UK)
+              <br>&bull; British Tour Leader style: <em>"Excuse me, I must inform you that guest number four has a severe peanut allergy and carries an EpiPen. Could you kindly ensure the kitchen prepares their dish separately?"</em>
+            </p>
+          </div>
+
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 4px solid #c5a059; border-radius: 10px; padding: 18px;">
+            <h4 style="color: #854d0e; font-size: 1.1rem; margin-bottom: 6px;">Stage 3: Interactive Roleplay Simulation (25 mins)</h4>
+            <p style="font-size: 0.9rem; color: #334155; line-height: 1.5;">
+              Have Gabriela open the <strong>Head Chef Briefing Card (Tab 2)</strong> and practice presenting it to you (playing the role of the busy Covent Garden Pub Manager).
+              <br><br>
+              <strong>Tutor Prompts to Challenge Gabriela:</strong>
+              <br>&bull; Challenge A: <em>"Sorry love, our fish and chips are fried in the same oil as our battered onion rings. Is your coeliac guest okay with cross-contamination?"</em> &rarr; (Gabriela must respond firmly: <em>"No, strictly not. He is a diagnosed coeliac; trace amounts will make him severely ill. What grilled options do you have?"</em>)
+              <br>&bull; Challenge B: <em>"Can't the vegetarian just pick the bacon bits out of the potato soup?"</em> &rarr; (Gabriela responds: <em>"Unfortunately not, the broth contains meat extract. Could she have the vegetable stew instead?"</em>)
+            </p>
+          </div>
+
+          <div style="background: #ffffff; border: 1px solid #cbd5e1; border-left: 4px solid #334155; border-radius: 10px; padding: 18px;">
+            <h4 style="color: #1e293b; font-size: 1.1rem; margin-bottom: 6px;">Stage 4: Feedback & Emergency Protocols (10 mins)</h4>
+            <p style="font-size: 0.9rem; color: #334155; line-height: 1.5;">
+              Reinforce the emergency protocol for Gabriela:
+              <br>&bull; If a traveler experiences mild swelling or hives: visit a local Boots pharmacy or call <strong>NHS 111</strong> for non-emergency medical advice.
+              <br>&bull; If a traveler has breathing difficulty or signs of anaphylaxis: administer the <strong>EpiPen</strong> immediately into the outer thigh, keep them seated, and dial <strong>999</strong> for an emergency ambulance. State clearly: <em>"We have a casualty experiencing anaphylactic shock."</em>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer no-print" style="margin-top: 40px;">
+      <p>Made for <strong>Gabriela's UK Group Tour (Party of 15)</strong> &bull; Preply ESL Speaking Companion</p>
+      <p style="margin-top: 4px; opacity: 0.85;">
+        <a href="index.html">Tutor Hub</a> &bull; 
+        <a href="student_homework.html">Student Homework Portal</a> &bull; 
+        <a href="uk_culture_board.html">British Culture Board</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Interactive JavaScript Logic -->
+  <script>
+    /* ==========================================================================
+       Dietary Sheet & Speaking Lesson Interactive Engine (UK 14 Checkboxes)
+       ========================================================================== */
+
+    const STORAGE_KEY = 'gabriela_party_dietary_matrix_v3';
+
+    // Helper to get diet logo image path
+    function getDietLogoPath(diet) {
+      const map = {
+        'Standard': 'images/logos/standard.png',
+        'Vegetarian': 'images/logos/vegetarian.png',
+        'Vegan': 'images/logos/vegan.png',
+        'Coeliac': 'images/logos/gluten_free.png',
+        'Gluten-Free': 'images/logos/gluten_free.png',
+        'Dairy-Free': 'images/logos/dairy_free.png',
+        'Halal': 'images/logos/halal.png',
+        'Kosher': 'images/logos/kosher.png',
+        'Pescatarian': 'images/logos/pescatarian.png',
+        'Nut-Free': 'images/logos/nut_free.png',
+        'Flexitarian': 'images/logos/standard.png',
+        'Low-FODMAP': 'images/logos/vegetarian.png',
+        'Diabetic': 'images/logos/standard.png',
+        'Low-Sodium': 'images/logos/standard.png',
+        'Hindu-Veg': 'images/logos/vegetarian.png',
+        'Jain-Veg': 'images/logos/vegetarian.png'
+      };
+      return map[diet] || 'images/logos/standard.png';
+    }
+
+    // Official UK Restaurant Food Type Logos Dataset
+    const UK_FOOD_LOGOS = [
+      { code: 'OMNIVORE', name: 'Standard Dining', img: 'images/logos/standard.png', desc: 'No restrictions. Enjoys all traditional UK dishes.', audio: 'Standard omnivore dining' },
+      { code: 'V', name: 'Vegetarian', img: 'images/logos/vegetarian.png', desc: 'No meat, poultry, or fish. Dairy and eggs allowed.', audio: 'Vegetarian menu options' },
+      { code: 'VG', name: 'Vegan', img: 'images/logos/vegan.png', desc: '100% plant-based. Zero animal products or dairy.', audio: 'Strictly vegan and plant-based' },
+      { code: 'GF', name: 'Gluten-Free / Coeliac', img: 'images/logos/gluten_free.png', desc: 'Zero wheat, barley, or rye. Dedicated fryer required.', audio: 'Gluten-free certified for coeliac disease' },
+      { code: 'DF', name: 'Dairy-Free', img: 'images/logos/dairy_free.png', desc: 'No cow milk, butter, or cream. Plant milks only.', audio: 'Dairy-free without butter or milk' },
+      { code: 'HALAL', name: 'Halal Certified', img: 'images/logos/halal.png', desc: 'Prepared under Islamic rules; no pork or alcohol.', audio: 'Halal certified meal' },
+      { code: 'KOSHER', name: 'Kosher Supervised', img: 'images/logos/kosher.png', desc: 'Prepared under rabbinical dietary supervision.', audio: 'Kosher supervised meal' },
+      { code: 'P', name: 'Pescatarian', img: 'images/logos/pescatarian.png', desc: 'Eats fish and seafood alongside plant dishes.', audio: 'Pescatarian with fish and seafood' },
+      { code: 'NUT-FREE', name: 'Nut-Free Protocol', img: 'images/logos/nut_free.png', desc: 'Severe allergy protocol. Zero peanuts or tree nuts.', audio: 'Strict nut-free protocol for severe allergy' }
+    ];
+
+    // Toggle Poster Modal
+    window.toggleLogosPosterModal = function() {
+      const modal = document.getElementById('logosPosterModal');
+      if (!modal) return;
+      modal.style.display = (modal.style.display === 'flex' || modal.style.display === 'block') ? 'none' : 'flex';
+    };
+
+    // Render UK Food Type Logos Showcase
+    function renderUKFoodLogos() {
+      const container = document.getElementById('foodTypesLogosGrid');
+      if (!container) return;
+
+      container.innerHTML = UK_FOOD_LOGOS.map(item => `
+        <div class="food-logo-card" onclick="window.playAudio('${item.audio}')" title="Click to hear British pronunciation">
+          <img src="${item.img}" alt="${item.name}" loading="lazy">
+          <span class="code">${item.code}</span>
+          <span class="name">${item.name}</span>
+          <span class="audio-hint">🔊 Listen</span>
+        </div>
+      `).join('');
+    }
+
+
+    // The 14 Statutory Allergens (UK Food Standards Agency & Natasha's Law)
+    const ALLERGEN_KEYS = [
+      { key: 'gluten', label: 'Gluten', icon: '🌾', full: 'Cereals containing Gluten' },
+      { key: 'milk', label: 'Milk', icon: '🥛', full: 'Milk / Dairy / Lactose' },
+      { key: 'eggs', label: 'Eggs', icon: '🥚', full: 'Eggs' },
+      { key: 'peanuts', label: 'Peanuts', icon: '🥜', full: 'Peanuts' },
+      { key: 'tree_nuts', label: 'Nuts', icon: '🌰', full: 'Tree Nuts (Walnuts, Almonds, Hazelnuts)' },
+      { key: 'crustaceans', label: 'Crust', icon: '🦐', full: 'Crustaceans (Prawns, Crab, Lobster)' },
+      { key: 'molluscs', label: 'Moll', icon: '🦪', full: 'Molluscs (Mussels, Oysters, Squid)' },
+      { key: 'fish', label: 'Fish', icon: '🐟', full: 'Fish' },
+      { key: 'soya', label: 'Soya', icon: '🌱', full: 'Soya' },
+      { key: 'sesame', label: 'Sesame', icon: '🥯', full: 'Sesame Seeds' },
+      { key: 'celery', label: 'Celery', icon: '🥬', full: 'Celery' },
+      { key: 'mustard', label: 'Mustard', icon: '🌭', full: 'Mustard' },
+      { key: 'sulphites', label: 'Sulphites', icon: '🍷', full: 'Sulphites (Wine, Cider)' },
+      { key: 'lupin', label: 'Lupin', icon: '🌸', full: 'Lupin' }
+    ];
+
+    // Default Sample 15 Matrix
+    const DEFAULT_MATRIX = [
+      {
+        id: 1,
+        name: "Gabriela (Lead)",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Tour leader / Coordinator"
+      },
+      {
+        id: 2,
+        name: "Sofia Mendes",
+        diet: "Vegetarian",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Vegetarian (V) - no meat or fish. Dairy and eggs are fine."
+      },
+      {
+        id: 3,
+        name: "Rodrigo Silva",
+        diet: "Coeliac",
+        allergens: { gluten: true, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Strict Coeliac (GF). Dedicated fryer; zero crumb contamination."
+      },
+      {
+        id: 4,
+        name: "Beatriz Ramos",
+        diet: "Nut-Free",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: true, tree_nuts: true, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: true,
+        notes: "CARRIES EPIPEN. Severe anaphylaxis risk from peanuts & tree nuts."
+      },
+      {
+        id: 5,
+        name: "Lucas Ferreira",
+        diet: "Dairy-Free",
+        allergens: { gluten: false, milk: true, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Lactose intolerant. Oat or soya milk preferred; no butter."
+      },
+      {
+        id: 6,
+        name: "Mariana Costa",
+        diet: "Vegan",
+        allergens: { gluten: false, milk: true, eggs: true, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "100% plant-based (VG). No meat, dairy, eggs, honey, or animal fat."
+      },
+      {
+        id: 7,
+        name: "Tiago Oliveira",
+        diet: "Halal",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Halal preference. No pork products; no alcohol used in cooking."
+      },
+      {
+        id: 8,
+        name: "Carolina Santos",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: true, molluscs: true, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Shellfish allergy: no prawns, crab, or mussels. White fish is fine."
+      },
+      {
+        id: 9,
+        name: "João Pereira",
+        diet: "Pescatarian",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Pescatarian (P). Eats fish and vegetables; no red meat or poultry."
+      },
+      {
+        id: 10,
+        name: "Inês Carvalho",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Standard omnivore (No restrictions)."
+      },
+      {
+        id: 11,
+        name: "Miguel Ribeiro",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Standard omnivore (No restrictions)."
+      },
+      {
+        id: 12,
+        name: "Ana Martins",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: true, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Egg allergy: avoids whole fried/scrambled eggs. Baked is fine."
+      },
+      {
+        id: 13,
+        name: "Diogo Sousa",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Standard omnivore (No restrictions)."
+      },
+      {
+        id: 14,
+        name: "Rita Almeida",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: true, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Sesame seed allergy: no sesame burger buns, tahini or hummus."
+      },
+      {
+        id: 15,
+        name: "Tomás Fernandes",
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "Standard omnivore (No restrictions)."
+      }
+    ];
+
+    let currentRoster = [];
+
+    // Load saved or default
+    function loadRoster() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          currentRoster = JSON.parse(saved);
+        } else {
+          currentRoster = JSON.parse(JSON.stringify(DEFAULT_MATRIX));
+        }
+      } catch (e) {
+        currentRoster = JSON.parse(JSON.stringify(DEFAULT_MATRIX));
+      }
+      renderMatrixTable();
+      renderUKFoodLogos();
+      updateMetricCounters();
+      updateChefCard();
+    }
+
+    function saveRoster() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(currentRoster));
+      } catch (e) {
+        console.error("Could not save matrix", e);
+      }
+      updateMetricCounters();
+      updateChefCard();
+    }
+
+    // Render Matrix Table
+    function renderMatrixTable() {
+      const tbody = document.getElementById('fsaMatrixBody');
+      if (!tbody) return;
+
+      tbody.innerHTML = currentRoster.map((item, idx) => {
+        // Check if traveler has severe allergy or EpiPen
+        const hasSevere = item.epipen || (item.allergens && (item.allergens.peanuts || item.allergens.tree_nuts));
+        const itemAllergens = item.allergens || {};
+
+        return `
+          <tr class="${hasSevere ? 'has-severe-risk' : ''}">
+            <td style="font-weight: 700; color: #64748b;">${idx + 1}</td>
+            
+            <!-- Guest Name (Left) -->
+            <td style="text-align: left; padding: 4px 8px;">
+              <input type="text" class="table-input-name" value="${item.name.replace(/"/g, '&quot;')}" 
+                     onchange="window.updateMatrixField(${idx}, 'name', this.value)" placeholder="Guest name..." />
+            </td>
+
+            <!-- Diet Type Dropdown with Visual Food Logo -->
+            <td>
+              <div class="diet-select-container">
+                <img src="${getDietLogoPath(item.diet)}" class="diet-inline-logo" id="diet-logo-${idx}" alt="${item.diet}" title="${item.diet} - Click to hear" onclick="window.playAudio('${item.diet}')" />
+                <select class="table-select-diet" onchange="window.updateMatrixField(${idx}, 'diet', this.value)">
+                <optgroup label="Standard & Plant-Based (UK Menu Codes)">
+                  <option value="Standard" ${item.diet === 'Standard' ? 'selected' : ''}>Standard (Omnivore)</option>
+                  <option value="Vegetarian" ${item.diet === 'Vegetarian' ? 'selected' : ''}>Vegetarian (V) 🌱</option>
+                  <option value="Vegan" ${item.diet === 'Vegan' ? 'selected' : ''}>Vegan (VG / Ve) 🌿</option>
+                  <option value="Pescatarian" ${item.diet === 'Pescatarian' ? 'selected' : ''}>Pescatarian (P) 🐟</option>
+                  <option value="Flexitarian" ${item.diet === 'Flexitarian' ? 'selected' : ''}>Flexitarian</option>
+                </optgroup>
+                <optgroup label="Medical & Free-From (UK Standards)">
+                  <option value="Coeliac" ${item.diet === 'Coeliac' ? 'selected' : ''}>Coeliac Disease (GF) 🌾</option>
+                  <option value="Gluten-Free" ${item.diet === 'Gluten-Free' ? 'selected' : ''}>Gluten-Free (GF Intol.) 🍞</option>
+                  <option value="Dairy-Free" ${item.diet === 'Dairy-Free' ? 'selected' : ''}>Dairy-Free (DF) 🥛</option>
+                  <option value="Nut-Free" ${item.diet === 'Nut-Free' ? 'selected' : ''}>Nut-Free Protocol 🥜</option>
+                  <option value="Low-FODMAP" ${item.diet === 'Low-FODMAP' ? 'selected' : ''}>Low FODMAP 🍃</option>
+                  <option value="Diabetic" ${item.diet === 'Diabetic' ? 'selected' : ''}>Diabetic / Low Sugar 🩺</option>
+                  <option value="Low-Sodium" ${item.diet === 'Low-Sodium' ? 'selected' : ''}>Low Sodium 🧂</option>
+                </optgroup>
+                <optgroup label="Cultural & Religious Diets">
+                  <option value="Halal" ${item.diet === 'Halal' ? 'selected' : ''}>Halal ☪️</option>
+                  <option value="Kosher" ${item.diet === 'Kosher' ? 'selected' : ''}>Kosher ✡️</option>
+                  <option value="Hindu-Veg" ${item.diet === 'Hindu-Veg' ? 'selected' : ''}>Hindu Vegetarian 🕉️</option>
+                  <option value="Jain-Veg" ${item.diet === 'Jain-Veg' ? 'selected' : ''}>Jain Vegetarian</option>
+                </optgroup>
+              </select>
+              </div>
+            </td>
+
+            <!-- 14 Individual Allergen Checkboxes -->
+            ${ALLERGEN_KEYS.map(a => {
+              const isChecked = !!itemAllergens[a.key];
+              return `
+                <td class="${isChecked ? 'fsa-td-checked' : ''}">
+                  <input type="checkbox" class="fsa-checkbox" 
+                         ${isChecked ? 'checked' : ''} 
+                         onchange="window.toggleAllergenCheck(${idx}, '${a.key}', this.checked)"
+                         title="${item.name}: ${a.full}" />
+                </td>
+              `;
+            }).join('')}
+
+            <!-- EpiPen Column -->
+            <td style="background: ${item.epipen ? '#fee2e2' : 'transparent'};">
+              <input type="checkbox" class="fsa-checkbox" style="accent-color: #991b1b;" 
+                     ${item.epipen ? 'checked' : ''} 
+                     onchange="window.updateMatrixField(${idx}, 'epipen', this.checked)"
+                     title="Carries Adrenaline Auto-Injector (EpiPen)" />
+            </td>
+
+            <!-- Kitchen Notes Column -->
+            <td style="text-align: left; padding: 4px 8px;">
+              <input type="text" class="table-input-notes" value="${(item.notes || '').replace(/"/g, '&quot;')}" 
+                     onchange="window.updateMatrixField(${idx}, 'notes', this.value)" 
+                     placeholder="Notes for kitchen / table..." />
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Toggle Allergen Checkbox
+    window.toggleAllergenCheck = function(idx, allergenKey, isChecked) {
+      if (!currentRoster[idx]) return;
+      if (!currentRoster[idx].allergens) currentRoster[idx].allergens = {};
+      currentRoster[idx].allergens[allergenKey] = isChecked;
+
+      // Auto-suggest Coeliac diet if gluten is checked and diet is standard
+      if (allergenKey === 'gluten' && isChecked && currentRoster[idx].diet === 'Standard') {
+        currentRoster[idx].diet = 'Coeliac';
+      }
+      // Auto-suggest EpiPen warning if peanuts/nuts checked
+      if ((allergenKey === 'peanuts' || allergenKey === 'tree_nuts') && isChecked) {
+        if (!currentRoster[idx].notes.includes('EPIPEN') && currentRoster[idx].epipen) {
+          currentRoster[idx].notes = `CARRIES EPIPEN. ${currentRoster[idx].notes}`.trim();
+        }
+      }
+
+      saveRoster();
+      renderMatrixTable();
+      renderUKFoodLogos();
+    };
+
+    // Update Text Fields
+    window.updateMatrixField = function(idx, field, value) {
+      if (!currentRoster[idx]) return;
+      currentRoster[idx][field] = value;
+      saveRoster();
+      if (field === 'epipen' || field === 'diet') {
+        renderMatrixTable();
+      renderUKFoodLogos();
+      }
+    };
+
+    window.addNewTravelerRow = function() {
+      const newNum = currentRoster.length + 1;
+      currentRoster.push({
+        id: newNum,
+        name: `Traveler ${newNum}`,
+        diet: "Standard",
+        allergens: { gluten: false, milk: false, eggs: false, peanuts: false, tree_nuts: false, crustaceans: false, molluscs: false, fish: false, soya: false, sesame: false, celery: false, mustard: false, sulphites: false, lupin: false },
+        epipen: false,
+        notes: "No declared allergies."
+      });
+      saveRoster();
+      renderMatrixTable();
+      renderUKFoodLogos();
+    };
+
+    window.resetToSampleMatrix = function() {
+      if (confirm("Reset matrix to the standard 15-person sample group?")) {
+        currentRoster = JSON.parse(JSON.stringify(DEFAULT_MATRIX));
+        saveRoster();
+        renderMatrixTable();
+      renderUKFoodLogos();
+      }
+    };
+
+    window.clearAllCheckboxes = function() {
+      if (confirm("Clear all allergen checkboxes across all 15 travelers?")) {
+        currentRoster.forEach(r => {
+          ALLERGEN_KEYS.forEach(a => {
+            r.allergens[a.key] = false;
+          });
+          r.epipen = false;
+        });
+        saveRoster();
+        renderMatrixTable();
+      renderUKFoodLogos();
+      }
+    };
+
+    // Metric Counters
+    function updateMetricCounters() {
+      const totalEl = document.getElementById('metric-total-travelers');
+      const tickedEl = document.getElementById('metric-ticked-allergens');
+      const epipenEl = document.getElementById('metric-epipen-count');
+      const dietEl = document.getElementById('metric-diet-count');
+      const cardGuestEl = document.getElementById('card-guest-count');
+
+      const total = currentRoster.length;
+      let totalTicked = 0;
+      currentRoster.forEach(r => {
+        if (r.allergens) {
+          ALLERGEN_KEYS.forEach(a => {
+            if (r.allergens[a.key]) totalTicked++;
+          });
+        }
+      });
+      const epipen = currentRoster.filter(r => r.epipen).length;
+      const specialDiets = currentRoster.filter(r => r.diet !== 'Standard').length;
+
+      if (totalEl) totalEl.textContent = total;
+      if (tickedEl) tickedEl.textContent = totalTicked;
+      if (epipenEl) epipenEl.textContent = epipen;
+      if (dietEl) dietEl.textContent = specialDiets;
+      if (cardGuestEl) cardGuestEl.textContent = total;
+    }
+
+    // Helper to get active allergen names for a traveler
+    function getTravelerAllergenList(traveler) {
+      if (!traveler.allergens) return [];
+      const list = [];
+      ALLERGEN_KEYS.forEach(a => {
+        if (traveler.allergens[a.key]) {
+          list.push(a.full);
+        }
+      });
+      return list;
+    }
+
+    // Update Chef Card from Checkbox Data
+    function updateChefCard() {
+      const severeContainer = document.getElementById('chef-severe-list');
+      const coeliacContainer = document.getElementById('chef-coeliac-list');
+      const dietContainer = document.getElementById('chef-diet-list');
+      const standardContainer = document.getElementById('chef-standard-list');
+
+      // 1. Severe Anaphylaxis / EpiPen / Nuts
+      const severeGuests = currentRoster.filter(r => {
+        const allergens = r.allergens || {};
+        return r.epipen || allergens.peanuts || allergens.tree_nuts;
+      });
+
+      if (severeContainer) {
+        if (severeGuests.length === 0) {
+          severeContainer.innerHTML = '<em>No guests with declared severe anaphylactic allergies in this party.</em>';
+        } else {
+          severeContainer.innerHTML = `
+            <ul style="margin: 0; padding-left: 20px;">
+              ${severeGuests.map(g => {
+                const checkedList = getTravelerAllergenList(g).join(', ');
+                return `
+                  <li style="margin-bottom: 6px;">
+                    <img src="${getDietLogoPath(g.diet)}" class="chef-diet-logo-mini" alt="${g.diet}" />
+                    <strong>Guest: ${g.name}</strong> &mdash; 
+                    <span style="color: #b91c1c; font-weight: 800;">ALLERGIC TO: ${checkedList.toUpperCase() || 'SPECIFIED ALLERGENS'}</span>. 
+                    ${g.epipen ? '<span class="badge-epipen">💉 CARRIES EPIPEN</span>' : ''} 
+                    <br><span style="font-size: 0.82rem; color: #475569;">Kitchen Directive: ${g.notes || 'Strict zero contact with allergens.'}</span>
+                  </li>
+                `;
+              }).join('')}
+            </ul>
+          `;
+        }
+      }
+
+      // 2. Coeliac / Gluten
+      const coeliacGuests = currentRoster.filter(r => {
+        const allergens = r.allergens || {};
+        return r.diet === 'Coeliac' || allergens.gluten;
+      });
+
+      if (coeliacContainer) {
+        if (coeliacGuests.length === 0) {
+          coeliacContainer.innerHTML = '<em>No diagnosed coeliac disease guests declared.</em>';
+        } else {
+          coeliacContainer.innerHTML = `
+            <ul style="margin: 0; padding-left: 20px;">
+              ${coeliacGuests.map(g => `
+                <li style="margin-bottom: 6px;">
+                  <img src="images/logos/gluten_free.png" class="chef-diet-logo-mini" alt="GF" />
+                  <strong>Guest: ${g.name}</strong> &mdash; Strict Coeliac Disease / Gluten Avoidance (Cereals containing Gluten).
+                  <br><span style="font-size: 0.82rem; color: #78350f;">Kitchen Directive: ${g.notes || 'Strictly dedicated fryer; clean pans; zero beer batter, flour, or crumb contamination.'}</span>
+                </li>
+              `).join('')}
+            </ul>
+          `;
+        }
+      }
+
+      // 3. Special Diets
+      const dietGuests = currentRoster.filter(r => r.diet !== 'Standard' && r.diet !== 'Coeliac');
+      if (dietContainer) {
+        if (dietGuests.length === 0) {
+          dietContainer.innerHTML = '<em>No lifestyle, religious, or cultural diets declared.</em>';
+        } else {
+          dietContainer.innerHTML = `
+            <ul style="margin: 0; padding-left: 20px;">
+              ${dietGuests.map(g => {
+                const activeAllergens = getTravelerAllergenList(g);
+                return `
+                  <li style="margin-bottom: 6px;">
+                    <img src="${getDietLogoPath(g.diet)}" class="chef-diet-logo-mini" alt="${g.diet}" />
+                    <strong>Guest: ${g.name}</strong> &mdash; 
+                    <span style="background: #dcfce7; color: #166534; font-weight: 800; padding: 2px 8px; border-radius: 4px;">${g.diet}</span>
+                    ${activeAllergens.length > 0 ? `<span style="font-size: 0.82rem; color: #b91c1c; font-weight: 700;"> (Also allergic to: ${activeAllergens.join(', ')})</span>` : ''}
+                    <br><span style="font-size: 0.82rem; color: #14532d;">Directive: ${g.notes || 'Standard accommodation requested.'}</span>
+                  </li>
+                `;
+              }).join('')}
+            </ul>
+          `;
+        }
+      }
+
+      // 4. Standard Diners
+      const standardGuests = currentRoster.filter(r => {
+        const activeAllergens = getTravelerAllergenList(r);
+        return r.diet === 'Standard' && activeAllergens.length === 0 && !r.epipen;
+      });
+
+      if (standardContainer) {
+        if (standardGuests.length === 0) {
+          standardContainer.textContent = 'None';
+        } else {
+          const names = standardGuests.map(g => g.name).join(', ');
+          standardContainer.innerHTML = `<strong>${standardGuests.length} Guests:</strong> ${names}.`;
+        }
+      }
+    }
+
+    // UK 14 Allergens Dataset
+    const UK_14_ALLERGENS = [
+      { id: 'gluten', imgKey: 'gluten', name: 'Cereals containing Gluten', pt: 'Glúten (Trigo, Cevada, Centeio, Aveia)', hiddenIn: 'Beer batter, pub gravy, bread, pies, Yorkshire puddings, malt vinegar.' },
+      { id: 'dairy', imgKey: 'milk', name: 'Milk / Dairy / Lactose', pt: 'Leite / Lacticínios', hiddenIn: 'Butter on steaks, clotted cream, mashed potato butter, cheese sauces.' },
+      { id: 'eggs', imgKey: 'eggs', name: 'Eggs', pt: 'Ovos', hiddenIn: 'Mayonnaise, hollandaise, Yorkshire puddings, pastry glazes, cakes.' },
+      { id: 'peanuts', imgKey: 'peanuts', name: 'Peanuts', pt: 'Amendoins', hiddenIn: 'Satay sauces, cakes, peanut oil fryers, cookies, chocolate.' },
+      { id: 'tree_nuts', imgKey: 'tree_nuts', name: 'Tree Nuts', pt: 'Frutos de Casca Rija (Nozes, Amêndoas, Avelãs)', hiddenIn: 'Pesto, baklava, marzipan, nutty crumbles, dessert toppings.' },
+      { id: 'crustaceans', imgKey: 'crustaceans', name: 'Crustaceans', pt: 'Crustáceos (Camarão, Lagosta, Caranguejo)', hiddenIn: 'Prawn cocktail, fish cakes, Thai curries, oyster sauce.' },
+      { id: 'molluscs', imgKey: 'molluscs', name: 'Molluscs', pt: 'Moluscos (Mexilhões, Lulas, Ostras)', hiddenIn: 'Seafood pies, squid ink dishes, oyster sauce, paella.' },
+      { id: 'fish', imgKey: 'fish', name: 'Fish', pt: 'Peixe', hiddenIn: 'Worcestershire sauce, Caesar dressing, fish and chips, stock cubes.' },
+      { id: 'soya', imgKey: 'soya', name: 'Soya', pt: 'Soja', hiddenIn: 'Soy sauce, processed meats, bakery glazes, vegan meat substitutes.' },
+      { id: 'sesame', imgKey: 'sesame', name: 'Sesame Seeds', pt: 'Sésamo / Gergelim', hiddenIn: 'Burger buns, hummus, sesame oil dressings, tahini, crackers.' },
+      { id: 'celery', imgKey: 'celery', name: 'Celery', pt: 'Aipo', hiddenIn: 'Soups, stocks, Bloody Mary cocktails, savory spice mixes.' },
+      { id: 'mustard', imgKey: 'mustard', name: 'Mustard', pt: 'Mostarda', hiddenIn: 'Salad dressings, marinated beef, marinades, curries, pickles.' },
+      { id: 'sulphites', imgKey: 'sulphites', name: 'Sulphur Dioxide / Sulphites', pt: 'Sulfitos', hiddenIn: 'Cider, wine, dried fruit in puddings, sausages, pickled onions.' },
+      { id: 'lupin', imgKey: 'lupin', name: 'Lupin', pt: 'Tremoço', hiddenIn: 'Specialty bakery flour, gluten-free pastries, bread dough.' }
+    ];
+
+    // Spoken Phrases Dataset
+    const SPOKEN_PHRASES = [
+      {
+        en: "One of our guests has a severe peanut allergy and carries an EpiPen.",
+        pt: "Um dos nossos convidados tem uma alergia grave a amendoins e traz uma EpiPen.",
+        phonetic: "/wʌn əv ˈaʊə ɡests hæz ə sɪˈvɪə ˈpiːnʌt ˈælədʒi ənd ˈkæriz ən ˈepipen/",
+        usage: "Declare immediately when arriving at the pub counter or table."
+      },
+      {
+        en: "Could you check with the chef if this dish is prepared in an area free of cross-contamination?",
+        pt: "Poderia verificar com o chefe se este prato é confecionado numa área livre de contaminação cruzada?",
+        phonetic: "/kəd juː tʃek wɪð ðə ʃef ɪf ðɪs dɪʃ ɪz prɪˈpeəd ɪn ən ˈeəriə friː əv krɒs kənˌtæmɪˈneɪʃn/",
+        usage: "Essential for diagnosed coeliacs or guests with severe nut allergies."
+      },
+      {
+        en: "Is this suitable for a coeliac, or does the sauce contain trace amounts of gluten?",
+        pt: "Isto é adequado para celíacos, ou o molho contém vestígios de glúten?",
+        phonetic: "/ɪz ðɪs ˈsuːtəbl fər ə ˈsiːliæk ɔː dʌz ðə sɔːs kənˈteɪn treɪs əˈmaʊnts əv ˈɡluːtn/",
+        usage: "Pub gravies often contain wheat flour thickeners; always ask."
+      },
+      {
+        en: "We are a party of fifteen; could you confirm which options on the Sunday roast menu are vegetarian?",
+        pt: "Somos um grupo de quinze; poderia confirmar que opções do assado de domingo são vegetarianas?",
+        phonetic: "/wiː ɑːr ə ˈpɑːti əv fɪfˈtiːn kəd juː kənˈfɜːm wɪtʃ ˈɒpʃnz ɒn ðə ˈsʌndeɪ rəʊst ˈmenjuː ɑː ˌvedʒəˈteəriən/",
+        usage: "Nut roasts and vegetable pies are common British Sunday alternatives."
+      },
+      {
+        en: "Could the kitchen prepare a dairy-free alternative for guest number five without butter or cream?",
+        pt: "Poderia a cozinha preparar uma alternativa sem lacticínios para o convidado número cinco, sem manteiga ou natas?",
+        phonetic: "/kəd ðə ˈkɪtʃɪn prɪˈpeər ə ˈdeəri friː ɔːlˈtɜːnətɪv fə ɡest ˈnʌmbə faɪv wɪˈðaʊt ˈbʌtər ɔː kriːm/",
+        usage: "British cooking heavily uses butter in potatoes and vegetables."
+      },
+      {
+        en: "Do you have an allergen matrix or binder we could review for our group?",
+        pt: "Têm uma tabela ou pasta de alergénios que possamos consultar para o nosso grupo?",
+        phonetic: "/duː juː hæv ən ˈælədʒən ˈmeɪtrɪks ɔː ˈbaɪndə wiː kəd rɪˈvjuː fər ˈaʊə ɡruːp/",
+        usage: "Every UK venue legally keeps an allergen matrix behind the bar."
+      }
+    ];
+
+    // Classroom Roleplay Scenarios Dataset
+    const ROLEPLAY_SCENARIOS = [
+      {
+        title: "1. The Covent Garden Pub: Ordering Fish & Chips",
+        context: "Gabriela approaches the busy bar counter in a London pub to place food orders for her 15 travelers. Guest Rodrigo is a strict coeliac.",
+        tutorLine: "Staff: 'Evening love! What can I get for you today?'",
+        studentLine: "Gabriela: 'Good evening! We have a party of fifteen at Table 4. One of our guests has coeliac disease. Are your chips fried in a dedicated gluten-free fryer, or is the oil shared with battered fish?'",
+        tutorReply: "Staff: 'Good thing you asked! Our chip fryer is shared with the beer-battered cod. For him, we can do baked jacket potatoes or a grilled salmon salad completely gluten-free.'",
+        lessonFocus: "Advocating for cross-contamination safety without accepting unsafe food."
+      },
+      {
+        title: "2. The Savoy London: Afternoon Tea Adaptations",
+        context: "Gabriela confirms afternoon tea reservations for 15 at The Savoy. Two guests are vegetarian, and one is vegan.",
+        tutorLine: "Staff: 'Welcome to The Savoy. May I confirm the dietary requirements for your party of fifteen?'",
+        studentLine: "Gabriela: 'Yes, please! We have two vegetarians who would love the cucumber and egg mayonnaise sandwiches, and one vegan guest who requires plant-based scones and dairy-free clotted cream.'",
+        tutorReply: "Staff: 'Splendid. Our pastry team has already prepared our vegan afternoon tea stand with oat-cream scones and avocado-spinach tartlets.'",
+        lessonFocus: "Clarifying British afternoon tea vocabulary (clotted cream, scones, finger sandwiches)."
+      },
+      {
+        title: "3. Hotel Breakfast Buffet: The Coeliac Toaster Hazard",
+        context: "During breakfast at their hotel in Oxford, Gabriela notices the self-service toaster is being used for regular white bread.",
+        tutorLine: "Staff: 'Good morning! Continental buffet is over on the left, hot breakfast on the right.'",
+        studentLine: "Gabriela: 'Good morning. One of our fifteen guests has coeliac disease. Could the kitchen toast two slices of gluten-free bread in a separate clean toaster or oven bag to avoid crumbs?'",
+        tutorReply: "Staff: 'Certainly! I'll have the chef toast it in the back kitchen right away so there's zero crumb contamination.'",
+        lessonFocus: "Preventing accidental breakfast contamination in self-service buffets."
+      },
+      {
+        title: "4. Emergency Response: Handling an Accidental Nut Ingestion",
+        context: "During a walk in Bath, a traveler inadvertently bites into a pastry containing walnut paste and starts feeling throat tightness.",
+        tutorLine: "Staff/Traveler: 'Gabriela, my throat feels itchy and my lips are swelling up!'",
+        studentLine: "Gabriela: 'Stay calm and sit down right here. Do not walk. Do you have your adrenaline auto-injector (EpiPen) in your daypack? Let's administer it into your outer thigh, and I will dial 999 immediately.'",
+        tutorReply: "Emergency Operator: 'Emergency, which service? Police, Fire or Ambulance?' Gabriela: 'Ambulance, please. We have a traveler experiencing severe anaphylactic shock.'",
+        lessonFocus: "Urgent emergency terminology: adrenaline auto-injector, anaphylaxis, calling 999."
+      }
+    ];
+
+    // Render UK 14 Allergens Grid
+    function renderUK14Allergens() {
+      const container = document.getElementById('ukAllergensContainer');
+      if (!container) return;
+
+      container.innerHTML = UK_14_ALLERGENS.map(a => `
+        <div class="allergen-card" onclick="window.playAudio('${a.name}')" title="Click to hear British English pronunciation">
+          <div class="allergen-icon-name">
+            <img src="images/allergens/${a.imgKey}.png" class="allergen-card-badge-img" alt="${a.name}" loading="lazy">
+            <div>
+              <strong style="font-size: 0.95rem; color: #1b3a57; display: block;">${a.name}</strong>
+              <span style="font-size: 0.8rem; color: #004225; font-weight: 600;">🇵🇹 ${a.pt}</span>
+            </div>
+          </div>
+          <p style="font-size: 0.8rem; color: #475569; margin: 0; line-height: 1.4;">
+            <strong>Hides in UK food:</strong> ${a.hiddenIn}
+          </p>
+          <div style="font-size: 0.72rem; color: #1b3a57; font-weight: 700; margin-top: 6px; display: flex; align-items: center; gap: 4px;">
+            <span>🔊</span> Click to hear pronunciation
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Render Phrases Bank
+    function renderDietaryPhrases() {
+      const container = document.getElementById('dietaryPhrasesContainer');
+      if (!container) return;
+
+      container.innerHTML = SPOKEN_PHRASES.map(p => `
+        <div class="phrase-speech-card">
+          <div class="phrase-content">
+            <div class="phrase-en">${p.en}</div>
+            <div class="phrase-phonetic">${p.phonetic}</div>
+            <div class="phrase-pt">🇵🇹 ${p.pt}</div>
+            <div class="phrase-usage">💡 Context: ${p.usage}</div>
+          </div>
+          <button class="audio-btn" style="background: #e8eef5; border: 1px solid #cbd5e1; border-radius: 8px; width: 40px; height: 40px; font-size: 1.1rem; cursor: pointer;"
+                  title="Listen in British English" onclick="window.playAudio('${p.en.replace(/'/g, "\\'")}')">
+            🔊
+          </button>
+        </div>
+      `).join('');
+    }
+
+    // Render Roleplay Cards
+    function renderRoleplays() {
+      const container = document.getElementById('roleplaysContainer');
+      if (!container) return;
+
+      container.innerHTML = ROLEPLAY_SCENARIOS.map(r => `
+        <div class="roleplay-card">
+          <h4>${r.title}</h4>
+          <p style="font-size: 0.84rem; color: #475569; margin-bottom: 10px;">${r.context}</p>
+          
+          <div class="dialogue-bubble">
+            <strong>${r.tutorLine}</strong>
+          </div>
+          <div class="dialogue-bubble" style="border-left-color: #004225; background: #f0fdf4;">
+            <strong>${r.studentLine}</strong>
+          </div>
+          <div class="dialogue-bubble">
+            <strong>${r.tutorReply}</strong>
+          </div>
+
+          <div style="margin-top: 10px; font-size: 0.78rem; font-weight: 700; color: #1b3a57; background: #e8eef5; padding: 4px 8px; border-radius: 6px;">
+            🎯 Speaking Focus: ${r.lessonFocus}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Tab Navigation
+    const dietTabBtns = document.querySelectorAll('.diet-tab-btn');
+    const dietTabPanes = document.querySelectorAll('.diet-tab-pane');
+
+    dietTabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-diet-tab');
+        dietTabBtns.forEach(b => b.classList.remove('active'));
+        dietTabPanes.forEach(p => p.classList.remove('active'));
+
+        btn.classList.add('active');
+        const targetEl = document.getElementById(`pane-${target}`);
+        if (targetEl) targetEl.classList.add('active');
+      });
+    });
+
+    // Audio Playback
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.rate = 0.88;
+      utterance.pitch = 1.0;
+
+      const voices = window.speechSynthesis.getVoices();
+      const ukVoice = voices.find(v => v.lang.includes('en-GB') || v.name.includes('UK') || v.name.includes('British'));
+      if (ukVoice) {
+        utterance.voice = ukVoice;
+      } else {
+        utterance.lang = 'en-GB';
+      }
+      window.speechSynthesis.speak(utterance);
+    }
+
+    window.playAudio = (text) => {
+      speakWord(text);
+    };
+
+    // Print & Export Actions
+    window.printMatrixSheet = function() {
+      const matrixBtn = document.querySelector('[data-diet-tab="matrix"]');
+      if (matrixBtn) matrixBtn.click();
+      setTimeout(() => {
+        window.print();
+      }, 150);
+    };
+
+    window.printChefCardOnly = function() {
+      const chefBtn = document.querySelector('[data-diet-tab="chefcard"]');
+      if (chefBtn) chefBtn.click();
+      setTimeout(() => {
+        window.print();
+      }, 150);
+    };
+
+    window.copyChefCardText = function() {
+      const severeLines = [];
+      const coeliacLines = [];
+      const dietLines = [];
+      const standardNames = [];
+
+      currentRoster.forEach(r => {
+        const activeAllergens = getTravelerAllergenList(r);
+        const allergensStr = activeAllergens.join(', ');
+
+        if (r.epipen || (r.allergens && (r.allergens.peanuts || r.allergens.tree_nuts))) {
+          severeLines.push(`• ${r.name}: ALLERGIC TO ${allergensStr.toUpperCase()} ${r.epipen ? '(CARRIES EPIPEN)' : ''} [Note: ${r.notes || 'None'}]`);
+        } else if (r.diet === 'Coeliac' || (r.allergens && r.allergens.gluten)) {
+          coeliacLines.push(`• ${r.name}: Strict Coeliac / Gluten Avoidance [Note: ${r.notes || 'None'}]`);
+        } else if (r.diet !== 'Standard') {
+          dietLines.push(`• ${r.name}: ${r.diet} ${allergensStr ? `(Allergens: ${allergensStr})` : ''} [Note: ${r.notes || 'None'}]`);
+        } else if (activeAllergens.length > 0) {
+          dietLines.push(`• ${r.name}: Allergic to ${allergensStr} [Note: ${r.notes || 'None'}]`);
+        } else {
+          standardNames.push(r.name);
+        }
+      });
+
+      const summaryText = `[UK RESTAURANT FOOD SAFETY BRIEFING: PARTY OF ${currentRoster.length} UNDER GABRIELA]\n` +
+        `Compliant with UK Food Standards Agency (FSA) / Natasha's Law\n\n` +
+        `🚨 1. SEVERE ANAPHYLAXIS & EPIPEN WARNINGS:\n${severeLines.length ? severeLines.join('\n') : 'None'}\n\n` +
+        `⚠️ 2. COELIAC DISEASE / STRICT GLUTEN-FREE:\n${coeliacLines.length ? coeliacLines.join('\n') : 'None'}\n\n` +
+        `🌱 3. SPECIAL DIETARY REQUIREMENTS (V/VG/Halal):\n${dietLines.length ? dietLines.join('\n') : 'None'}\n\n` +
+        `✅ 4. STANDARD DINERS (ZERO DECLARED ALLERGENS - ${standardNames.length}):\n${standardNames.join(', ') || 'None'}\n\n` +
+        `Please confirm zero cross-contamination for all marked tickets before sending from the pass. Thank you!`;
+
+      navigator.clipboard.writeText(summaryText).then(() => {
+        alert("Official Chef Briefing Card copied to clipboard! You can paste it into Preply chat or WhatsApp.");
+      }).catch(err => {
+        prompt("Copy this text for the restaurant:", summaryText);
+      });
+    };
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', () => {
+      loadRoster();
+      renderUK14Allergens();
+      renderDietaryPhrases();
+      renderRoleplays();
+    });
+  </script>
+  <!-- Modal for Full High-Res Food Logos & Allergens Posters -->
+  <div id="logosPosterModal" style="display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.85); z-index: 9999; align-items: center; justify-content: center; padding: 20px; backdrop-filter: blur(4px);">
+    <div style="background: #ffffff; border-radius: 16px; max-width: 960px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 24px; position: relative; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 1px solid #cbd5e1; padding-bottom: 12px;">
+        <div>
+          <h3 style="margin: 0; color: #1b3a57; font-size: 1.3rem;">🇬🇧 Official UK Food Type & 14 Allergen Reference Charts</h3>
+          <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: #64748b;">High-resolution vector graphic charts for commercial UK food safety and menu ordering.</p>
+        </div>
+        <button onclick="window.toggleLogosPosterModal()" style="background: #f1f5f9; border: none; font-size: 1.2rem; cursor: pointer; border-radius: 50%; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; font-weight: 700;">✕</button>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px;">
+        <div style="background: #f8fafc; padding: 14px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center;">
+          <h4 style="color: #004225; margin: 0 0 8px 0; font-size: 1.05rem;">🍽️ UK Dietary & Food Type Logo Badges</h4>
+          <img src="images/uk_food_logos.jpg" alt="UK Food Types Logos" style="width: 100%; max-width: 420px; border-radius: 12px; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+        </div>
+        <div style="background: #f8fafc; padding: 14px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center;">
+          <h4 style="color: #991b1b; margin: 0 0 8px 0; font-size: 1.05rem;">📋 UK 14 Statutory Allergens (Natasha's Law)</h4>
+          <img src="images/uk_allergen_logos.jpg" alt="UK 14 Allergens Chart" style="width: 100%; max-width: 420px; border-radius: 12px; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.1);" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

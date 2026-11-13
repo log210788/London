@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const LEGACY_STORAGE_KEY = 'gabriela_esl_progress_v2';
   
   let state = {
-    activeWeek: 5, // Default to Week 5 (Pop Culture, Movies & Binge-Worthy Series)
+    activeWeek: 6, // Default to Week 6 (UK Tour Leader: Managing a Group of 15)
     completedQuizzes: {}, // { quizId: { correct: boolean, answer: string, score: number } }
     selectedCardOptions: {}, // { cardId: optionIndex }
     gridGameState: {}, // { tileId: { placed: true, row: X, col: Y, answeredCorrectly: true } }
@@ -22,10 +22,10 @@ document.addEventListener('DOMContentLoaded', () => {
       state.completedQuizzes = parsed.completedQuizzes || {};
       state.selectedCardOptions = parsed.selectedCardOptions || {};
       state.gridGameState = parsed.gridGameState || {};
-      if (parsed.activeWeek && parsed.activeWeek >= 5) {
+      if (parsed.activeWeek && parsed.activeWeek >= 6) {
         state.activeWeek = parsed.activeWeek;
       } else {
-        state.activeWeek = 5;
+        state.activeWeek = 6;
       }
     }
   } catch (e) {
@@ -140,32 +140,71 @@ document.addEventListener('DOMContentLoaded', () => {
     const weekData = LONDON_VOCAB_DATA.weeks ? LONDON_VOCAB_DATA.weeks[state.activeWeek] : LONDON_VOCAB_DATA;
     if (!weekData) return;
 
+    // Apply British Tour Director (Non-Girly) theme automatically when Week 6 is active
+    const isTourLeader = state.activeWeek === 6;
+    document.body.classList.toggle('theme-tour-leader', isTourLeader);
+
     const activeBadge = document.getElementById('hero-active-week-badge');
     const heroTopic = document.getElementById('hero-topic-title');
     const activeSectionTitle = document.getElementById('active-homework-title');
     const activeSectionDesc = document.getElementById('active-homework-desc');
 
-    if (activeBadge) activeBadge.textContent = `Week ${state.activeWeek} of 8 (Active)`;
+    if (activeBadge) {
+      if (isTourLeader) {
+        activeBadge.innerHTML = `<span>🇬🇧 UK Tour Director Edition</span> <span>•</span> <span>Week 6 Active</span> <span>•</span> <span>Group of 15 Travelers</span> <span>•</span> <span>Target: B1/B2 Intermediate</span>`;
+      } else {
+        activeBadge.textContent = `Week ${state.activeWeek} of 8 (Active)`;
+      }
+    }
     if (heroTopic) heroTopic.textContent = weekData.lessonTitle;
     if (activeSectionTitle) activeSectionTitle.textContent = `Week ${state.activeWeek}: "${weekData.lessonTitle}" Workspace`;
-    if (activeSectionDesc) activeSectionDesc.textContent = `Complete these exercises, practice natural phrase pronunciation, play the Add-the-Grid Game, and export your Preply report!`;
+    if (activeSectionDesc) {
+      if (isTourLeader) {
+        activeSectionDesc.textContent = `Master tour leader announcements, Tube crowd safety, hotel & dining logistics for 15, play the Tour Director Matrix Game, and export your Preply lesson report!`;
+      } else {
+        activeSectionDesc.textContent = `Complete these exercises, practice natural phrase pronunciation, play the Add-the-Grid Game, and export your Preply report!`;
+      }
+    }
+
+    // Dynamic Tab Navigation labels & icons (non-girly icons for Week 6)
+    const visualsTabBtn = document.querySelector('[data-tab="visuals"]');
+    if (visualsTabBtn) {
+      visualsTabBtn.innerHTML = isTourLeader ? `<span>🗺️</span> Tour Leader Scene Cards` : `<span>🌸</span> Visual Scene Cards`;
+    }
+
+    const phrasesTabBtn = document.querySelector('[data-tab="phrases"]');
+    if (phrasesTabBtn) {
+      phrasesTabBtn.innerHTML = isTourLeader ? `<span>🗣️</span> Tour Leader Directives` : `<span>💬</span> Phrase Bank`;
+    }
 
     const luxuryTabBtn = document.querySelector('[data-tab="luxury"]');
     if (luxuryTabBtn) {
-      if (state.activeWeek === 5) {
+      if (state.activeWeek === 6) {
+        luxuryTabBtn.innerHTML = `<span>🧭</span> Tour Leader Lexicon`;
+      } else if (state.activeWeek === 5) {
         luxuryTabBtn.innerHTML = `<span>🎬</span> Cinema & Series Lexicon`;
       } else if (state.activeWeek === 4) {
         luxuryTabBtn.innerHTML = `<span>🍽️</span> Gastronomy & Food Lexicon`;
       } else if (state.activeWeek === 3) {
         luxuryTabBtn.innerHTML = `<span>🫖</span> Luxury & Afternoon Tea`;
       } else {
-        luxuryTabBtn.innerHTML = `<span>🎬</span> Cinema & Series Lexicon`;
+        luxuryTabBtn.innerHTML = `<span>🧭</span> Tour Leader Lexicon`;
       }
+    }
+
+    const cardsTabBtn = document.querySelector('[data-tab="cards"]');
+    if (cardsTabBtn) {
+      cardsTabBtn.innerHTML = isTourLeader ? `<span>🎴</span> Tour Dilemma Cards` : `<span>🎴</span> Conversation Prompts`;
+    }
+
+    const quizzesTabBtn = document.querySelector('[data-tab="quizzes"]');
+    if (quizzesTabBtn) {
+      quizzesTabBtn.innerHTML = isTourLeader ? `<span>🧩</span> Tour Leader Grid Game` : `<span>🧩</span> Grid Game & Homework`;
     }
 
     const heroGameCta = document.getElementById('hero-game-cta');
     if (heroGameCta) {
-      heroGameCta.innerHTML = `<span>🧩</span> Play Week ${state.activeWeek} Interactive Game`;
+      heroGameCta.innerHTML = isTourLeader ? `<span>🧩</span> Play Tour Leader Challenge Game` : `<span>🧩</span> Play Week ${state.activeWeek} Interactive Game`;
     }
 
     // Render Week Switcher Pills if container exists
@@ -174,10 +213,10 @@ document.addEventListener('DOMContentLoaded', () => {
       switcherContainer.innerHTML = `
         <div class="week-switcher-container">
           <span style="font-weight: 700; color: var(--text-dark); font-size: 0.9rem;">📍 Select Active Lesson Week:</span>
-          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 5).map(w => `
+          ${LONDON_VOCAB_DATA.eightWeekSyllabus.slice(0, 6).map(w => `
             <button class="week-pill-btn ${state.activeWeek === w.week ? 'active' : ''}" onclick="window.switchWeek(${w.week})">
-              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : w.week === 3 ? '✈️' : w.week === 4 ? '🍽️' : '🎬'}</span>
-              <span>Week ${w.week}: ${w.title.split('(')[0]}</span>
+              <span>${w.week === 1 ? '🌸' : w.week === 2 ? '📖' : w.week === 3 ? '✈️' : w.week === 4 ? '🍽️' : w.week === 5 ? '🎬' : '🇬🇧'}</span>
+              <span>Week ${w.week}: ${w.title.split('(')[0].split(':')[0]}</span>
               <span class="week-pill-badge">${state.activeWeek === w.week ? 'ACTIVE' : 'PRACTICE'}</span>
             </button>
           `).join('')}
@@ -1355,9 +1394,9 @@ Attach this file or copy the text to your teacher on Preply!
           <p style="font-size: 0.88rem; color: var(--text-dark); margin-bottom: 6px;"><strong>🗣️ Focus:</strong> ${item.focus}</p>
           <p style="font-size: 0.85rem; color: var(--primary); margin-bottom: 14px;"><strong>📚 Grammar:</strong> ${item.grammar}</p>
 
-          ${item.week <= 5 ? `
+          ${item.week <= 6 ? `
             <button onclick="window.switchWeek(${item.week})" class="btn-primary-sm" style="display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 700; cursor: pointer;">
-              <span>${item.week === 5 ? '🎬' : item.week === 4 ? '🍽️' : item.week === 3 ? '✈️' : item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
+              <span>${item.week === 6 ? '🇬🇧' : item.week === 5 ? '🎬' : item.week === 4 ? '🍽️' : item.week === 3 ? '✈️' : item.week === 2 ? '🧩' : '🌸'}</span> ${isCurrentActive ? 'Active Workspace' : `Switch to Week ${item.week}`}
             </button>
           ` : `
             <span style="font-size: 0.82rem; color: var(--text-light); font-style: italic;">Upcoming (Unlocks Week ${item.week})</span>

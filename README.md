@@ -6,19 +6,33 @@ An interactive Preply ESL web application featuring an **8-Week Intermediate (B1
 - **Week 3**: *"Travel, Luxury Hotels & Airport Scenarios"* + **✈️ The Luxury Traveller's Concierge & Airport Challenge**
 - **Week 4**: *"Gastronomy, Traditional British Food & Social Dining"* + **🍽️ The London Food Critic & Gastronomy Challenge**
 - **Week 5**: *"Pop Culture, Movies & Binge-Worthy Series"* + **🎬 The London Film Critic & Binge-Watcher Challenge**
+- **Week 6**: *"UK Tour Leader: Managing a Group of 15 Across London & Great Britain"* + **🇬🇧 The UK Tour Leader & Group Expedition Challenge**
 
 ---
 
 ## 📱 Two Specialized Entry Views
 
-1. **🌸 Student Homework Portal (`student_homework.html`)**:
+1. **🇬🇧 / 🌸 Student Homework Portal (`student_homework.html`)**:
    - **100% Student-Facing** (No teacher notes or lesson plans).
-   - Features Visual Scene Cards, Phrase Banks with British Audio TTS, 10 Interactive Prompt Cards per week, **🧩 Interactive Challenge Games** (Add-the-Grid, Concierge Challenge, Food Critic Challenge & Film Critic Challenge), 14 Auto-Graded Homework Quizzes per active week, and a 1-click Preply Report Exporter.
+   - Features Visual Scene Cards, Phrase Banks with British Audio TTS, 10 Interactive Prompt Cards per week, **🧩 Interactive Challenge Games** (Add-the-Grid, Concierge Challenge, Food Critic Challenge, Film Critic Challenge & Tour Leader Challenge), 14 Auto-Graded Homework Quizzes per active week, and a 1-click Preply Report Exporter.
    - **Direct Link**: [`student_homework.html`](file:///e:/Documents/Gabriela/student_homework.html)
 
 2. **🍎 Teacher & Tutor Hub (`index.html`)**:
-   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Weeks 1, 2, 3, 4 & 5, warm-up prompts, relative clause guides, cinema adjectives, false friends, and Portuguese speaker tips 🇵🇹.
+   - Includes step-by-step **50–60 minute Tutor Teaching Plans** for Weeks 1, 2, 3, 4, 5 & 6, warm-up prompts, group directives, transport guides, false friends, and Portuguese speaker tips 🇵🇹.
    - **Direct Link**: [`index.html`](file:///e:/Documents/Gabriela/index.html)
+
+---
+
+## 🇬🇧 Week 6 Main Feature: "UK Tour Leader (Group of 15 Across London & Britain)"
+
+- **Executive "Non-Girly" Design System**: Automatic theme switch to **Midnight London Navy** (`#0f233a`), **British Racing Green** (`#004225`), **Burnished Brass** (`#c5a059`), and crisp Slate, replacing floral/pink elements with clean travel iconography (🇬🇧, 🧭, 🚆, 👥, 🏛️, 🎫).
+- **Core Logistics for Managing 15 Travelers**:
+  1. *London Underground*: Ticket barriers, Day Travelcards, escalator etiquette ("stand on the right"), and separation protocols ("mind the gap").
+  2. *National Rail & Coach*: Platform changes, luggage holds, seat reservations, and transfers to Oxford, Bath, Cambridge & Edinburgh.
+  3. *Group Hotel Check-In*: Distributing 8 twin-share keycards and storing 15 suitcases in left luggage.
+  4. *Group Pub Dining*: Reserving a table for a party of 15, bar counter ordering, splitting the bill, and 12.5% discretionary service charge etiquette.
+  5. *Attractions & Emergencies*: Group ticket vouchers, rendezvous points, lost luggage, NHS 111 vs 999.
+- **4x4 Tour Director Grid Matrix Game**: 16 interactive tiles across 4 operational arcs with British TTS audio and +100 bonus combo unlocks.
 
 ---
 

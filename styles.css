@@ -2295,3 +2295,291 @@ h1, h2, h3, .serif-font {
   }
 }
 
+/* ==========================================================================
+   UK Tour Leader & British Travel Design Theme (Executive / Non-Girly)
+   Applied automatically when Week 6 (Tour Leader) is active
+   ========================================================================== */
+
+body.theme-tour-leader {
+  /* High-contrast, executive palette: London Midnight Navy, British Racing Green, Burnished Brass */
+  --primary: #1b3a57;
+  --primary-hover: #12263a;
+  --primary-light: #e8eef5;
+  --secondary: #004225;
+  --accent-gold: #c5a059;
+  --accent-blue: #0f172a;
+  --bg-gradient-start: #f8fafc;
+  --bg-gradient-end: #e2e8f0;
+  --surface: #ffffff;
+  --surface-translucent: rgba(255, 255, 255, 0.94);
+  --text-dark: #0f172a;
+  --text-muted: #334155;
+  --text-light: #64748b;
+  --border-color: #cbd5e1;
+  --border-hover: #94a3b8;
+  
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.07);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.11);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.15);
+  --glass-border: 1px solid rgba(203, 213, 225, 0.7);
+}
+
+/* Hero Header in Midnight London Rail & British Forest Green */
+body.theme-tour-leader .hero-header {
+  background: linear-gradient(135deg, #0b192c 0%, #172554 45%, #004225 100%) !important;
+  border: 1px solid rgba(197, 160, 89, 0.35) !important;
+  box-shadow: 0 20px 48px rgba(11, 25, 44, 0.3) !important;
+}
+
+body.theme-tour-leader .hero-header::before {
+  background: radial-gradient(circle, rgba(197, 160, 89, 0.22) 0%, rgba(255, 255, 255, 0) 70%) !important;
+}
+
+body.theme-tour-leader .hero-badge {
+  background: rgba(197, 160, 89, 0.2) !important;
+  border: 1px solid rgba(197, 160, 89, 0.5) !important;
+  color: #fef08a !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+body.theme-tour-leader .stat-pill {
+  background: rgba(15, 23, 42, 0.7) !important;
+  border: 1px solid rgba(197, 160, 89, 0.35) !important;
+  color: #f8fafc !important;
+}
+
+body.theme-tour-leader .stat-pill strong {
+  color: #fef08a !important;
+}
+
+/* Primary Action Buttons */
+body.theme-tour-leader .btn-primary {
+  background: linear-gradient(135deg, #1b3a57 0%, #004225 100%) !important;
+  border: 1px solid rgba(197, 160, 89, 0.4) !important;
+  box-shadow: 0 4px 14px rgba(27, 58, 87, 0.25) !important;
+  color: #ffffff !important;
+}
+
+body.theme-tour-leader .btn-primary:hover {
+  background: linear-gradient(135deg, #12263a 0%, #00331d 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(27, 58, 87, 0.32) !important;
+}
+
+body.theme-tour-leader .btn-secondary {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  color: #1b3a57 !important;
+}
+
+body.theme-tour-leader .btn-secondary:hover {
+  background: #f1f5f9 !important;
+  border-color: #1b3a57 !important;
+  color: #0f172a !important;
+}
+
+/* Navigation Tabs */
+body.theme-tour-leader .nav-tabs {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+body.theme-tour-leader .tab-btn {
+  color: #475569;
+}
+
+body.theme-tour-leader .tab-btn:hover:not(.active) {
+  background: #f1f5f9;
+  color: #1b3a57;
+}
+
+body.theme-tour-leader .tab-btn.active {
+  background: #1b3a57 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(27, 58, 87, 0.25) !important;
+}
+
+/* Week Switcher Pills */
+body.theme-tour-leader .week-pill-btn {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+}
+
+body.theme-tour-leader .week-pill-btn:hover {
+  border-color: #1b3a57;
+  background: #f8fafc;
+}
+
+body.theme-tour-leader .week-pill-btn.active {
+  background: #1b3a57 !important;
+  border-color: #c5a059 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(27, 58, 87, 0.28) !important;
+}
+
+body.theme-tour-leader .week-pill-btn.active .week-pill-badge {
+  background: #c5a059 !important;
+  color: #0f172a !important;
+  font-weight: 800;
+}
+
+/* Visual Cards */
+body.theme-tour-leader .visual-card {
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08) !important;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+}
+
+body.theme-tour-leader .visual-card-badge {
+  background: #1b3a57 !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  border: 1px solid rgba(197, 160, 89, 0.4);
+}
+
+body.theme-tour-leader .visual-card-title {
+  color: #0f172a !important;
+}
+
+body.theme-tour-leader .visual-card-subtitle {
+  color: #004225 !important;
+  font-weight: 700;
+}
+
+body.theme-tour-leader .visual-section-heading {
+  color: #1b3a57 !important;
+}
+
+/* Phrase Bank Cards */
+body.theme-tour-leader .phrase-card {
+  border-left: 4px solid #1b3a57 !important;
+  background: #ffffff;
+  border-right: 1px solid #cbd5e1;
+  border-top: 1px solid #cbd5e1;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+body.theme-tour-leader .phrase-category-header {
+  border-bottom: 2px solid #cbd5e1 !important;
+}
+
+body.theme-tour-leader .phrase-category-title {
+  color: #1b3a57 !important;
+}
+
+body.theme-tour-leader .audio-btn,
+body.theme-tour-leader .audio-btn-sm {
+  background: #e8eef5 !important;
+  border-color: #cbd5e1 !important;
+  color: #1b3a57 !important;
+}
+
+body.theme-tour-leader .audio-btn:hover,
+body.theme-tour-leader .audio-btn-sm:hover {
+  background: #1b3a57 !important;
+  color: #ffffff !important;
+}
+
+/* Conversation Cards */
+body.theme-tour-leader .conversation-card {
+  border-top: 4px solid #004225 !important;
+  background: #ffffff;
+}
+
+body.theme-tour-leader .card-category-badge {
+  background: #e8eef5 !important;
+  color: #1b3a57 !important;
+  border: 1px solid #cbd5e1;
+}
+
+body.theme-tour-leader .card-option-btn:hover {
+  border-color: #1b3a57 !important;
+  background: #f1f5f9 !important;
+}
+
+body.theme-tour-leader .card-option-btn.selected {
+  border-color: #1b3a57 !important;
+  background: #e8eef5 !important;
+}
+
+/* Quizzes & Progress */
+body.theme-tour-leader .quiz-card {
+  border-top: 4px solid #1b3a57 !important;
+  background: #ffffff;
+}
+
+body.theme-tour-leader .quiz-option-btn:hover:not(:disabled) {
+  border-color: #1b3a57 !important;
+  background: #f1f5f9 !important;
+}
+
+body.theme-tour-leader .quiz-option-btn.selected {
+  border-color: #1b3a57 !important;
+  background: #e8eef5 !important;
+}
+
+body.theme-tour-leader .progress-bar-fill {
+  background: linear-gradient(90deg, #1b3a57 0%, #004225 50%, #c5a059 100%) !important;
+}
+
+/* Preply Export Card */
+body.theme-tour-leader .preply-guide-card {
+  border-left: 4px solid #004225 !important;
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1;
+}
+
+body.theme-tour-leader .preply-step-item {
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+body.theme-tour-leader .step-num {
+  background: #1b3a57 !important;
+  color: #ffffff !important;
+}
+
+/* Grid Matrix Game in Tour Director Style */
+body.theme-tour-leader .grid-game-wrapper {
+  border: 1px solid #cbd5e1 !important;
+  background: #ffffff !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+body.theme-tour-leader .grid-score-card {
+  background: linear-gradient(135deg, #1b3a57 0%, #004225 100%) !important;
+  border: 1px solid rgba(197, 160, 89, 0.4) !important;
+}
+
+body.theme-tour-leader .grid-col-header {
+  background: #e8eef5 !important;
+  color: #1b3a57 !important;
+  border-bottom: 2px solid #cbd5e1 !important;
+}
+
+body.theme-tour-leader .grid-slot.filled.correct {
+  border-color: #004225 !important;
+  background: #f0fdf4 !important;
+}
+
+body.theme-tour-leader .grid-slot.empty:hover {
+  border-color: #1b3a57 !important;
+  background: #f8fafc !important;
+}
+
+body.theme-tour-leader .row-combo-badge {
+  background: linear-gradient(135deg, #004225 0%, #1b3a57 100%) !important;
+  border-color: #c5a059 !important;
+}
+
+/* Category Filter Buttons */
+body.theme-tour-leader .category-pill-btn.active {
+  background: #1b3a57 !important;
+  color: #ffffff !important;
+  border-color: #1b3a57 !important;
+}
+
+

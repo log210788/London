@@ -1,6 +1,6 @@
 const LONDON_VOCAB_DATA = {
   studentName: "Student",
-  activeWeek: 2,
+  activeWeek: 6,
 
   // 8-Week Course Roadmap
   eightWeekSyllabus: [
@@ -56,12 +56,13 @@ const LONDON_VOCAB_DATA = {
     },
     {
       week: 6,
-      title: "Fashion, Personal Style & Boutique Shopping",
-      ptTitle: "Moda, Estilo Pessoal e Compras 🇵🇹",
-      focus: "Describing outfits, fit, textures, asking for fitting rooms & returns.",
-      grammar: "Comparative & Superlative Modifiers",
-      status: "Upcoming (Week 6)",
-      isActive: false
+      title: "UK Tour Leader: Managing a Group of 15 Across London & Great Britain 🇬🇧👥🚆",
+      ptTitle: "Líder de Excursão no Reino Unido: Guiando um Grupo de 15 por Londres e Cidades Britânicas 🇵🇹",
+      focus: "Tour leadership, group directives, London Tube crowd management, intercity rail & coach travel across the UK (Oxford, Bath, Cambridge, Edinburgh), group hotel check-ins for 15, table reservations & bill splitting in traditional British pubs, attraction admissions, emergency protocols, and British polite indirect requests.",
+      grammar: "Imperatives & Group Directives, Modals of Courtesy (must, ought to, could, mind if), and Indirect Polite Requests",
+      status: "Active Week 🌟",
+      isActive: true,
+      link: "#"
     },
     {
       week: 7,
@@ -3527,12 +3528,1228 @@ const LONDON_VOCAB_DATA = {
         ]
       }
     },
+    6: {
+      "lessonTitle": "UK Tour Leader: Managing a Group of 15 Across London & Great Britain 🇬🇧👥🚆",
+      "targetLevel": "Intermediate (B1/B2)",
+      "duration": "50–60 minutes",
+      "nativeLanguage": "Portuguese 🇵🇹",
+      "focus": "Tour leadership, crowd management across the London Underground, intercity train & coach travel (Oxford, Bath, Cambridge, Edinburgh), group hotel check-ins for 15, table reservations & bill splitting in traditional British pubs, attraction admissions, emergency protocols, and polite indirect English requests.",
+      "teacherLessonPlan": {
+        "lessonTitle": "Preply 1-on-1 Lesson Plan: 'UK Tour Leader: Managing a Group of 15 Across London & Great Britain' (Week 6)",
+        "duration": "50–60 Minutes",
+        "level": "Intermediate (B1/B2)",
+        "studentProfile": "Gabriela (Intermediate ESL learner preparing to lead a group of 15 travelers to London and several cities across the UK)",
+        "focus": "Tour leadership language, assertive yet polite directives, indirect questions, group logistics (trains, Underground, hotels, dining, billing), emergency handling, and eliminating Portuguese false friends (party, coach, platform, split bill).",
+        "timeline": [
+          {
+            "time": "00:00 - 00:10 (5–10 mins)",
+            "stage": "1. Warm-Up & Tour Leader Mindset",
+            "goal": "Engage Gabriela in the practical realities of leading 15 people in the UK, assess speaking confidence and spontaneous leadership phrasing.",
+            "activity": "Ask Gabriela 3 practical scenario-based warm-up questions:\n1. 'Gabriela, have you ever managed a group of 15 travelers before? What do you anticipate will be the biggest challenge: timekeeping, Tube crowd navigation, or restaurant dining?'\n2. 'Did you know that in British English, when making a reservation for 15 people at a restaurant or on a train, staff will always refer to your group as a \"party of 15\"?'\n3. 'Imagine two slow walkers in your group get separated on the London Underground platform just as the doors close. What would you announce to the remaining 13 people?'",
+            "teacherPrompt": "Observe whether Gabriela sounds hesitant or overly apologetic. Train her in confident leadership delivery softened with polite British framing: 'Could I have everyone's attention for a moment, please?'"
+          },
+          {
+            "time": "00:10 - 00:20 (10 mins)",
+            "stage": "2. Target Structures: Directives, Modals of Courtesy & Indirect Requests",
+            "goal": "Master the linguistic balance between authoritative group control and British indirect politeness.",
+            "activity": "Introduce and drill three key functional structures:\n• Assertive Group Directives (Softened Imperatives): 'Let's gather round', 'Please ensure you have your travelcards ready', 'Do remember to mind the gap between the train and the platform.'\n• Modals of Obligation & Courtesy: 'We ought to board now', 'You must keep your ticket handy for the inspection', 'Could everyone please make their way towards Platform 4?'\n• Indirect Polite Enquiries with UK Staff: 'Could you possibly tell me whether Carriage C is reserved for our party?', 'I was wondering if we could leave our 15 bags in left luggage until check-in?', 'Would you mind letting us know if the service charge is included?'\n• Group Logistics Terminology: 'Party of 15', 'headcount', 'left luggage', 'off-peak Day Travelcard', 'rendezvous point', 'coach bay', 'twin-share room'.",
+            "teacherPrompt": "Drill the rising polite intonation for indirect staff requests: 'Could you possibly tell me...' vs the firm downward intonation for group directives: 'Let's gather round, please.'"
+          },
+          {
+            "time": "00:20 - 00:50 (30 mins)",
+            "stage": "3. Visual Dilemma Cards, Roleplay Scenarios & The Tour Leader Grid Game",
+            "goal": "Apply target structures in authentic high-stakes travel simulations across London and regional UK cities.",
+            "activity": "• Practice 4 Visual Dilemma Cards:\n  1. King's Cross / St Pancras Station departure with 15 rolling suitcases.\n  2. Piccadilly Circus Tube rush hour & ticket gates.\n  3. Historic Covent Garden Pub dining & settling the bill.\n  4. Oxford / Bath walking tour & rendezvous coordination.\n• Conduct 3 Quick Tour Leader Roleplays:\n  - Roleplay A: Inquiring with a London Underground Station Assistant about 15 group tickets and a separated passenger.\n  - Roleplay B: Ordering at a traditional London pub counter for a party of 15 and negotiating split payment.\n  - Roleplay C: Checking in 15 guests at a boutique hotel and requesting left luggage storage.\n• Play 'The UK Tour Leader & Group Expedition Challenge' (4x4 Grid Matrix Board) on the homework portal.",
+            "teacherPrompt": "Praise Gabriela whenever she uses British conversational softening ('I'm terribly sorry to bother you', 'Would it be at all possible...') instead of direct Portuguese translation ('I want to ask...')."
+          },
+          {
+            "time": "00:50 - 01:00 (5–10 mins)",
+            "stage": "4. Feedback, Portuguese Transfer Watch & Homework Assignment",
+            "goal": "Consolidate vocabulary corrections, eliminate dangerous false friends, and assign Week 6 practice tasks.",
+            "activity": "• Review 3 standout leadership phrases Gabriela executed well.\n• Address common Portuguese transfer errors & false friends:\n  - *Party*: 'Party of 15' = grupo de 15 pessoas/clientes (NÃO é uma festa!).\n  - *Coach*: 'Coach' = autocarro/ônibus de turismo/intermunicipal (NÃO confundir com o 'red double-decker bus' urbano nem treinador).\n  - *Platform*: 'Platform' = cais de embarque de comboio/trem (NÃO é plataforma tecnológica!).\n  - *Split the bill*: 'Can we split the bill?' = dividir a conta (atenção: em pubs britânicos, evitam passar 15 cartões; use 'Can we do two cards or one single bill?').\n  - *Left luggage*: Guarda-volumes / depósito de bagagens no hotel ou estação.\n  - *Headcount*: Contagem de cabeças/pessoas.\n  - *Mind the gap*: Cuidado com o vão entre o comboio e a plataforma.\n• Assign Week 6 Tour Leader Challenge Game & 14 Practice Quizzes on the student portal.",
+            "teacherPrompt": "Encourage Gabriela to practice reading the functional phrases aloud using the British TTS audio button before her lesson!"
+          }
+        ],
+        "teacherTips": [
+          {
+            "title": "The Double-Politeness Formula in British Tour Directing 🇬🇧",
+            "desc": "In Britain, direct imperatives ('Give me the keys', 'Where is platform 4') sound aggressive to hospitality staff. Teach Gabriela the formula: [Softener: 'Excuse me / Sorry to bother you'] + [Indirect question: 'Could you possibly tell me / I was wondering if...'] + [Appreciation: 'That's very kind of you / Cheers']."
+          },
+          {
+            "title": "Crucial Distinction: 'Party of 15' vs 'Group' 👥",
+            "desc": "In UK restaurants, pubs, and transport reservations, native speakers and staff will virtually always use 'party' ('Is that a party of 15 under Gabriela?'). Portuguese speakers frequently assume 'party' means 'festa'. Make sure she recognizes and uses this naturally."
+          },
+          {
+            "title": "Managing the National Rail Platform Rush 🚆",
+            "desc": "At major London terminals like King's Cross, Euston, or Paddington, train platforms are frequently not displayed until 10–15 minutes before departure. Teach Gabriela to keep all 15 travelers clustered in front of the main departure board: 'Let's wait together near the big board until the platform pops up.'"
+          },
+          {
+            "title": "Pub Dining & Payment Etiquette with 15 People 🍽️",
+            "desc": "Explain that in authentic British pubs, table service is rare. Customers order at the bar counter with their table number. Furthermore, busy London pubs will strongly resist running 15 separate credit cards. Gabriela should prepare her group to pay one bill or collect cash beforehand."
+          },
+          {
+            "title": "Portuguese Speaker Transfer Watch 🇵🇹",
+            "desc": "Watch out for: 'We are in fifteen' ➔ *There are fifteen of us / We are a party of fifteen*; 'I want to know which platform' ➔ *Could you tell me which platform...*; 'We can divide the bill' ➔ *Could we split the bill?*; 'Wait here for assist' ➔ *Wait here to watch / Wait here for assistance*."
+          },
+          {
+            "title": "Group Dietary Sheet & Natasha's Law (UK 14 Allergens) 🥗",
+            "desc": "Use the dedicated Group Dietary Sheet ('dietary_sheet.html') with Gabriela during class! Practice presenting the 'Head Chef Briefing Card' for a party of 15, roleplaying cross-contamination for coeliac disease and declaring severe peanut allergies with an EpiPen."
+          }
+        ]
+      },
+      "functionalLanguage": [
+        {
+          "category": "Group Coordination & Headcounts 👥",
+          "ptSubtitle": "Coordenação do Grupo e Contagem de Pessoas 🇵🇹",
+          "phrases": [
+            {
+              "text": "Could I have everyone's attention for a moment, please?",
+              "pt": "Posso pedir a atenção de todos por um momento, por favor?",
+              "phonetic": "/kəd aɪ hæv ˈevriwʌnz əˈtenʃn fər ə ˈməʊmənt pliːz/"
+            },
+            {
+              "text": "Let's do a quick headcount before we set off: one, two, three... fifteen. All accounted for!",
+              "pt": "Vamos fazer uma contagem rápida antes de partirmos: um, dois, três... quinze. Estão todos presentes!",
+              "phonetic": "/lets duː ə kwɪk ˈhedkaʊnt bɪˈfɔː wiː set ɒf wʌn tuː θriː fɪfˈtiːn ɔːl əˈkaʊntɪd fɔː/"
+            },
+            {
+              "text": "We have a strict departure time of ten-fifteen sharp, so please don't wander off.",
+              "pt": "Temos uma partida rigorosa às dez e quinze em ponto, por isso, por favor, não se afastem.",
+              "phonetic": "/wiː hæv ə strɪkt dɪˈpɑːtʃə taɪm əv ten fɪfˈtiːn ʃɑːp səʊ pliːz dəʊnt ˈwɒndər ɒf/"
+            },
+            {
+              "text": "Our designated rendezvous point is right beside the monument by the main entrance.",
+              "pt": "O nosso ponto de encontro combinado fica mesmo junto ao monumento na entrada principal.",
+              "phonetic": "/ˈaʊə ˈdezɪɡneɪtɪd ˈrɒndeɪvuː pɔɪnt ɪz raɪt bɪˈsaɪd ðə ˈmɒnjumənt baɪ ðə meɪn ˈentrəns/"
+            },
+            {
+              "text": "Please stick together in pairs or small groups while we navigate the busy streets.",
+              "pt": "Por favor, fiquem juntos em pares ou pequenos grupos enquanto atravessamos as ruas movimentadas.",
+              "phonetic": "/pliːz stɪk təˈɡeðər ɪn peəz ɔː smɔːl ɡruːps waɪl wiː ˈnævɪɡeɪt ðə ˈbɪzi striːts/"
+            },
+            {
+              "text": "We will take a short twenty-minute comfort break here for restrooms and coffee.",
+              "pt": "Faremos uma pequena pausa de vinte minutos aqui para ir à casa de banho e tomar um café.",
+              "phonetic": "/wiː wɪl teɪk ə ʃɔːt ˈtwenti ˈmɪnɪt ˈkʌmfət breɪk hɪə fər ˈrestruːmz ənd ˈkɒfi/"
+            }
+          ]
+        },
+        {
+          "category": "London Underground & Tube Crowd Navigation 🚇",
+          "ptSubtitle": "Metro de Londres e Gestão da Multidão 🇵🇹",
+          "phrases": [
+            {
+              "text": "Please have your contactless card or Day Travelcard ready before we reach the ticket barriers.",
+              "pt": "Por favor, tenham o vosso cartão contactless ou Day Travelcard pronto antes de chegarmos aos torniquetes.",
+              "phonetic": "/pliːz hæv jɔː ˈkɒntæktləs kɑːd ɔː deɪ ˈtrævlkɑːd ˈredi bɪˈfɔː wiː riːtʃ ðə ˈtɪkɪt ˈbæriəz/"
+            },
+            {
+              "text": "Tap in one by one and wait for everyone on the open concourse inside.",
+              "pt": "Passem o cartão um a um e esperem por todos no átrio interior aberto.",
+              "phonetic": "/tæp ɪn wʌn baɪ wʌn ənd weɪt fər ˈevriwʌn ɒn ði ˈəʊpən ˈkɒnkɔːs ɪnˈsaɪd/"
+            },
+            {
+              "text": "Always stand on the right-hand side of the escalator to let busy commuters walk on the left.",
+              "pt": "Fiquem sempre do lado direito da escada rolante para permitir que as pessoas com pressa passem pela esquerda.",
+              "phonetic": "/ˈɔːlweɪz stænd ɒn ðə raɪt hænd saɪd əv ði ˈeskəleɪtə tə let ˈbɪzi kəˈmjuːtəz wɔːk ɒn ðə left/"
+            },
+            {
+              "text": "Allow passengers to get off the train first, and please mind the gap between the train and the platform.",
+              "pt": "Deixem os passageiros sair do comboio primeiro e, por favor, tenham cuidado com o vão entre o comboio e o cais.",
+              "phonetic": "/əˈlaʊ ˈpæsɪndʒəz tə ɡet ɒf ðə treɪn fɜːst ənd pliːz maɪnd ðə ɡæp bɪˈtwiːn ðə treɪn ənd ðə ˈplætfɔːm/"
+            },
+            {
+              "text": "If you don't manage to board before the doors close, do not panic: take the next train and wait on the platform at the next stop!",
+              "pt": "Se não conseguirem entrar antes de as portas fecharem, não entrem em pânico: apanhem o comboio seguinte e esperem no cais da próxima paragem!",
+              "phonetic": "/ɪf juː dəʊnt ˈmænɪdʒ tə bɔːd bɪˈfɔː ðə dɔːz kləʊz duː nɒt ˈpænɪk teɪk ðə nekst treɪn ənd weɪt ɒn ðə ˈplætfɔːm æt ðə nekst stɒp/"
+            },
+            {
+              "text": "Could you tell us which platform we need for the northbound Piccadilly Line towards Kings Cross?",
+              "pt": "Poderia dizer-nos de qual cais apanhamos a linha Piccadilly sentido norte em direção a King's Cross?",
+              "phonetic": "/kəd juː tel əs wɪtʃ ˈplætfɔːm wiː niːd fə ðə ˈnɔːθbaʊnd ˌpɪkəˈdɪli laɪn təˈwɔːdz kɪŋz krɒs/"
+            }
+          ]
+        },
+        {
+          "category": "Intercity Rail & Coach Transfers (National Rail) 🚆",
+          "ptSubtitle": "Comboios Intercidades e Autocarros de Excursão pelo Reino Unido 🇵🇹",
+          "phrases": [
+            {
+              "text": "Our train to Oxford departs from Platform 4 in approximately twenty minutes.",
+              "pt": "O nosso comboio para Oxford parte do cais 4 dentro de aproximadamente vinte minutos.",
+              "phonetic": "/ˈaʊə treɪn tuː ˈɒksfəd dɪˈpɑːts frəm ˈplætfɔːm fɔːr ɪn əˈprɒksɪmətli ˈtwenti ˈmɪnɪts/"
+            },
+            {
+              "text": "Keep an eye on the main departure board; platforms in the UK are often announced only ten minutes before departure.",
+              "pt": "Fiquem atentos ao painel principal de partidas; no Reino Unido, os cais são frequentemente anunciados apenas dez minutos antes da partida.",
+              "phonetic": "/kiːp ən aɪ ɒn ðə meɪn dɪˈpɑːtʃə bɔːd ˈplætfɔːmz ɪn ðə ˌjuːˈkeɪ ɑːr ˈɒfn əˈnaʊnst ˈəʊnli ten ˈmɪnɪts bɪˈfɔː dɪˈpɑːtʃə/"
+            },
+            {
+              "text": "Please store your large suitcases in the luggage hold under the coach or in the overhead carriage racks.",
+              "pt": "Por favor, guardem as malas grandes no porão de bagagens do autocarro ou nos suportes superiores da carruagem.",
+              "phonetic": "/pliːz stɔː jɔː lɑːdʒ ˈsuːtkeɪsɪz ɪn ðə ˈlʌɡɪdʒ həʊld ˈʌndə ðə kəʊtʃ ɔːr ɪn ði ˌəʊvəˈhed ˈkærɪdʒ ræks/"
+            },
+            {
+              "text": "Seats 1 to 15 in Carriage C are reserved for our party.",
+              "pt": "Os lugares de 1 a 15 na Carruagem C estão reservados para o nosso grupo.",
+              "phonetic": "/siːts wʌn tuː fɪfˈtiːn ɪn ˈkærɪdʒ siː ɑː rɪˈzɜːvd fər ˈaʊə ˈpɑːti/"
+            },
+            {
+              "text": "Excuse me, conductor, could you please confirm whether this train divides at the next junction?",
+              "pt": "Com licença, revisor, poderia por favor confirmar se este comboio se divide no próximo cruzamento?",
+              "phonetic": "/ɪkˈskjuːz miː kənˈdʌktə kəd juː pliːz kənˈfɜːm ˈweðə ðɪs treɪn dɪˈvaɪdz æt ðə nekst ˈdʒʌŋkʃn/"
+            },
+            {
+              "text": "Our private coach transfer is waiting for us at Coach Bay number 3 outside the station.",
+              "pt": "O nosso autocarro privado está à nossa espera na Baía de Autocarros número 3 no exterior da estação.",
+              "phonetic": "/ˈaʊə ˈpraɪvət kəʊtʃ ˈtrænsfɜːr ɪz ˈweɪtɪŋ fər əs æt kəʊtʃ beɪ ˈnʌmbə θriː ˌaʊtˈsaɪd ðə ˈsteɪʃn/"
+            }
+          ]
+        },
+        {
+          "category": "Group Hotel Check-In & Luggage Storage 🏨",
+          "ptSubtitle": "Check-in de Hotel para Grupo e Guarda-Bagagens 🇵🇹",
+          "phrases": [
+            {
+              "text": "Good afternoon, I am checking in for a group booking of fifteen under the name Gabriela.",
+              "pt": "Boa tarde, estou a fazer o check-in de uma reserva de grupo de quinze pessoas em nome de Gabriela.",
+              "phonetic": "/ɡʊd ˌɑːftəˈnuːn aɪ æm ˈtʃekɪŋ ɪn fər ə ɡruːp ˈbʊkɪŋ əv fɪfˈtiːn ˈʌndə ðə neɪm ˌɡæbriˈelə/"
+            },
+            {
+              "text": "Could we collect all the room keycards together so I can distribute them to each pair?",
+              "pt": "Podemos recolher todos os cartões-chave juntos para que eu os possa distribuir a cada par?",
+              "phonetic": "/kəd wiː kəˈlekt ɔːl ðə ruːm ˈkiːkɑːdz təˈɡeðə səʊ aɪ kən dɪˈstrɪbjuːt ðəm tuː iːtʃ peə/"
+            },
+            {
+              "text": "Our rooms aren't ready until three o'clock; would it be possible to leave our fifteen bags in the left luggage room?",
+              "pt": "Os nossos quartos só estão prontos às três horas; seria possível deixar as nossas quinze malas na sala de bagagens?",
+              "phonetic": "/ˈaʊə ruːmz ɑːnt ˈredi ənˈtɪl θriː əˈklɒk wʊd ɪt biː ˈpɒsəbl tə liːv ˈaʊə fɪfˈtiːn bæɡz ɪn ðə left ˈlʌɡɪdʒ ruːm/"
+            },
+            {
+              "text": "Could you please let us know what time breakfast is served and whether we need to book a time slot for our group?",
+              "pt": "Poderia por favor informar-nos a que horas é servido o pequeno-almoço e se precisamos de reservar um horário para o nosso grupo?",
+              "phonetic": "/kəd juː pliːz let əs nəʊ wɒt taɪm ˈbrekfəst ɪz sɜːvd ənd ˈweðə wiː niːd tə bʊk ə taɪm slɒt fər ˈaʊə ɡruːp/"
+            },
+            {
+              "text": "Are all eight twin-share rooms located on the same floor, or are they spread out across the hotel?",
+              "pt": "Estão todos os oito quartos duplos localizados no mesmo piso, ou estão espalhados pelo hotel?",
+              "phonetic": "/ɑːr ɔːl eɪt twɪn ʃeə ruːmz ləʊˈkeɪtɪd ɒn ðə seɪm flɔːr ɔːr ɑː ðeɪ spred aʊt əˈkrɒs ðə həʊˈtel/"
+            },
+            {
+              "text": "Could you arrange a wake-up call for all our rooms tomorrow at seven o'clock sharp?",
+              "pt": "Poderia programar um serviço de despertar para todos os nossos quartos amanhã às sete horas em ponto?",
+              "phonetic": "/kəd juː əˈreɪndʒ ə ˈweɪk ʌp kɔːl fər ɔːl ˈaʊə ruːmz təˈmɒrəʊ æt ˈsevn əˈklɒk ʃɑːp/"
+            }
+          ]
+        },
+        {
+          "category": "Group Dining, Pub Etiquette & Bill Splitting 🍽️",
+          "ptSubtitle": "Jantar de Grupo, Etiqueta nos Pubs e Divisão da Conta 🇵🇹",
+          "phrases": [
+            {
+              "text": "Hello, we have a table reservation for a party of fifteen under the name Gabriela.",
+              "pt": "Olá, temos uma reserva de mesa para um grupo de quinze pessoas em nome de Gabriela.",
+              "phonetic": "/həˈləʊ wiː hæv ə ˈteɪbl ˌrezəˈveɪʃn fər ə ˈpɑːti əv fɪfˈtiːn ˈʌndə ðə neɪm ˌɡæbriˈelə/"
+            },
+            {
+              "text": "In traditional British pubs, we usually order food and drinks at the bar counter; should we give you our table number?",
+              "pt": "Nos pubs tradicionais britânicos, costumamos pedir comida e bebidas ao balcão; devemos indicar-lhe o número da nossa mesa?",
+              "phonetic": "/ɪn trəˈdɪʃənl ˈbrɪtɪʃ pʌbz wiː ˈjuːʒuəli ˈɔːdə fuːd ənd drɪŋks æt ðə bɑː ˈkaʊntə ʃəd wiː ɡɪv juː ˈaʊə ˈteɪbl ˈnʌmbə/"
+            },
+            {
+              "text": "Would it be possible to split the bill individually, or would you prefer us to settle the total on one card?",
+              "pt": "Seria possível dividir a conta individualmente, ou prefere que liquidemos o valor total num único cartão?",
+              "phonetic": "/wʊd ɪt biː ˈpɒsəbl tə splɪt ðə bɪl ˌɪndɪˈvɪdʒuəli ɔː wʊd juː prɪˈfɜːr əs tə ˈsetl ðə ˈtəʊtl ɒn wʌn kɑːd/"
+            },
+            {
+              "text": "Three members of our party have dietary requirements: two are strict vegetarians and one has a severe gluten allergy.",
+              "pt": "Três elementos do nosso grupo têm restrições alimentares: dois são estritamente vegetarianos e um tem alergia severa ao glúten.",
+              "phonetic": "/θriː ˈmembəz əv ˈaʊə ˈpɑːti hæv ˈdaɪətəri rɪˈkwaɪəmənts tuː ɑː strɪkt ˌvedʒəˈteəriənz ənd wʌn hæz ə sɪˈvɪə ˈɡluːtn ˈælədʒi/"
+            },
+            {
+              "text": "Is the discretionary service charge of twelve and a half percent already included in the final bill?",
+              "pt": "A taxa de serviço facultativa de doze e meio por cento já está incluída na conta final?",
+              "phonetic": "/ɪz ðə dɪˈskreʃənri ˈsɜːvɪs tʃɑːdʒ əv twelv ənd ə hɑːf pəˈsent ɔːlˈredi ɪnˈkluːdɪd ɪn ðə ˈfaɪnl bɪl/"
+            },
+            {
+              "text": "Could we please order a few jugs of tap water and glasses for the table while we look through the menus?",
+              "pt": "Poderíamos pedir alguns jarros de água da torneira e copos para a mesa enquanto consultamos as ementas?",
+              "phonetic": "/kəd wiː pliːz ˈɔːdər ə fjuː dʒʌɡz əv tæp ˈwɔːtər ənd ˈɡlɑːsɪz fə ðə ˈteɪbl waɪl wiː lʊk θruː ðə ˈmenjuːz/"
+            }
+          ]
+        },
+        {
+          "category": "Delays, Missing Persons & Emergencies 🚨",
+          "ptSubtitle": "Atrasos, Pessoas Perdidas e Situações de Emergência 🇵🇹",
+          "phrases": [
+            {
+              "text": "I'm terribly sorry for the hold-up, everyone — our train has been delayed by twenty minutes, so let's remain gathered right here.",
+              "pt": "Lamento imenso a demora, pessoal — o nosso comboio está atrasado vinte minutos, por isso vamos manter-nos todos reunidos aqui.",
+              "phonetic": "/aɪm ˈterəbli ˈsɒri fə ðə ˈhəʊld ʌp ˈevriwʌn ˈaʊə treɪn hæz biːn dɪˈleɪd baɪ ˈtwenti ˈmɪnɪts səʊ lets rɪˈmeɪn ˈɡæðəd raɪt hɪə/"
+            },
+            {
+              "text": "One member of our group is missing — please stay in this spot while I ring their mobile immediately.",
+              "pt": "Falta um elemento do nosso grupo — por favor fiquem neste local enquanto ligo imediatamente para o telemóvel dele.",
+              "phonetic": "/wʌn ˈmembər əv ˈaʊə ɡruːp ɪz ˈmɪsɪŋ pliːz steɪ ɪn ðɪs spɒt waɪl aɪ rɪŋ ðeə ˈməʊbaɪl ɪˈmiːdiətli/"
+            },
+            {
+              "text": "Excuse me, officer, one of our travel group members is feeling faint; could you point us to the nearest first aid station?",
+              "pt": "Com licença, senhor agente, um membro do nosso grupo de viagem está a sentir-se tonto; poderia indicar-nos o posto de primeiros socorros mais próximo?",
+              "phonetic": "/ɪkˈskjuːz miː ˈɒfɪsə wʌn əv ˈaʊə ˈtrævl ɡruːp ˈmembəz ɪz ˈfiːlɪŋ feɪnt kəd juː pɔɪnt əs tə ðə ˈnɪərɪst fɜːst eɪd ˈsteɪʃn/"
+            },
+            {
+              "text": "If anyone is feeling unwell in the UK, we can dial 111 for non-emergency medical guidance and pharmacy advice.",
+              "pt": "Se alguém não se estiver a sentir bem no Reino Unido, podemos ligar para o 111 para orientação médica não urgente e conselhos de farmácia.",
+              "phonetic": "/ɪf ˈeniwʌn ɪz ˈfiːlɪŋ ʌnˈwel ɪn ðə ˌjuːˈkeɪ wiː kən ˈdaɪəl wʌn wʌn wʌn fə nɒn ɪˈmɜːdʒənsi ˈmedɪkl ˈɡaɪdəns ənd ˈfɑːməsi ədˈvaɪs/"
+            },
+            {
+              "text": "One of our travelers has left their backpack on the train; where is the station's lost property office located?",
+              "pt": "Um dos nossos viajantes deixou a mochila no comboio; onde fica o gabinete de perdidos e achados da estação?",
+              "phonetic": "/wʌn əv ˈaʊə ˈtrævələz hæz left ðeə ˈbækpæk ɒn ðə treɪn weər ɪz ðə ˈsteɪʃnz lɒst ˈprɒpəti ˈɒfɪs ləʊˈkeɪtɪd/"
+            },
+            {
+              "text": "In an absolute emergency requiring police, ambulance, or fire services in the UK, the emergency number is 999.",
+              "pt": "Numa emergência absoluta que requeira polícia, ambulância ou bombeiros no Reino Unido, o número de emergência é o 999.",
+              "phonetic": "/ɪn ən ˈæbsəluːt ɪˈmɜːdʒənsi rɪˈkwaɪərɪŋ pəˈliːs ˈæmbjələns ɔː ˈfaɪə ˈsɜːvɪsɪz ɪn ðə ˌjuːˈkeɪ ði ɪˈmɜːdʒənsi ˈnʌmbər ɪz naɪn naɪn naɪn/"
+            }
+          ]
+        }
+      ],
+      "visualCards": [
+        {
+          "id": "card_tour_train",
+          "title": "King's Cross Station: Boarding Intercity Rail with 15",
+          "category": "National Rail Logistics & Departures",
+          "image": "images/tour_group_train_station.jpg",
+          "badge": "Station Logistics",
+          "ptTranslation": "Partida na Estação de King's Cross: Embarque de Comboio Intercidades com 15 Pessoas 🇵🇹",
+          "description": "Gabriela gathers all 15 travelers in front of the giant departure board at London King's Cross station. The train to Edinburgh has just announced Platform 3, and the group has 12 minutes to move with heavy rolling luggage, clear the automatic ticket gates, and board Carriage C without losing anyone.",
+          "targetPhrases": [
+            "Gather round everyone; Platform 3 has just been announced!",
+            "Please have your seat reservation tickets ready in your hand.",
+            "Place your large rolling suitcases in the luggage racks at the end of Carriage C.",
+            "Headcount check: all fifteen are here, let's make our way through the gates together!"
+          ],
+          "discussionFlow": {
+            "step1": "The Station Briefing: Explain the plan clearly to the group while keeping everyone calm amid thousands of morning commuters.",
+            "step2": "Boarding & Luggage: Direct where to stow bulky bags so train aisles remain clear for other passengers.",
+            "step3": "The Final Headcount: Confirm all 15 passengers are seated safely before the train pulls out of the platform."
+          }
+        },
+        {
+          "id": "card_tour_tube",
+          "title": "Piccadilly Circus Underground: Rush Hour & Barrier Protocol",
+          "category": "London Underground & Crowd Safety",
+          "image": "images/tube_guide.jpg",
+          "badge": "Tube Navigation",
+          "ptTranslation": "Metro de Piccadilly Circus: Hora de Ponta e Controlo nos Torniquetes 🇵🇹",
+          "description": "Leading 15 visitors through London's bustling Underground during morning rush hour. Speed, order, and clear safety instructions are essential to prevent anyone getting separated in the subterranean crowd or trapped behind ticket barriers.",
+          "targetPhrases": [
+            "Tap in one by one and wait for everyone on the open concourse inside.",
+            "Always stand on the right-hand side of the escalator to let commuters pass.",
+            "Mind the gap between the train and the platform when boarding!",
+            "If the doors start closing, do not try to squeeze through — take the next train and wait at the next stop!"
+          ],
+          "discussionFlow": {
+            "step1": "Barrier Instructions: How to instruct 15 adults to pass through automatic ticket gates efficiently without blocking commuters.",
+            "step2": "Escalator Etiquette: Explaining London's strict cultural rule of standing on the right and walking on the left.",
+            "step3": "Separation Protocol: What exact instructions to give to prevent panic if the group gets split between Tube carriages."
+          }
+        },
+        {
+          "id": "card_tour_pub",
+          "title": "Historic Covent Garden Pub: Dining & Bill Etiquette for 15",
+          "category": "Group Dining & Hospitality",
+          "image": "images/group_pub_dining.jpg",
+          "badge": "Pub Dining",
+          "ptTranslation": "Pub Histórico em Covent Garden: Jantar e Gestão da Conta para 15 Pessoas 🇵🇹",
+          "description": "The group sits down at long oak tables in an authentic 18th-century London pub. Gabriela must handle the booking under her name, explain pub counter ordering, clarify dietary requirements, and settle the bill smoothly with the manager.",
+          "targetPhrases": [
+            "We have a table reservation for a party of fifteen under the name Gabriela.",
+            "Could you let us know if we should order at the bar counter with our table number?",
+            "We have two vegetarians and one gluten-free diner in our party.",
+            "Could we settle the total on one card, or would it be easier to split the bill into two equal halves?"
+          ],
+          "discussionFlow": {
+            "step1": "Greeting & Table Claim: Introduce your group politely to the pub host and claim your long table reservation.",
+            "step2": "Ordering Strategy: Explain how British pub ordering works to 15 foreign visitors who expect waiter table service.",
+            "step3": "The Bill & Service Charge: Explain what the discretionary 12.5% service charge is and handle payment without friction."
+          }
+        },
+        {
+          "id": "card_tour_walking",
+          "title": "Oxford & Bath Walking Tour: Meeting Points & Free Time",
+          "category": "Guided Tours & City Exploration",
+          "image": "images/group_walking_tour_uk.jpg",
+          "badge": "City Excursions",
+          "ptTranslation": "Passeio Pedonal em Oxford e Bath: Pontos de Encontro e Tempo Livre 🇵🇹",
+          "description": "Guiding the group through cobblestone lanes between historic Oxford colleges and Bath's honey-stone crescents. Gabriela balances structured architectural commentary with independent exploration time.",
+          "targetPhrases": [
+            "Could everyone gather round the college gates so you can all hear the commentary?",
+            "We have pre-booked group admissions for fifteen adults at the visitor desk.",
+            "You will now have two hours of independent free time to explore the boutique shops.",
+            "Our strict rendezvous point is right outside the Radcliffe Camera at four-thirty sharp!"
+          ],
+          "discussionFlow": {
+            "step1": "Gathering the Crowd: Projecting your voice politely in a public historic square without shouting aggressively.",
+            "step2": "Group Admission: Checking in with the historic venue admissions desk for pre-booked group vouchers.",
+            "step3": "Setting Boundaries: Establishing the exact rendezvous time and the consequences of being late."
+          }
+        }
+      ],
+      "conversationCards": [
+        {
+          "id": "card_w6_1",
+          "category": "Category A: Group Logistics & Timekeeping",
+          "icon": "⏱️",
+          "title": "The Latecomer at the Hotel Lobby: Strict Departure vs. Waiting",
+          "ptTitle": "O Atrasado no Hall do Hotel: Partida Rigorosa vs Esperar 🇵🇹",
+          "question": "It is 8:15 AM sharp and the coach to Oxford is running its engine. 14 people are seated on the bus, but one traveler is still missing from the lobby. If you wait, you risk missing your pre-booked entry slot at Christ Church College. Would you rather hold the entire bus and apologize to the group, or depart on schedule and instruct the late traveler to take the train alone?",
+          "options": [
+            "Hold the coach for 10 minutes and politely apologize to the group",
+            "Depart strictly on time and send the latecomer train directions"
+          ],
+          "prompt": "Use 'strict departure time', 'pacing', 'inconvenience', and 'rendezvous point'."
+        },
+        {
+          "id": "card_w6_2",
+          "category": "Category A: Group Logistics & Timekeeping",
+          "icon": "🏛️",
+          "title": "Free Time in Bath: The Scattered Group Dilemma",
+          "ptTitle": "Tempo Livre em Bath: O Dilema do Grupo Disperso 🇵🇹",
+          "question": "You arrive in Bath at 11:00 AM. Half the group wants structured guidance through the Roman Baths, while the other half wants free time to shop in the artisan markets. Would you rather keep all 15 together as a single tour, or split into two subgroups with a firm afternoon rendezvous point?",
+          "options": [
+            "Keep all 15 together for a unified guided walking tour",
+            "Grant 2 hours of independent free time with a strict meeting point"
+          ],
+          "prompt": "Use 'rendezvous point', 'comfort break', 'headcount', and 'ought to'."
+        },
+        {
+          "id": "card_w6_3",
+          "category": "Category B: Public Transit & Tube Chaos",
+          "icon": "🚇",
+          "title": "The Tube Doors Close on Two Group Members",
+          "ptTitle": "As Portas do Metro Fecham com Dois Elementos de Fora 🇵🇹",
+          "question": "During rush hour at Oxford Circus, 13 members board the train, but the doors slide shut leaving 2 members stranded on the platform. The train starts moving. What is your immediate course of action?",
+          "options": [
+            "Alight at the very next stop with the 13 travelers and wait on the platform for them to arrive on the next train",
+            "Instruct the 13 to stay on until the destination while you phone the stranded pair from inside the carriage"
+          ],
+          "prompt": "Use 'mind the gap', 'do not panic', 'alight at the next station', and 'platform'."
+        },
+        {
+          "id": "card_w6_4",
+          "category": "Category B: Public Transit & Tube Chaos",
+          "icon": "🚆",
+          "title": "Sudden Platform Change at London King's Cross",
+          "ptTitle": "Mudança Repentina de Cais na Estação de King's Cross 🇵🇹",
+          "question": "The departure board shows your Edinburgh train moving from Platform 1 to Platform 8 just 7 minutes before departure. King's Cross is packed with thousands of passengers. How do you lead 15 people with luggage through the concourse?",
+          "options": [
+            "Form a single-file snake line and personally lead from the front with a raised umbrella",
+            "Appoint a reliable group member as the 'sweeper' at the rear while you guide the front"
+          ],
+          "prompt": "Use 'departure board', 'stick together', 'luggage hold', and 'all accounted for'."
+        },
+        {
+          "id": "card_w6_5",
+          "category": "Category B: Public Transit & Tube Chaos",
+          "icon": "🚌",
+          "title": "Coach Luggage Hold Full: Bags in the Aisle",
+          "ptTitle": "Porão do Autocarro Cheio: Malas no Corredor 🇵🇹",
+          "question": "The coach driver for your Cambridge day trip announces that the undercarriage luggage hold is completely packed, and 4 group members must carry their oversized suitcases into the seating cabin. The driver says it violates UK transit safety if placed in the aisle. How do you resolve this with the driver?",
+          "options": [
+            "Politely negotiate with the driver to rearrange the existing hold luggage more efficiently",
+            "Ask 4 travelers to occupy empty passenger seats with their bags strapped in"
+          ],
+          "prompt": "Use 'could you possibly', 'luggage hold', 'safety regulations', and 'party of 15'."
+        },
+        {
+          "id": "card_w6_6",
+          "category": "Category C: Large Group Dining & Dietary Needs",
+          "icon": "🍺",
+          "title": "The Pub Bartender Refuses 15 Individual Cards",
+          "ptTitle": "O Empregado do Pub Recusa 15 Cartões Individuais 🇵🇹",
+          "question": "After a hearty dinner in a historic pub, the manager informs you: 'Sorry love, we cannot run 15 individual card transactions during Saturday dinner service; we can only take one single payment.' Several travelers only have foreign cards with limited cash. How do you coordinate?",
+          "options": [
+            "Pay the full bill on your leader card and have travelers transfer/reimburse you later",
+            "Politely ask the manager to split the bill into 2 or 3 equal portions to speed up processing"
+          ],
+          "prompt": "Use 'split the bill', 'discretionary service charge', 'single tab', and 'settle'."
+        },
+        {
+          "id": "card_w6_7",
+          "category": "Category C: Large Group Dining & Dietary Needs",
+          "icon": "🥗",
+          "title": "Unannounced Severe Food Allergy at the Table",
+          "ptTitle": "Alergia Alimentar Grave Não Avisada na Mesa 🇵🇹",
+          "question": "The meals arrive at your table of 15 in Edinburgh, and one traveler announces they cannot eat their dish because they are severely allergic to shellfish, which wasn't mentioned on the group booking form. The kitchen is closing in 10 minutes. How do you advocate for your guest?",
+          "options": [
+            "Speak immediately to the head chef or manager to request an expedited plain vegetarian alternative",
+            "Offer your own meal if safe, while helping the traveler find a nearby convenience store"
+          ],
+          "prompt": "Use 'dietary requirements', 'allergy', 'would it be possible to', and 'apologize'."
+        },
+        {
+          "id": "card_w6_8",
+          "category": "Category C: Large Group Dining & Dietary Needs",
+          "icon": "💷",
+          "title": "Discretionary 12.5% Service Charge: Question or Pay?",
+          "ptTitle": "Taxa de Serviço Facultativa de 12.5%: Questionar ou Pagar? 🇵🇹",
+          "question": "The total bill for your group of 15 comes to £420, with a £52.50 (12.5%) discretionary service charge automatically added. The service was noticeably slow, with drinks arriving after the main courses. As group leader, would you request the service charge to be removed, or pay it to avoid awkwardness?",
+          "options": [
+            "Politely ask the manager to reduce the service charge due to the long delay",
+            "Pay the total bill as presented because service charges support the waitstaff"
+          ],
+          "prompt": "Use 'discretionary service charge', 'included in the bill', 'gratuity', and 'delay'."
+        },
+        {
+          "id": "card_w6_9",
+          "category": "Category D: Emergencies & Unexpected Contingencies",
+          "icon": "🚆",
+          "title": "Sudden UK Rail Strike / Canceled National Rail Train",
+          "ptTitle": "Greve Repentina de Comboios / Comboio Cancelado 🇵🇹",
+          "question": "You arrive at London Euston to take the group to Manchester, only to discover a sudden signaling strike has canceled all trains for the next 3 hours. How do you communicate this disruption to your 15 travelers without causing panic?",
+          "options": [
+            "Gather the group in a quiet cafe, explain the situation calmly, and investigate emergency coach alternatives",
+            "Direct the group to wait at the station customer assistance desk while you queue for ticket refunds"
+          ],
+          "prompt": "Use 'hold-up', 'canceled due to', 'comfort break', and 'remain calm'."
+        },
+        {
+          "id": "card_w6_10",
+          "category": "Category D: Emergencies & Unexpected Contingencies",
+          "icon": "🏥",
+          "title": "A Traveler Feels Feverish in Edinburgh: NHS 111 vs Pharmacy",
+          "ptTitle": "Um Viajante com Febre em Edimburgo: NHS 111 vs Farmácia 🇵🇹",
+          "question": "During an evening walk in Edinburgh, one group member develops a high fever, chills, and a sore throat. They want you to call an ambulance immediately (999). It does not appear life-threatening. What advice do you give and what step do you take?",
+          "options": [
+            "Explain that 999 is strictly for life-threatening emergencies, and dial 111 for non-emergency clinical assessment",
+            "Accompany the traveler immediately to the nearest Boots pharmacy or NHS walk-in center"
+          ],
+          "prompt": "Use 'NHS 111', 'dial 999 for life-threatening emergencies', 'walk-in clinic', and 'pharmacy'."
+        }
+      ],
+      "quizzes": [
+        {
+          "id": "q_w6_1",
+          "type": "mcq",
+          "category": "UK Hospitality Terminology",
+          "question": "When reserving a table at a British pub or restaurant for 15 travelers, which phrasing will native staff use to describe your group?",
+          "options": [
+            "A party of fifteen",
+            "A feast of fifteen",
+            "A crowd of fifteen",
+            "A band of fifteen"
+          ],
+          "correct": 0,
+          "explanation": "In UK hospitality and transport, 'a party of [number]' is the standard British terminology for a booked group of guests. 🇵🇹 'Party' aqui significa grupo de clientes, não uma festa!"
+        },
+        {
+          "id": "q_w6_2",
+          "type": "mcq",
+          "category": "London Underground Etiquette",
+          "question": "What should you instruct your 15 travelers to do before reaching the ticket barriers at a London Underground station?",
+          "options": [
+            "Have their contactless card or Day Travelcard ready in their hand to tap in one by one",
+            "Wait for all 15 people to stand together in front of one gate before tapping",
+            "Search their backpacks for cash to hand to the ticket attendant",
+            "Walk through the barriers together in pairs to save time"
+          ],
+          "correct": 0,
+          "explanation": "Londoners expect smooth, rapid transit through ticket barriers. Instruct travelers to have their ticket or card in hand and tap in one by one without stopping in the barrier gate."
+        },
+        {
+          "id": "q_w6_3",
+          "type": "mcq",
+          "category": "London Transit Culture",
+          "question": "What is London's strict cultural rule when riding escalators on the Underground?",
+          "options": [
+            "Always stand on the right-hand side so walking commuters can pass on the left",
+            "Stand on the left-hand side and leave the right open",
+            "Spread out across the entire step to balance weight",
+            "Walk down on the right and stand on the left"
+          ],
+          "correct": 0,
+          "explanation": "'Stand on the right, walk on the left' is one of the most strictly observed social customs in London transport. Standing on the left will result in irritated sighs or commuters asking you to move!"
+        },
+        {
+          "id": "q_w6_4",
+          "type": "mcq",
+          "category": "British Indirect Politeness",
+          "question": "Which of the following is the most polite and natural way to ask train station staff about a delayed platform?",
+          "options": [
+            "Could you possibly tell me which platform the train to Oxford departs from?",
+            "Where is the train to Oxford going now?",
+            "I demand to know the platform for Oxford immediately.",
+            "Tell me the platform for the train to Oxford."
+          ],
+          "correct": 0,
+          "explanation": "'Could you possibly tell me...' uses indirect questioning and polite modal softening, which British staff respond to with warm, helpful assistance."
+        },
+        {
+          "id": "q_w6_5",
+          "type": "mcq",
+          "category": "British Luggage Terminology",
+          "question": "If your hotel rooms aren't ready until 3:00 PM, what is the British term for the room where your group can store their 15 suitcases?",
+          "options": [
+            "Left luggage / Luggage storage",
+            "Abandoned baggage room",
+            "Right luggage hold",
+            "Suitcase parking"
+          ],
+          "correct": 0,
+          "explanation": "'Left luggage' is the authentic British term for temporary baggage storage at hotels, train stations, and airports. 🇵🇹 Guarda-volumes / depósito de bagagens."
+        },
+        {
+          "id": "q_w6_6",
+          "type": "mcq",
+          "category": "National Rail Logistics",
+          "question": "Why is it important to keep your group clustered near the main departure board at major London rail stations like King's Cross or Euston?",
+          "options": [
+            "Because train platforms are typically announced only 10 to 15 minutes before departure",
+            "Because trains always depart from Platform 1 regardless of destination",
+            "Because tickets cannot be scanned unless you are directly below the board",
+            "Because seats are assigned at the information booth on the day"
+          ],
+          "correct": 0,
+          "explanation": "In the UK National Rail network, platforms are frequently assigned just 10–15 minutes before departure. Keeping the group gathered in sight of the screen prevents frantic rushing across the concourse."
+        },
+        {
+          "id": "q_w6_7",
+          "type": "mcq",
+          "category": "UK Transport Nuance: 'Coach' vs 'Bus'",
+          "question": "What is the key difference between a 'bus' and a 'coach' in British English?",
+          "options": [
+            "A 'bus' operates urban local city routes (e.g. red double-decker); a 'coach' is for intercity or private long-distance group tours",
+            "A 'coach' has no wheels and runs on tracks",
+            "A 'bus' requires a passport to board, while a 'coach' is free for all tourists",
+            "There is no difference; British people use them as exact synonyms"
+          ],
+          "correct": 0,
+          "explanation": "In the UK, a 'bus' is an urban public vehicle with frequent stops (like London's red buses), whereas a 'coach' is a comfortable long-distance or private chartered vehicle with an undercarriage luggage hold."
+        },
+        {
+          "id": "q_w6_8",
+          "type": "mcq",
+          "category": "Tour Leader Directives",
+          "question": "What is the professional term for counting everyone in your group before boarding transit to ensure no one was left behind?",
+          "options": [
+            "Headcount",
+            "Brain check",
+            "Face census",
+            "Body audit"
+          ],
+          "correct": 0,
+          "explanation": "'Headcount' is the standard term used by tour directors and group leaders worldwide. E.g., 'Let's do a quick headcount before we board: 1, 2, 3... 15, all present!'"
+        },
+        {
+          "id": "q_w6_9",
+          "type": "mcq",
+          "category": "Group Dining Etiquette",
+          "question": "What will most busy London pubs and restaurants prefer when handling the bill for a party of 15?",
+          "options": [
+            "Settling the total on one card (or splitting into two halves) rather than running 15 individual transactions",
+            "Running 15 separate credit card receipts for each glass of water",
+            "Requiring each person to wash their own dishes",
+            "Sending individual invoices to each traveler's home country by mail"
+          ],
+          "correct": 0,
+          "explanation": "Busy British venues find running 15 separate cards extremely disruptive during peak hours. As a group leader, ask: 'Could we settle on one card, or split the total into two halves?'"
+        },
+        {
+          "id": "q_w6_10",
+          "type": "mcq",
+          "category": "UK Dining: Service Charge",
+          "question": "What does 'A discretionary 12.5% service charge has been added' mean on your restaurant bill in London?",
+          "options": [
+            "A 12.5% gratuity/tip is already calculated into the final total, so you do not need to leave extra cash tip",
+            "A mandatory government tax that cannot be altered under any circumstance",
+            "A charge for using the restaurant's cutlery and chairs",
+            "A penalty fee for making a reservation with more than 10 people"
+          ],
+          "correct": 0,
+          "explanation": "'Discretionary service charge' (usually 12.5% in London) is an optional tip included on the bill for service staff. If service was satisfactory, you simply pay the total as shown."
+        },
+        {
+          "id": "q_w6_11",
+          "type": "mcq",
+          "category": "Group Excursion Vocabulary",
+          "question": "Which phrase is the best way to announce the designated meeting place for your 15 travelers after their free time?",
+          "options": [
+            "Our designated rendezvous point is right outside the cathedral entrance at 4:30 PM sharp",
+            "Meet me wherever you feel like in the city center later today",
+            "Look for my umbrella anywhere in the shopping mall",
+            "Our gathering spot is somewhere around this broad area"
+          ],
+          "correct": 0,
+          "explanation": "Using 'designated rendezvous point' (or 'meeting point') paired with an exact landmark and a specific time ('at 4:30 PM sharp') prevents confusion and keeps the group punctual."
+        },
+        {
+          "id": "q_w6_12",
+          "type": "mcq",
+          "category": "UK Emergency Numbers",
+          "question": "In the UK, what is the difference between dialing 999 and dialing 111?",
+          "options": [
+            "999 is for immediate life-threatening emergencies; 111 is for non-emergency NHS medical advice and urgent clinical assessment",
+            "111 is for booking train tickets; 999 is for weather reports",
+            "Both numbers connect to the local tourist information office",
+            "999 is for London only; 111 is for all other UK cities"
+          ],
+          "correct": 0,
+          "explanation": "Dial 999 ONLY for genuine emergencies requiring immediate police, ambulance, or fire services. Dial 111 for non-life-threatening medical issues (e.g., sudden fever, need for an urgent prescription or walk-in clinic)."
+        },
+        {
+          "id": "q_w6_13",
+          "type": "mcq",
+          "category": "Portuguese Speaker Transfer Watch 🇵🇹",
+          "question": "A Portuguese tour leader wants to tell her group to watch the changing of the guard at Buckingham Palace. Which English verb is correct?",
+          "options": [
+            "We are going to watch the Changing of the Guard",
+            "We are going to assist the Changing of the Guard",
+            "We are going to attend to the Changing of the Guard",
+            "We are going to pretend the Changing of the Guard"
+          ],
+          "correct": 0,
+          "explanation": "'Assist' in English means 'to help someone' (ajudar). To say 'assistir' in the sense of seeing an event or performance, always use 'watch' or 'see'!"
+        },
+        {
+          "id": "q_w6_14",
+          "type": "mcq",
+          "category": "London Tube Safety Protocol",
+          "question": "If two travelers get separated on the London Underground platform just as the train doors close, what should they do?",
+          "options": [
+            "Board the next train and wait on the platform at the very next station for the leader to meet them",
+            "Run along the tracks after the departing train",
+            "Exit the station completely and take an expensive black cab to the airport",
+            "Pull the emergency brake handle on the platform"
+          ],
+          "correct": 0,
+          "explanation": "The standard Underground safety protocol: never panic or run. The separated members should take the very next train (running 2 minutes later) and alight at the agreed next station platform to reunite with the group."
+        }
+      ],
+      "gridGame": {
+        "badge": "🇬🇧 Week 6 Main Interactive Challenge",
+        "title": "The UK Tour Leader & Group Expedition Challenge",
+        "subtitle": "Assemble 4 complete operational protocols for leading a group of 15 travelers across London and the UK.",
+        "instructions": "Click each empty cell in the 4x4 matrix, choose the correct tour leader directive or polite British structure to complete the protocol, and hear it spoken in native British English. Complete all 4 tiles in a story arc to unlock +100 bonus combo points!",
+        "columnsHeader": [
+          {
+            "label": "Stage 1: Briefing & Directive",
+            "pt": "Instrução Inicial ao Grupo"
+          },
+          {
+            "label": "Stage 2: British Staff Enquiry",
+            "pt": "Pedido Polido Britânico"
+          },
+          {
+            "label": "Stage 3: Logistics & Safety",
+            "pt": "Logística e Segurança"
+          },
+          {
+            "label": "Stage 4: Headcount & Timing",
+            "pt": "Contagem e Confirmação"
+          }
+        ],
+        "arcs": [
+          {
+            "id": "arc_w6_1",
+            "title": "Navigating the London Underground with 15 🚇",
+            "color": "#1b3a57",
+            "tiles": [
+              {
+                "id": "g_w6_1_1",
+                "row": 0,
+                "col": 0,
+                "stage": "Briefing & Directive",
+                "connector": "ready",
+                "missingWord": "ready",
+                "text": "Before we pass the ticket barriers, please ensure you have your Day Travelcards ______ in hand.",
+                "pt": "Antes de passarmos os torniquetes, por favor certifiquem-se de que têm os vossos Day Travelcards prontos na mão.",
+                "audioText": "Before we pass the ticket barriers, please ensure you have your Day Travelcards ready in hand.",
+                "options": [
+                  "ready",
+                  "delayed",
+                  "hidden",
+                  "spent"
+                ]
+              },
+              {
+                "id": "g_w6_1_2",
+                "row": 0,
+                "col": 1,
+                "stage": "British Staff Enquiry",
+                "connector": "inform",
+                "missingWord": "inform",
+                "text": "Excuse me, could you possibly ______ us whether this train stops at Covent Garden?",
+                "pt": "Com licença, poderia por favor informar-nos se este comboio para em Covent Garden?",
+                "audioText": "Excuse me, could you possibly inform us whether this train stops at Covent Garden?",
+                "options": [
+                  "inform",
+                  "insist",
+                  "demand",
+                  "command"
+                ]
+              },
+              {
+                "id": "g_w6_1_3",
+                "row": 0,
+                "col": 2,
+                "stage": "Logistics & Safety",
+                "connector": "gap",
+                "missingWord": "gap",
+                "text": "Please allow passengers to alight first and always mind the ______ between the train and platform.",
+                "pt": "Por favor deixem os passageiros sair primeiro e tenham sempre cuidado com o vão entre o comboio e o cais.",
+                "audioText": "Please allow passengers to alight first and always mind the gap between the train and platform.",
+                "options": [
+                  "gap",
+                  "hole",
+                  "crack",
+                  "space"
+                ]
+              },
+              {
+                "id": "g_w6_1_4",
+                "row": 0,
+                "col": 3,
+                "stage": "Headcount & Timing",
+                "connector": "accounted",
+                "missingWord": "accounted",
+                "text": "Quick headcount on the platform: all fifteen travelers are safely aboard and ______ for!",
+                "pt": "Contagem rápida no cais: todos os quinze viajantes estão a bordo em segurança e confirmados!",
+                "audioText": "Quick headcount on the platform: all fifteen travelers are safely aboard and accounted for!",
+                "options": [
+                  "accounted",
+                  "counted",
+                  "discounted",
+                  "recorded"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "arc_w6_2",
+            "title": "Intercity Rail Transfers to Oxford & Edinburgh 🚆",
+            "color": "#004225",
+            "tiles": [
+              {
+                "id": "g_w6_2_1",
+                "row": 1,
+                "col": 0,
+                "stage": "Briefing & Directive",
+                "connector": "announced",
+                "missingWord": "announced",
+                "text": "Keep your eyes on the overhead departure board until our platform is ______.",
+                "pt": "Mantenham os olhos no painel de partidas superior até o nosso cais ser anunciado.",
+                "audioText": "Keep your eyes on the overhead departure board until our platform is announced.",
+                "options": [
+                  "announced",
+                  "shouted",
+                  "advertised",
+                  "invented"
+                ]
+              },
+              {
+                "id": "g_w6_2_2",
+                "row": 1,
+                "col": 1,
+                "stage": "British Staff Enquiry",
+                "connector": "reserved",
+                "missingWord": "reserved",
+                "text": "Good morning conductor, I was wondering if Carriage C is ______ for our party of fifteen?",
+                "pt": "Bom dia senhor revisor, gostaria de saber se a Carruagem C está reservada para o nosso grupo de quinze?",
+                "audioText": "Good morning conductor, I was wondering if Carriage C is reserved for our party of fifteen?",
+                "options": [
+                  "reserved",
+                  "preserved",
+                  "conserved",
+                  "captured"
+                ]
+              },
+              {
+                "id": "g_w6_2_3",
+                "row": 1,
+                "col": 2,
+                "stage": "Logistics & Safety",
+                "connector": "racks",
+                "missingWord": "racks",
+                "text": "Please stow all heavy rolling suitcases safely in the luggage ______ at the carriage entrance.",
+                "pt": "Por favor guardem todas as malas pesadas em segurança nos suportes de bagagem à entrada da carruagem.",
+                "audioText": "Please stow all heavy rolling suitcases safely in the luggage racks at the carriage entrance.",
+                "options": [
+                  "racks",
+                  "shelves",
+                  "closets",
+                  "pockets"
+                ]
+              },
+              {
+                "id": "g_w6_2_4",
+                "row": 1,
+                "col": 3,
+                "stage": "Headcount & Timing",
+                "connector": "sharp",
+                "missingWord": "sharp",
+                "text": "Everyone is in their assigned seats; we will arrive in Edinburgh at half past two ______.",
+                "pt": "Estão todos nos seus lugares atribuídos; chegaremos a Edimburgo às duas e meia em ponto.",
+                "audioText": "Everyone is in their assigned seats; we will arrive in Edinburgh at half past two sharp.",
+                "options": [
+                  "sharp",
+                  "pointy",
+                  "exact",
+                  "strict"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "arc_w6_3",
+            "title": "Group Hotel Check-In & Left Luggage Coordination 🏨",
+            "color": "#c5a059",
+            "tiles": [
+              {
+                "id": "g_w6_3_1",
+                "row": 2,
+                "col": 0,
+                "stage": "Briefing & Directive",
+                "connector": "desk",
+                "missingWord": "desk",
+                "text": "Please wait in the comfortable reception lounge while I speak with the front ______.",
+                "pt": "Por favor aguardem na confortável sala de receção enquanto falo com a receção.",
+                "audioText": "Please wait in the comfortable reception lounge while I speak with the front desk.",
+                "options": [
+                  "desk",
+                  "table",
+                  "bench",
+                  "counter"
+                ]
+              },
+              {
+                "id": "g_w6_3_2",
+                "row": 2,
+                "col": 1,
+                "stage": "British Staff Enquiry",
+                "connector": "left",
+                "missingWord": "left",
+                "text": "Could we leave our fifteen bags in your ______ luggage storage until check-in opens at three?",
+                "pt": "Podemos deixar as nossas quinze malas no vosso guarda-bagagens até o check-in abrir às três?",
+                "audioText": "Could we leave our fifteen bags in your left luggage storage until check-in opens at three?",
+                "options": [
+                  "left",
+                  "right",
+                  "abandoned",
+                  "forgotten"
+                ]
+              },
+              {
+                "id": "g_w6_3_3",
+                "row": 2,
+                "col": 2,
+                "stage": "Logistics & Safety",
+                "connector": "lock",
+                "missingWord": "lock",
+                "text": "Here are the eight keycards for our twin-share rooms; please do not ______ your key inside.",
+                "pt": "Aqui estão os oito cartões-chave dos nossos quartos duplos; por favor não tranquem a vossa chave lá dentro.",
+                "audioText": "Here are the eight keycards for our twin-share rooms; please do not lock your key inside.",
+                "options": [
+                  "lock",
+                  "trap",
+                  "shut",
+                  "bolt"
+                ]
+              },
+              {
+                "id": "g_w6_3_4",
+                "row": 2,
+                "col": 3,
+                "stage": "Headcount & Timing",
+                "connector": "departure",
+                "missingWord": "departure",
+                "text": "Breakfast is served from seven o'clock tomorrow, and our morning ______ is at eight-fifteen.",
+                "pt": "O pequeno-almoço é servido a partir das sete amanhã, e a nossa partida matinal é às oito e quinze.",
+                "audioText": "Breakfast is served from seven o'clock tomorrow, and our morning departure is at eight-fifteen.",
+                "options": [
+                  "departure",
+                  "leaving",
+                  "exit",
+                  "flight"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "arc_w6_4",
+            "title": "Group Dining & Historic Pub Feast for a Party of 15 🍽️",
+            "color": "#1e293b",
+            "tiles": [
+              {
+                "id": "g_w6_4_1",
+                "row": 3,
+                "col": 0,
+                "stage": "Briefing & Directive",
+                "connector": "party",
+                "missingWord": "party",
+                "text": "We have a pre-booked table reservation under Gabriela for a ______ of fifteen guests.",
+                "pt": "Temos uma reserva de mesa antecipada em nome de Gabriela para um grupo de quinze clientes.",
+                "audioText": "We have a pre-booked table reservation under Gabriela for a party of fifteen guests.",
+                "options": [
+                  "party",
+                  "fiesta",
+                  "meeting",
+                  "gathering"
+                ]
+              },
+              {
+                "id": "g_w6_4_2",
+                "row": 3,
+                "col": 1,
+                "stage": "British Staff Enquiry",
+                "connector": "convenient",
+                "missingWord": "convenient",
+                "text": "Would it be ______ to settle the food and drinks tab on a single corporate card?",
+                "pt": "Seria conveniente liquidar a conta de comida e bebidas num único cartão corporativo?",
+                "audioText": "Would it be convenient to settle the food and drinks tab on a single corporate card?",
+                "options": [
+                  "convenient",
+                  "comfortable",
+                  "agreeable",
+                  "polite"
+                ]
+              },
+              {
+                "id": "g_w6_4_3",
+                "row": 3,
+                "col": 2,
+                "stage": "Logistics & Safety",
+                "connector": "number",
+                "missingWord": "number",
+                "text": "Please make sure you note down our table ______ before placing food orders at the bar.",
+                "pt": "Por favor certifiquem-se de que anotam o número da nossa mesa antes de fazerem pedidos de comida ao balcão.",
+                "audioText": "Please make sure you note down our table number before placing food orders at the bar.",
+                "options": [
+                  "number",
+                  "digit",
+                  "code",
+                  "symbol"
+                ]
+              },
+              {
+                "id": "g_w6_4_4",
+                "row": 3,
+                "col": 3,
+                "stage": "Headcount & Timing",
+                "connector": "included",
+                "missingWord": "included",
+                "text": "The discretionary twelve and a half percent service charge is already ______ in the total bill.",
+                "pt": "A taxa de serviço facultativa de doze e meio por cento já está incluída na conta total.",
+                "audioText": "The discretionary twelve and a half percent service charge is already included in the total bill.",
+                "options": [
+                  "included",
+                  "concluded",
+                  "enclosed",
+                  "attached"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "luxuryVocab": {
+        "headerTitle": "Tour Director & UK Travel Logistics Lexicon 🇬🇧",
+        "headerDesc": "Essential British travel terms, public transit vocabulary, and hospitality etiquette Gabriela needs when managing a group of 15 across London and regional UK cities.",
+        "categories": [
+          {
+            "title": "Group Travel Logistics & Headcounts 👥",
+            "ptTitle": "Logística de Viagens em Grupo e Contagem 🇵🇹",
+            "items": [
+              {
+                "term": "Headcount",
+                "phonetic": "/ˈhedkaʊnt/",
+                "pt": "Contagem de pessoas / Contagem de cabeças 🇵🇹",
+                "definition": "The physical tally of all travelers present in a group to verify that no one has wandered off or been left behind.",
+                "example": "Before boarding the private coach to Bath, Gabriela conducted a quick headcount to verify all fifteen passengers were present.",
+                "etiquetteTip": "Always announce: 'Quick headcount everyone: 1, 2, 3... 15, all accounted for!' to reassure travelers that you have total control."
+              },
+              {
+                "term": "Party of 15",
+                "phonetic": "/ˈpɑːti əv fɪfˈtiːn/",
+                "pt": "Grupo de 15 pessoas / clientes (em hotelaria e transportes) 🇵🇹",
+                "definition": "The authentic British hospitality term used by restaurants, hotels, and railways to designate a booked group of clients.",
+                "example": "The Covent Garden pub manager greeted them warmly: 'Welcome, we have long tables reserved for your party of fifteen upstairs.'",
+                "etiquetteTip": "Never say 'We are a group of 15' when checking in. Native staff will appreciate: 'Good evening, table reservation for a party of fifteen under Gabriela.'"
+              },
+              {
+                "term": "Rendezvous Point",
+                "phonetic": "/ˈrɒndeɪvuː pɔɪnt/",
+                "pt": "Ponto de encontro pré-combinado 🇵🇹",
+                "definition": "A designated, highly visible landmark where a group agrees to regroup after independent exploration or free time.",
+                "example": "During our two hours of free time in Oxford, our designated rendezvous point is right outside the Radcliffe Camera dome.",
+                "etiquetteTip": "Always choose a stationary, unmissable architectural landmark rather than a shop or cafe that might have multiple branches."
+              },
+              {
+                "term": "Itinerary Pacing",
+                "phonetic": "/aɪˈtɪnərəri ˈpeɪsɪŋ/",
+                "pt": "Gestão do ritmo do itinerário 🇵🇹",
+                "definition": "Balancing travel schedules to allow sufficient time for walking, security queues, and comfort breaks without exhausting travelers.",
+                "example": "Good itinerary pacing ensures fifteen people can walk comfortably from Big Ben to Westminster Abbey without anyone falling behind.",
+                "etiquetteTip": "Remember that a group of 15 moves approximately 30% slower than an individual traveler. Build 15-minute buffers into every transfer."
+              },
+              {
+                "term": "Step-Free Access",
+                "phonetic": "/step friː ˈækses/",
+                "pt": "Acesso sem degraus / Acesso com elevador 🇵🇹",
+                "definition": "Stations and historic venues equipped with ramps or lifts, crucial when moving 15 travelers with heavy rolling suitcases.",
+                "example": "King's Cross and Green Park stations offer full step-free access from street level to the Underground platforms.",
+                "etiquetteTip": "Look for the wheelchair / luggage symbol on London Tube maps to avoid carrying 15 heavy suitcases up Victorian spiral staircases."
+              }
+            ]
+          },
+          {
+            "title": "UK Rail & Public Transport Navigation 🚆",
+            "ptTitle": "Comboios e Transportes Públicos Britânicos 🇵🇹",
+            "items": [
+              {
+                "term": "Platform Announcement",
+                "phonetic": "/ˈplætfɔːm əˈnaʊnsmənt/",
+                "pt": "Anúncio do cais de embarque de comboio 🇵🇹",
+                "definition": "The broadcast and display of a train's departure track, which in the UK occurs only 10–15 minutes before the train leaves.",
+                "example": "At Euston station, our platform announcement appeared just eleven minutes before departure, prompting a brisk group walk to Platform 5.",
+                "etiquetteTip": "Keep all 15 travelers clustered in front of the central departure screen so everyone can move together the moment the platform illuminates."
+              },
+              {
+                "term": "Left Luggage",
+                "phonetic": "/left ˈlʌɡɪdʒ/",
+                "pt": "Guarda-volumes / Depósito de bagagens 🇵🇹",
+                "definition": "A secure facility at UK railway stations or hotels where travelers deposit suitcases for temporary storage.",
+                "example": "Since our hotel check-in wasn't until three o'clock, we stored fifteen bags in the hotel's left luggage room for the morning.",
+                "etiquetteTip": "Ask politely: 'Could we leave our bags in left luggage until check-in opens?' It is standard courtesy in British hotels."
+              },
+              {
+                "term": "Off-Peak Day Travelcard",
+                "phonetic": "/ɒf piːk deɪ ˈtrævlkɑːd/",
+                "pt": "Passe diário de transportes fora da hora de ponta 🇵🇹",
+                "definition": "A discounted London transit ticket valid for unlimited Underground and bus travel after 9:30 AM on weekdays and all weekend.",
+                "example": "Purchasing off-peak group Day Travelcards saved our party of fifteen significant money while touring Westminster.",
+                "etiquetteTip": "Traveling after 9:30 AM avoids morning rush hour crowds and makes keeping 15 people together far less stressful."
+              },
+              {
+                "term": "Mind the Gap",
+                "phonetic": "/maɪnd ðə ɡæp/",
+                "pt": "Cuidado com o vão entre o comboio e a plataforma 🇵🇹",
+                "definition": "The iconic British warning alerting passengers to the space between the train door and the curved curved station platform.",
+                "example": "'Mind the gap, everyone!' Gabriela cautioned her group as they boarded the Bakerloo line at Piccadilly Circus.",
+                "etiquetteTip": "A vital safety reminder for travelers pulling rolling luggage, which can easily catch in the gap if boarding hastily."
+              },
+              {
+                "term": "Coach Bay",
+                "phonetic": "/kəʊtʃ beɪ/",
+                "pt": "Baía / Cais de estacionamento de autocarros de turismo 🇵🇹",
+                "definition": "A numbered parking stall dedicated to long-distance coaches and chartered tour buses outside UK stations and attractions.",
+                "example": "Our private coach transfer to Stonehenge was waiting for our party in Coach Bay 4 behind Victoria Station.",
+                "etiquetteTip": "Always confirm the exact Coach Bay number with your driver so you don't lead 15 people through rain searching for your vehicle."
+              }
+            ]
+          },
+          {
+            "title": "Hospitality & Group Dining Etiquette 🍽️",
+            "ptTitle": "Hospitalidade e Etiqueta em Restaurantes e Pubs 🇵🇹",
+            "items": [
+              {
+                "term": "Discretionary Service Charge",
+                "phonetic": "/dɪˈskreʃənri ˈsɜːvɪs tʃɑːdʒ/",
+                "pt": "Taxa de serviço facultativa (normalmente 12.5% em Londres) 🇵🇹",
+                "definition": "An optional gratuity percentage (typically 12.5%) automatically added to restaurant bills in London and major UK cities.",
+                "example": "The pub bill showed a discretionary twelve and a half percent service charge, which the group gladly paid for excellent service.",
+                "etiquetteTip": "Explain to your travelers that this replaces traditional tipping on the table. You do not need to leave extra cash unless service was extraordinary."
+              },
+              {
+                "term": "Split the Bill",
+                "phonetic": "/splɪt ðə bɪl/",
+                "pt": "Dividir a conta 🇵🇹",
+                "definition": "Dividing a restaurant or pub total among diners, either equally or by individual items consumed.",
+                "example": "Rather than running fifteen separate card payments, Gabriela asked the manager to split the bill into two equal corporate transactions.",
+                "etiquetteTip": "In busy British pubs, staff strongly dislike processing 15 separate cards. Offer: 'Could we settle as one bill or two equal cards?'"
+              },
+              {
+                "term": "Twin-Share Room",
+                "phonetic": "/twɪn ʃeə ruːm/",
+                "pt": "Quarto com duas camas individuais 🇵🇹",
+                "definition": "A hotel bedroom containing two separate single beds, standard for group travel tours to minimize accommodation expenses.",
+                "example": "Our group booking of fifteen comprised seven twin-share rooms and one single room for the tour director.",
+                "etiquetteTip": "Always double-check at reception: 'Could you please confirm these are twin-bed rooms with two separate beds, not double beds?'"
+              },
+              {
+                "term": "Bar Counter Service",
+                "phonetic": "/bɑː ˈkaʊntə ˈsɜːvɪs/",
+                "pt": "Atendimento ao balcão do pub 🇵🇹",
+                "definition": "The traditional British pub custom where customers walk up to the bar counter to order food and pints, rather than waiting for table service.",
+                "example": "Gabriela explained British pub counter service: 'Find a table, remember our table number, and order your food at the bar.'",
+                "etiquetteTip": "Foreign travelers often sit at empty pub tables waiting for a waiter. Remind them: 'In a British pub, you order drinks and food at the bar!'"
+              },
+              {
+                "term": "Dietary Requirements",
+                "phonetic": "/ˈdaɪətəri rɪˈkwaɪəmənts/",
+                "pt": "Restrições / Necessidades alimentares 🇵🇹",
+                "definition": "Specific nutritional needs or food allergies, including vegetarian, vegan, celiac (gluten-free), and halal diets.",
+                "example": "When booking afternoon tea for 15, Gabriela notified the hotel of two vegetarian guests and one celiac dietary requirement.",
+                "etiquetteTip": "UK venues take allergens extremely seriously by law. Always mention allergies when sitting down: 'Does this dish contain nuts or dairy?'"
+              }
+            ]
+          },
+          {
+            "title": "British Safety & Emergency Protocols 🚨",
+            "ptTitle": "Segurança e Protocolos de Emergência no Reino Unido 🇵🇹",
+            "items": [
+              {
+                "term": "NHS 111 vs 999",
+                "phonetic": "/en eɪtʃ es wʌn wʌn wʌn/",
+                "pt": "111 (Saúde não urgente) vs 999 (Emergência grave no Reino Unido) 🇵🇹",
+                "definition": "The two UK emergency telephone numbers: 999 for life-threatening police/ambulance/fire crises, and 111 for 24/7 NHS medical advice.",
+                "example": "When a traveler developed sudden flu symptoms in Edinburgh, Gabriela called 111 for directions to the nearest walk-in clinic.",
+                "etiquetteTip": "Reassure your travelers: 111 is free, fast, and will tell you exactly which pharmacy or clinic to visit without congesting hospital emergency rooms."
+              },
+              {
+                "term": "Lost Property Office",
+                "phonetic": "/lɒst ˈprɒpəti ˈɒfɪs/",
+                "pt": "Gabinete / Secção de Perdidos e Achados 🇵🇹",
+                "definition": "The official bureau at train stations and transport hubs where items left behind on trains or coaches are cataloged.",
+                "example": "After leaving a camera on the LNER train from London to Edinburgh, we filed an inquiry with the station's lost property office.",
+                "etiquetteTip": "Always note the exact coach number and seat number of your train so lost property staff can track down misplaced items quickly."
+              },
+              {
+                "term": "Station Conductor / Train Guard",
+                "phonetic": "/kənˈdʌktə / ɡɑːd/",
+                "pt": "Revisor / Chefe de comboio britânico 🇵🇹",
+                "definition": "The official in charge of safety and ticket inspections aboard British National Rail passenger trains.",
+                "example": "The train conductor politely confirmed that Carriage C was indeed reserved for our party of fifteen travelers.",
+                "etiquetteTip": "If you have any luggage issues or questions about connecting trains, the train conductor walking down the aisle is your primary contact."
+              },
+              {
+                "term": "Comfort Break",
+                "phonetic": "/ˈkʌmfət breɪk/",
+                "pt": "Pausa para casa de banho e descanso 🇵🇹",
+                "definition": "A polite British euphemism for a brief pause in travel allowing participants to use restrooms and purchase refreshments.",
+                "example": "During our coach journey from London to Bath, we took a twenty-minute comfort break at a motorway service station.",
+                "etiquetteTip": "Announcing: 'We will take a quick comfort break here' is far more polite in British English than saying 'toilet break'."
+              },
+              {
+                "term": "Emergency Help Point",
+                "phonetic": "/help pɔɪnt/",
+                "pt": "Posto / Botão de ajuda de emergência nas estações 🇵🇹",
+                "definition": "Interactive intercom pillars on railway and Tube platforms with two buttons: Green for travel info, Red for urgent assistance.",
+                "example": "In unstaffed stations, the platform Help Point connects you directly to the railway control room within seconds.",
+                "etiquetteTip": "Point out the Help Point pillar to your group: 'If you ever get separated, locate the green button for staff assistance.'"
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 };
 
 // Set top-level getters / default active week references for backwards compatibility
 function syncActiveWeekData(weekNum) {
-  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[5] || LONDON_VOCAB_DATA.weeks[4] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
+  const w = LONDON_VOCAB_DATA.weeks[weekNum] || LONDON_VOCAB_DATA.weeks[6] || LONDON_VOCAB_DATA.weeks[5] || LONDON_VOCAB_DATA.weeks[4] || LONDON_VOCAB_DATA.weeks[3] || LONDON_VOCAB_DATA.weeks[2];
   LONDON_VOCAB_DATA.activeWeek = weekNum;
   LONDON_VOCAB_DATA.lessonTitle = w.lessonTitle;
   LONDON_VOCAB_DATA.targetLevel = w.targetLevel;
@@ -3550,7 +4767,7 @@ function syncActiveWeekData(weekNum) {
 }
 
 // Initial sync to activeWeek = 5
-syncActiveWeekData(5);
+syncActiveWeekData(6);
 
 if (typeof module !== 'undefined') {
   module.exports = { LONDON_VOCAB_DATA, syncActiveWeekData };
